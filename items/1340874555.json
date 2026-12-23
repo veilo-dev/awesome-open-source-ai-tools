@@ -1,0 +1,22 @@
+{
+ "cat": "local_inference",
+ "for_who": "People running local language models on NVIDIA GPUs",
+ "hardware": "NVIDIA GPU, Pascal or newer; starts at 8 GB",
+ "id": "1340874555",
+ "install": "image=ghcr.io/iamwavecut/ninfer-all:cuda13.4",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "NVIDIA GPUs only, from Pascal to consumer Blackwell, starting at 8 GB of GPU memory.",
+ "name": "iamwavecut/ninfer-all",
+ "platforms": [
+  "Linux",
+  "Windows"
+ ],
+ "pushed": "2026-12-23",
+ "stars": 665,
+ "subs": 3,
+ "threads": 17,
+ "url": "https://github.com/iamwavecut/ninfer-all",
+ "users": 11,
+ "what": "A C++/CUDA inference engine that runs language models on NVIDIA GPUs and serves OpenAI, Anthropic and llama.cpp APIs."
+}

@@ -1,0 +1,22 @@
+{
+ "cat": "local_inference",
+ "for_who": "People running local LLMs on CPU or hybrid CPU/NVIDIA GPU setups",
+ "hardware": "AVX2/ARM NEON CPU; CUDA GPU Turing or newer",
+ "id": "820758892",
+ "install": "docker pull ghcr.io/ikawrakow/ik-llama-cpp:cpu-server",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Only CPU (AVX2/NEON or better) and CUDA backends are fully functional; ROCm, Vulkan and Metal issues won't be resolved.",
+ "name": "ikawrakow/ik_llama.cpp",
+ "platforms": [
+  "Linux",
+  "Windows"
+ ],
+ "pushed": "2026-12-22",
+ "stars": 3639,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/ikawrakow/ik_llama.cpp",
+ "users": 3,
+ "what": "A llama.cpp fork for running GGUF models on CPU and CUDA GPUs, with additional quantization types."
+}

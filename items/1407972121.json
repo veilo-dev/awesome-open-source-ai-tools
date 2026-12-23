@@ -1,0 +1,22 @@
+{
+ "cat": "local_inference",
+ "for_who": "People running large local models on NVIDIA Blackwell GPUs",
+ "hardware": "NVIDIA Blackwell GPU, including DGX Spark and RTX Spark",
+ "id": "1407972121",
+ "install": "",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Requires an NVIDIA Blackwell GPU, R580+ driver, CUDA 13 cuBLAS, and enough RAM for offloaded experts.",
+ "name": "jesdga95/basalt",
+ "platforms": [
+  "Linux",
+  "Windows"
+ ],
+ "pushed": "2026-12-23",
+ "stars": 9452,
+ "subs": 4,
+ "threads": 41,
+ "url": "https://github.com/jesdga95/basalt",
+ "users": 33,
+ "what": "Local LLM inference engine for NVIDIA Blackwell GPUs that keeps overflow mixture-of-experts weights in system RAM."
+}

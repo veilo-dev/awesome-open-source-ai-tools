@@ -1,0 +1,23 @@
+{
+ "cat": "media_generation",
+ "for_who": "Windows users with NVIDIA GPUs who want easy ComfyUI setup",
+ "hardware": "NVIDIA RTX 20 series or newer, 8 GB+ RAM",
+ "id": "873808804",
+ "install": "",
+ "license": "Other",
+ "license_kind": "custom",
+ "limits": "Requires 64-bit Windows 10/11, NVIDIA RTX 20 series or newer, 8 GB RAM, 15 GB disk.",
+ "name": "Tavris1/ComfyUI-Easy-Install",
+ "platforms": [
+  "Windows",
+  "macOS",
+  "Linux"
+ ],
+ "pushed": "2026-12-22",
+ "stars": 2202,
+ "subs": 4,
+ "threads": 15,
+ "url": "https://github.com/Tavris1/ComfyUI-Easy-Install",
+ "users": 6,
+ "what": "Installs a portable ComfyUI on Windows with its own Python, preinstalled nodes and a desktop app for managing it."
+}

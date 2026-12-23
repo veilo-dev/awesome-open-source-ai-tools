@@ -1,0 +1,21 @@
+{
+ "cat": "local_inference",
+ "for_who": "Mac users running large quantized LLMs locally",
+ "hardware": "Apple Silicon M1+; memory needs vary by model pack",
+ "id": "1378426032",
+ "install": "brew install beamivalice/tap/sushi",
+ "license": "Other",
+ "license_kind": "custom",
+ "limits": "Requires Apple Silicon M1 or later and macOS 26.2 or later.",
+ "name": "beamivalice/sushi",
+ "platforms": [
+  "macOS"
+ ],
+ "pushed": "2026-12-23",
+ "stars": 750,
+ "subs": 4,
+ "threads": 7,
+ "url": "https://github.com/beamivalice/sushi",
+ "users": 7,
+ "what": "Local AI server that runs low-bit STQ and EXL3-Affine quantized models on Apple Silicon using a Metal engine."
+}

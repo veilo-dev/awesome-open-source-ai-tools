@@ -1,0 +1,19 @@
+{
+ "cat": "coding_agents",
+ "for_who": "Coding agent users who want readable documentation and technical writing",
+ "hardware": "",
+ "id": "1307568662",
+ "install": "npx skills add AminBlg/SimpleEnglish",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Hooks need Node.js; full level needs Python 3; output is not STE-certified; agent may not preserve every fact.",
+ "name": "AminBlg/SimpleEnglish",
+ "platforms": [],
+ "pushed": "2026-12-21",
+ "stars": 4922,
+ "subs": 4,
+ "threads": 5,
+ "url": "https://github.com/AminBlg/SimpleEnglish",
+ "users": 6,
+ "what": "An agent skill that makes AI agents write plain English, based on ASD-STE100 Simplified Technical English, with an optional strict mode."
+}

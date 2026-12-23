@@ -1,0 +1,19 @@
+{
+ "cat": "media_generation",
+ "for_who": "ComfyUI users making long MiniMax H3 videos",
+ "hardware": "",
+ "id": "1433758201",
+ "install": "",
+ "license": "GPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "Motion Context Adapter needs H3 Motion Context 0.9 or newer, set to masked hold.",
+ "name": "roycho87/geiru_context_suite",
+ "platforms": [],
+ "pushed": "2026-12-23",
+ "stars": 253,
+ "subs": 2,
+ "threads": 7,
+ "url": "https://github.com/roycho87/geiru_context_suite",
+ "users": 5,
+ "what": "ComfyUI nodes for long MiniMax H3 videos that reduce quality drift across chained clips or overlapping render windows."
+}

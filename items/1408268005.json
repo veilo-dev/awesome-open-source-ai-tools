@@ -1,0 +1,21 @@
+{
+ "cat": "local_inference",
+ "for_who": "People running Qwen models locally on one or two RX 7900 XTX",
+ "hardware": "AMD RX 7900 XTX (gfx1100), one or two cards",
+ "id": "1408268005",
+ "install": "",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Tested on Linux, ROCm 7.10, RX 7900 XTX; Windows and other RDNA3 cards untested; Qwen4 serves one stream.",
+ "name": "nicejunjie/Strata-rdna3",
+ "platforms": [
+  "Linux"
+ ],
+ "pushed": "2026-12-22",
+ "stars": 220,
+ "subs": 2,
+ "threads": 8,
+ "url": "https://github.com/nicejunjie/Strata-rdna3",
+ "users": 7,
+ "what": "A fork of the Strata inference engine tuned to run Qwen models on one or two AMD RDNA3 GPUs."
+}

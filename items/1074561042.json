@@ -1,0 +1,23 @@
+{
+ "cat": "coding_agents",
+ "for_who": "Developers running coding agents on long, multi-step tasks",
+ "hardware": "",
+ "id": "1074561042",
+ "install": "brew install beads",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Default embedded mode allows a single writer; schema migration in 1.4.0 is one-way, so back up first.",
+ "name": "gastownhall/beads",
+ "platforms": [
+  "macOS",
+  "Linux",
+  "Windows"
+ ],
+ "pushed": "2026-12-22",
+ "stars": 29791,
+ "subs": 4,
+ "threads": 12,
+ "url": "https://github.com/gastownhall/beads",
+ "users": 11,
+ "what": "A Dolt-backed CLI issue tracker that gives coding agents persistent task memory as a dependency graph."
+}

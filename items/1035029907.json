@@ -1,0 +1,23 @@
+{
+ "cat": "coding_agents",
+ "for_who": "Developers who want a customizable coding agent",
+ "hardware": "",
+ "id": "1035029907",
+ "install": "npm install -g --ignore-scripts @earendil-works/pi-coding-agent",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Requires Node.js 22.19 or newer. No built-in permission system; runs with the launching user's permissions.",
+ "name": "earendil-works/pi",
+ "platforms": [
+  "macOS",
+  "Linux",
+  "Windows"
+ ],
+ "pushed": "2026-12-23",
+ "stars": 128626,
+ "subs": 4,
+ "threads": 4,
+ "url": "https://github.com/earendil-works/pi",
+ "users": 4,
+ "what": "An extensible terminal coding agent harness with libraries for multi-provider LLM access, agent runtime and terminal UI."
+}

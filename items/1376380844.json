@@ -1,0 +1,21 @@
+{
+ "cat": "local_inference",
+ "for_who": "Mac users running local LLMs for coding agents",
+ "hardware": "Apple silicon; desktop app needs M3 or newer",
+ "id": "1376380844",
+ "install": "brew install incoai/tap/splash",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "Desktop app needs Apple M3 or newer on macOS 26.4+. Server listens on localhost without authentication by default.",
+ "name": "incoai/splash",
+ "platforms": [
+  "macOS"
+ ],
+ "pushed": "2026-12-23",
+ "stars": 4770,
+ "subs": 10,
+ "threads": 22,
+ "url": "https://github.com/incoai/splash",
+ "users": 13,
+ "what": "Local inference engine for Apple silicon that serves coding agents and OpenAI- or Anthropic-compatible applications on one Mac."
+}

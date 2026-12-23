@@ -1,0 +1,21 @@
+{
+ "cat": "local_inference",
+ "for_who": "People converting documents into Markdown or JSON on their own hardware",
+ "hardware": "Works on GPU, CPU, or MPS",
+ "id": "712111618",
+ "install": "pip install marker-pdf",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "Needs Python 3.10+ and PyTorch; model weights are free only for research, personal use, startups under $5M.",
+ "name": "datalab-to/marker",
+ "platforms": [
+  "macOS"
+ ],
+ "pushed": "2026-12-17",
+ "stars": 41317,
+ "subs": 4,
+ "threads": 4,
+ "url": "https://github.com/datalab-to/marker",
+ "users": 4,
+ "what": "Converts PDFs, images and office documents to Markdown, JSON, chunks or HTML using local layout and OCR models."
+}

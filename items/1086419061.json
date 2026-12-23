@@ -1,0 +1,23 @@
+{
+ "cat": "coding_agents",
+ "for_who": "Developers adding long-term memory to AI agents and coding assistants",
+ "hardware": "",
+ "id": "1086419061",
+ "install": "pip install hindsight-all -U",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Intel Macs need hindsight-all-slim for the Python embedded install.",
+ "name": "hindsightai/hindsight",
+ "platforms": [
+  "Linux",
+  "macOS",
+  "Windows"
+ ],
+ "pushed": "2026-12-22",
+ "stars": 75924,
+ "subs": 2,
+ "threads": 3,
+ "url": "https://github.com/hindsightai/hindsight",
+ "users": 3,
+ "what": "A memory system for AI agents that stores, recalls and reflects on information, running self-hosted or as a cloud service."
+}

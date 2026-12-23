@@ -1,0 +1,19 @@
+{
+ "cat": "coding_agents",
+ "for_who": "Developers building software with coding agents like Claude Code or Codex",
+ "hardware": "",
+ "id": "1148788086",
+ "install": "claude plugin install mattpocock-skills@claude-plugins-official",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Install either the plugin or skills.sh copies per agent, not both; run the setup skill once per repo.",
+ "name": "mattpocock/skills",
+ "platforms": [],
+ "pushed": "2026-12-21",
+ "stars": 355583,
+ "subs": 17,
+ "threads": 36,
+ "url": "https://github.com/mattpocock/skills",
+ "users": 32,
+ "what": "A set of composable agent skills for coding agents, covering requirements interviews, specs, tickets, test-driven development, debugging and architecture review."
+}

@@ -1,0 +1,22 @@
+{
+ "cat": "local_inference",
+ "for_who": "People running Qwen models locally on 24 GB NVIDIA GPUs",
+ "hardware": "24 GB NVIDIA GPU, 16 GB RAM (Qwen4)",
+ "id": "1334946608",
+ "install": "git clone https://github.com/syv-ai/HyperQwen && cd HyperQwen/qwen4",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "Qwen4 setup needs a 24 GB NVIDIA card, Linux or WSL2, Docker, 60 GB disk, 16 GB memory.",
+ "name": "syv-ai/HyperQwen",
+ "platforms": [
+  "Linux",
+  "Windows"
+ ],
+ "pushed": "2026-12-14",
+ "stars": 2901,
+ "subs": 4,
+ "threads": 10,
+ "url": "https://github.com/syv-ai/HyperQwen",
+ "users": 9,
+ "what": "Serves Qwen models on consumer NVIDIA GPUs through patched vLLM and converted checkpoints, behind an OpenAI-compatible API."
+}

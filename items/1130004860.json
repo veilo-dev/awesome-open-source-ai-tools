@@ -1,0 +1,23 @@
+{
+ "cat": "coding_agents",
+ "for_who": "People running AI coding agents who want to prevent accidental data loss",
+ "hardware": "",
+ "id": "1130004860",
+ "install": "",
+ "license": "Other",
+ "license_kind": "custom",
+ "limits": "Codex CLI needs 0.125.0+; Aider support is limited to git hooks; Continue is detection only.",
+ "name": "Dicklesworthstone/destructive_command_guard",
+ "platforms": [
+  "Linux",
+  "macOS",
+  "Windows"
+ ],
+ "pushed": "2026-12-22",
+ "stars": 6458,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/Dicklesworthstone/destructive_command_guard",
+ "users": 5,
+ "what": "A hook for AI coding agents that blocks destructive shell, git and filesystem commands before they execute."
+}

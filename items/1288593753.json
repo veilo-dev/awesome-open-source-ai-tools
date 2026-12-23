@@ -1,0 +1,19 @@
+{
+ "cat": "media_generation",
+ "for_who": "ComfyUI users wanting depth, pose or edge control with Krea2",
+ "hardware": "",
+ "id": "1288593753",
+ "install": "",
+ "license": "",
+ "license_kind": "none",
+ "limits": "Needs a Control LoRA and matching control image; preprocessors not included; sampling fails without Control Apply.",
+ "name": "facok/comfyui-krea2-controlnet",
+ "platforms": [],
+ "pushed": "2026-07-04",
+ "stars": 276,
+ "subs": 2,
+ "threads": 3,
+ "url": "https://github.com/facok/comfyui-krea2-controlnet",
+ "users": 3,
+ "what": "ComfyUI nodes that run Krea2 Control LoRA inference by injecting a VAE-encoded control image latent during sampling."
+}

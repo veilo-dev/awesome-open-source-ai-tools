@@ -1,0 +1,24 @@
+{
+ "cat": "coding_agents",
+ "for_who": "Developers switching between coding agents, machines, or teammates",
+ "hardware": "",
+ "id": "1246148135",
+ "install": "",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Native Windows and Android (Termux) support is experimental.",
+ "name": "akitaonrails/ai-memory",
+ "platforms": [
+  "Linux",
+  "macOS",
+  "Windows",
+  "Android"
+ ],
+ "pushed": "2026-12-22",
+ "stars": 17258,
+ "subs": 4,
+ "threads": 4,
+ "url": "https://github.com/akitaonrails/ai-memory",
+ "users": 4,
+ "what": "A self-hosted server giving AI coding agents shared long-term memory, stored as git-backed markdown, with handoffs between agents."
+}

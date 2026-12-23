@@ -1,0 +1,19 @@
+{
+ "cat": "coding_agents",
+ "for_who": "Coding assistant users who find long replies hard to read",
+ "hardware": "",
+ "id": "1238120057",
+ "install": "claude plugin install i-have-adhd@i-have-adhd",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "",
+ "name": "ayghri/i-have-adhd",
+ "platforms": [],
+ "pushed": "2026-12-10",
+ "stars": 67487,
+ "subs": 7,
+ "threads": 13,
+ "url": "https://github.com/ayghri/i-have-adhd",
+ "users": 13,
+ "what": "A coding assistant skill that shapes replies to lead with the next action, number steps and drop closing filler."
+}

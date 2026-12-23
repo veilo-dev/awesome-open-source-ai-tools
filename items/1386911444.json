@@ -1,0 +1,21 @@
+{
+ "cat": "media_generation",
+ "for_who": "ComfyUI users making songs on their own computer",
+ "hardware": "Graphics card; model memory measured down to 6 GB",
+ "id": "1386911444",
+ "install": "comfy node install comfyui-plenio-music",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "Needs ComfyUI 0.41.0 or newer and a graphics card.",
+ "name": "jplenio/Plenio-Music-Production-System",
+ "platforms": [
+  "macOS"
+ ],
+ "pushed": "2026-12-22",
+ "stars": 185,
+ "subs": 2,
+ "threads": 4,
+ "url": "https://github.com/jplenio/Plenio-Music-Production-System",
+ "users": 3,
+ "what": "A ComfyUI suite that turns a text idea into a song with lyrics, editable score, cover art and mastering."
+}

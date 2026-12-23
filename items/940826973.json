@@ -1,0 +1,19 @@
+{
+ "cat": "media_generation",
+ "for_who": "ComfyUI users wanting ready-made workflows, and template contributors",
+ "hardware": "",
+ "id": "940826973",
+ "install": "",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "",
+ "name": "Comfy-Org/workflow_templates",
+ "platforms": [],
+ "pushed": "2026-12-23",
+ "stars": 1619,
+ "subs": 2,
+ "threads": 6,
+ "url": "https://github.com/Comfy-Org/workflow_templates",
+ "users": 6,
+ "what": "Hosts the official ComfyUI workflow templates and subgraph blueprints."
+}

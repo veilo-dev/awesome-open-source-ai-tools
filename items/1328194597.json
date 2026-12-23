@@ -1,0 +1,19 @@
+{
+ "cat": "media_generation",
+ "for_who": "ComfyUI users making long multi-scene MiniMax H3 videos",
+ "hardware": "",
+ "id": "1328194597",
+ "install": "",
+ "license": "GPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "Models not included. Current ComfyUI with native MiniMax H3 guide support and ffmpeg on PATH recommended.",
+ "name": "ethanfel/ComfyUI-MiniMaxH3-Context-Loop",
+ "platforms": [],
+ "pushed": "2026-10-14",
+ "stars": 598,
+ "subs": 2,
+ "threads": 5,
+ "url": "https://github.com/ethanfel/ComfyUI-MiniMaxH3-Context-Loop",
+ "users": 3,
+ "what": "ComfyUI nodes that build multi-scene MiniMax H3 videos, with per-scene review, retry, checkpointing, resume and final assembly."
+}

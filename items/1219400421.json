@@ -1,0 +1,19 @@
+{
+ "cat": "media_generation",
+ "for_who": "Game developers making 2D sprites with coding agents",
+ "hardware": "",
+ "id": "1219400421",
+ "install": "",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Needs a coding agent (Claude Code, Codex or Grok) and an available image generation route.",
+ "name": "0x0funky/agent-sprite-forge",
+ "platforms": [],
+ "pushed": "2026-12-05",
+ "stars": 6958,
+ "subs": 2,
+ "threads": 3,
+ "url": "https://github.com/0x0funky/agent-sprite-forge",
+ "users": 3,
+ "what": "Agent skills that generate 2D character sprite sets from an approved still and export them for Godot, Aseprite or web games."
+}

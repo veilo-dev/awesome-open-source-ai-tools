@@ -1,0 +1,19 @@
+{
+ "cat": "local_inference",
+ "for_who": "People parsing long scanned documents and PDFs on NVIDIA GPUs",
+ "hardware": "NVIDIA GPU; tested on A800-80GB",
+ "id": "1273138090",
+ "install": "",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Transformers setup tested with Python 3.10 and pinned packages on an NVIDIA A800-80GB.",
+ "name": "baidu/Unlimited-OCR",
+ "platforms": [],
+ "pushed": "2026-12-16",
+ "stars": 33804,
+ "subs": 3,
+ "threads": 3,
+ "url": "https://github.com/baidu/Unlimited-OCR",
+ "users": 3,
+ "what": "OCR model that parses multi-page documents in one request, with inference through Transformers or SGLang."
+}

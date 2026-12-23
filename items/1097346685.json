@@ -1,0 +1,19 @@
+{
+ "cat": "coding_agents",
+ "for_who": "Developers building user interfaces with AI coding agents",
+ "hardware": "",
+ "id": "1097346685",
+ "install": "npx impeccable install",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "Live mode edits only a local checkout; JSX and TSX source files get pattern rules only.",
+ "name": "pbakaus/impeccable",
+ "platforms": [],
+ "pushed": "2026-12-22",
+ "stars": 129818,
+ "subs": 8,
+ "threads": 9,
+ "url": "https://github.com/pbakaus/impeccable",
+ "users": 9,
+ "what": "Adds design commands, review tools and a rule-based detector for UI flaws to AI coding agents."
+}

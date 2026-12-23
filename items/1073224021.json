@@ -1,0 +1,19 @@
+{
+ "cat": "coding_agents",
+ "for_who": "Developers using AI coding agents like Claude Code, Cursor or Codex",
+ "hardware": "",
+ "id": "1073224021",
+ "install": "/plugin marketplace add EveryInc/compound-engineering-plugin",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Not listed in Codex's built-in plugin marketplace yet; it must be added as a custom marketplace.",
+ "name": "EveryInc/compound-engineering-plugin",
+ "platforms": [],
+ "pushed": "2026-12-22",
+ "stars": 26540,
+ "subs": 2,
+ "threads": 3,
+ "url": "https://github.com/EveryInc/compound-engineering-plugin",
+ "users": 3,
+ "what": "A plugin of skills for AI coding agents covering brainstorming, planning, building, code review and recording learnings for later changes."
+}

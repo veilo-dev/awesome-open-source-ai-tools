@@ -1,0 +1,19 @@
+{
+ "cat": "coding_agents",
+ "for_who": "Developers using AI coding agents such as Claude Code, Cursor or Codex",
+ "hardware": "",
+ "id": "1158722119",
+ "install": "npx skills add addyosmani/agent-skills",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Native Codex plugin needs Codex CLI v0.122+; lifecycle slash commands do not appear in Copilot.",
+ "name": "addyosmani/agent-skills",
+ "platforms": [],
+ "pushed": "2026-12-22",
+ "stars": 126319,
+ "subs": 7,
+ "threads": 7,
+ "url": "https://github.com/addyosmani/agent-skills",
+ "users": 7,
+ "what": "A pack of engineering workflow skills and slash commands that guide AI coding agents through defining, building, testing, reviewing and shipping."
+}

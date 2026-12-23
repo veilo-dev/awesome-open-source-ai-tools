@@ -1,0 +1,22 @@
+{
+ "cat": "local_inference",
+ "for_who": "People running large language models on limited GPU memory",
+ "hardware": "4GB GPU for 70B models; Apple silicon on macOS",
+ "id": "652712035",
+ "install": "pip install airllm",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "Needs ample disk space for layer splitting; macOS requires Apple silicon and supports only Llama-style models.",
+ "name": "lyogavin/airllm",
+ "platforms": [
+  "macOS",
+  "Linux"
+ ],
+ "pushed": "2026-12-22",
+ "stars": 44572,
+ "subs": 2,
+ "threads": 3,
+ "url": "https://github.com/lyogavin/airllm",
+ "users": 3,
+ "what": "Runs and trains large language models on small-VRAM GPUs by streaming model layers from disk."
+}

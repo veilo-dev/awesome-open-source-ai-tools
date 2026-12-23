@@ -1,0 +1,24 @@
+{
+ "cat": "local_inference",
+ "for_who": "People running or fine-tuning AI models on their own hardware",
+ "hardware": "NVIDIA, AMD, Intel GPUs or CPUs; multi-GPU supported",
+ "id": "725205304",
+ "install": "",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "Server-side tools are on by default when exposed remotely; Codex lean mode requires Codex 0.147.0 or newer.",
+ "name": "unslothai/unsloth",
+ "platforms": [
+  "Windows",
+  "macOS",
+  "Linux",
+  "Web"
+ ],
+ "pushed": "2026-12-23",
+ "stars": 84975,
+ "subs": 2,
+ "threads": 3,
+ "url": "https://github.com/unslothai/unsloth",
+ "users": 3,
+ "what": "Desktop app, web UI and code library for running and fine-tuning LLMs, diffusion and audio models locally."
+}

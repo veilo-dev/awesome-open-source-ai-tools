@@ -1,0 +1,22 @@
+{
+ "cat": "local_inference",
+ "for_who": "People running local LLMs on RTX 30-series or A100/A30 GPUs",
+ "hardware": "NVIDIA sm_86, sm_80 or sm_89 GPU; AVX2 on Linux",
+ "id": "1490575347",
+ "install": "git clone https://github.com/dunkman/Basalt-Ampere && cd Basalt-Ampere",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Needs Ampere or Ada NVIDIA GPU, R580+ driver, CUDA 13 cuBLAS, and enough RAM for overflow experts.",
+ "name": "dunkman/Basalt-Ampere",
+ "platforms": [
+  "Linux",
+  "Windows"
+ ],
+ "pushed": "2026-12-23",
+ "stars": 205,
+ "subs": 2,
+ "threads": 6,
+ "url": "https://github.com/dunkman/Basalt-Ampere",
+ "users": 4,
+ "what": "Local LLM inference engine for NVIDIA Ampere and Ada GPUs, offloading overflow MoE experts to system RAM."
+}

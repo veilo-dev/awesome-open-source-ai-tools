@@ -1,0 +1,22 @@
+{
+ "cat": "local_inference",
+ "for_who": "People running language models on their own hardware or servers",
+ "hardware": "",
+ "id": "612354784",
+ "install": "",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "",
+ "name": "ggml-org/llama.cpp",
+ "platforms": [
+  "Windows",
+  "Android"
+ ],
+ "pushed": "2026-12-23",
+ "stars": 140295,
+ "subs": 5,
+ "threads": 20,
+ "url": "https://github.com/ggml-org/llama.cpp",
+ "users": 20,
+ "what": "A C/C++ engine that runs LLM and multimodal model inference locally or in the cloud, with an OpenAI-compatible server."
+}

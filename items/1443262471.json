@@ -1,0 +1,19 @@
+{
+ "cat": "coding_agents",
+ "for_who": "Claude Code users on Opus or Fable models",
+ "hardware": "",
+ "id": "1443262471",
+ "install": "claude plugin install effort-pilot --marketplace vadympetryshyn/effort-pilot",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Works on Opus and Fable; needs a recent Claude Code; stands aside where switching effort would rewrite the prompt cache.",
+ "name": "vadympetryshyn/effort-pilot",
+ "platforms": [],
+ "pushed": "2026-12-23",
+ "stars": 11,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/vadympetryshyn/effort-pilot",
+ "users": 3,
+ "what": "A Claude Code plugin that automatically sets the reasoning effort for each turn based on what the message asks."
+}

@@ -1,0 +1,19 @@
+{
+ "cat": "media_generation",
+ "for_who": "ComfyUI users with multiple GPUs generating images or video",
+ "hardware": "Multiple GPUs; NVIDIA NCCL or AMD ROCm",
+ "id": "1026113385",
+ "install": "",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "Sequence parallelism alone loads full weights on each GPU; FSDP needs PyTorch 2.8.1; InfiniBand/RoCE untested.",
+ "name": "komikndr/raylight",
+ "platforms": [],
+ "pushed": "2026-12-20",
+ "stars": 502,
+ "subs": 3,
+ "threads": 4,
+ "url": "https://github.com/komikndr/raylight",
+ "users": 4,
+ "what": "ComfyUI multi-GPU nodes that split image or video sequences and model weights across GPUs using Ray."
+}

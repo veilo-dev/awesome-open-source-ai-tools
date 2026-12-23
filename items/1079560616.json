@@ -1,0 +1,23 @@
+{
+ "cat": "coding_agents",
+ "for_who": "Developers sandboxing AI agents, MCP servers and shell commands",
+ "hardware": "",
+ "id": "1079560616",
+ "install": "npm install -g @anthropic-ai/sandbox-runtime",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "Beta research preview; APIs and configuration formats may change.",
+ "name": "anthropics/sandbox-runtime",
+ "platforms": [
+  "macOS",
+  "Linux",
+  "Windows"
+ ],
+ "pushed": "2026-12-23",
+ "stars": 7646,
+ "subs": 2,
+ "threads": 3,
+ "url": "https://github.com/anthropics/sandbox-runtime",
+ "users": 3,
+ "what": "Enforces filesystem and network restrictions on agents, MCP servers and other processes at the OS level, without containers."
+}

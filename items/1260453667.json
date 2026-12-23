@@ -1,0 +1,19 @@
+{
+ "cat": "media_generation",
+ "for_who": "ComfyUI users editing or upscaling images with AI models",
+ "hardware": "",
+ "id": "1260453667",
+ "install": "",
+ "license": "",
+ "license_kind": "none",
+ "limits": "Source and output must be similar with at least 10 matching points; may add thin duplicated-pixel edge strips.",
+ "name": "Mozer/ComfyUI-PixelDriftFix",
+ "platforms": [],
+ "pushed": "2026-11-08",
+ "stars": 75,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/Mozer/ComfyUI-PixelDriftFix",
+ "users": 3,
+ "what": "ComfyUI custom node that realigns edited or upscaled images to the source image to correct pixel drift, stretching and cropping."
+}

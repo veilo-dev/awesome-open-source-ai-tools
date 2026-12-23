@@ -1,0 +1,21 @@
+{
+ "cat": "media_generation",
+ "for_who": "People generating media locally on GPUs with limited VRAM",
+ "hardware": "NVIDIA GTX 10XX+ or AMD RDNA 2+; 4 GB VRAM minimum",
+ "id": "940296815",
+ "install": "",
+ "license": "Other",
+ "license_kind": "custom",
+ "limits": "Low-VRAM operation covers select models only, from 4 GB VRAM and 8 GB RAM.",
+ "name": "deepbeepmeep/WanGP",
+ "platforms": [
+  "Web"
+ ],
+ "pushed": "2026-12-21",
+ "stars": 13508,
+ "subs": 2,
+ "threads": 8,
+ "url": "https://github.com/deepbeepmeep/WanGP",
+ "users": 6,
+ "what": "A web app that runs open-source models locally to generate video, images, music, speech and 3D assets."
+}

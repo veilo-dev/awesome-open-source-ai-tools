@@ -1,0 +1,19 @@
+{
+ "cat": "local_inference",
+ "for_who": "People serving large LLMs on RTX PRO 6000 Blackwell GPUs",
+ "hardware": "RTX PRO 6000 Blackwell (96 GB), PCIe multi-GPU",
+ "id": "1176907145",
+ "install": "",
+ "license": "",
+ "license_kind": "none",
+ "limits": "Most measurements target RTX PRO 6000 Blackwell 96 GB cards, usually in 4, 8 or 16-GPU PCIe systems.",
+ "name": "local-inference-lab/rtx6kpro",
+ "platforms": [],
+ "pushed": "2026-12-22",
+ "stars": 1262,
+ "subs": 2,
+ "threads": 6,
+ "url": "https://github.com/local-inference-lab/rtx6kpro",
+ "users": 5,
+ "what": "A wiki of Docker builds, vLLM and SGLang runbooks and benchmark tables for running large LLMs on RTX PRO 6000 GPUs."
+}

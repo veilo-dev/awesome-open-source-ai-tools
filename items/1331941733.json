@@ -1,0 +1,19 @@
+{
+ "cat": "media_generation",
+ "for_who": "ComfyUI users fixing poor distant faces in MiniMax H3 video",
+ "hardware": "",
+ "id": "1331941733",
+ "install": "git clone https://github.com/Carasibana/ComfyUI-H3-FaceRefine.git",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Requires ComfyUI with MiniMax H3 support and a user-supplied face detector model.",
+ "name": "Carasibana/ComfyUI-H3-FaceRefine",
+ "platforms": [],
+ "pushed": "2026-12-18",
+ "stars": 700,
+ "subs": 2,
+ "threads": 3,
+ "url": "https://github.com/Carasibana/ComfyUI-H3-FaceRefine",
+ "users": 3,
+ "what": "ComfyUI nodes that track small faces in MiniMax H3 video, regenerate the face crops with H3, and composite them back."
+}

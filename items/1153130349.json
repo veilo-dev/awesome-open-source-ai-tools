@@ -1,0 +1,26 @@
+{
+ "cat": "coding_agents",
+ "for_who": "Developers running several coding agents, including remotely from a phone",
+ "hardware": "",
+ "id": "1153130349",
+ "install": "npx t3@latest",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Needs at least one coding agent already installed and signed in.",
+ "name": "pingdotgg/t3code",
+ "platforms": [
+  "macOS",
+  "Windows",
+  "Linux",
+  "Android",
+  "iOS",
+  "Web"
+ ],
+ "pushed": "2026-12-23",
+ "stars": 108998,
+ "subs": 5,
+ "threads": 7,
+ "url": "https://github.com/pingdotgg/t3code",
+ "users": 7,
+ "what": "Runs coding agents such as Claude Code and Codex on your machine, controlled from desktop, web, or phone."
+}

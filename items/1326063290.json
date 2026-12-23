@@ -1,0 +1,19 @@
+{
+ "cat": "media_generation",
+ "for_who": "ComfyUI users making long videos with MiniMax H3",
+ "hardware": "",
+ "id": "1326063290",
+ "install": "",
+ "license": "GPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "Requires ComfyUI 0.34.0 or newer (version 0.3.1 covers older); chained clips must share the same resolution.",
+ "name": "NikoDemon80/ComfyUI-H3-Motion-Context",
+ "platforms": [],
+ "pushed": "2026-12-12",
+ "stars": 1541,
+ "subs": 2,
+ "threads": 6,
+ "url": "https://github.com/NikoDemon80/ComfyUI-H3-Motion-Context",
+ "users": 6,
+ "what": "ComfyUI nodes that chain MiniMax H3 video clips so motion and audio continue across the join."
+}

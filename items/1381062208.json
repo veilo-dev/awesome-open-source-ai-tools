@@ -1,0 +1,21 @@
+{
+ "cat": "local_inference",
+ "for_who": "M1 or M2 Mac owners running local models for coding agents",
+ "hardware": "M1 or M2 Mac; 16 to 64 GB by model",
+ "id": "1381062208",
+ "install": "",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "Needs macOS 26.4 or later; latest release tested only on a 64 GB M1 Max.",
+ "name": "paperniuk/splash",
+ "platforms": [
+  "macOS"
+ ],
+ "pushed": "2026-12-23",
+ "stars": 561,
+ "subs": 2,
+ "threads": 5,
+ "url": "https://github.com/paperniuk/splash",
+ "users": 5,
+ "what": "Unofficial port of Inco's Splash inference engine that serves local models to agents and API clients on M1/M2 Macs."
+}

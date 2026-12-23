@@ -1,0 +1,23 @@
+{
+ "cat": "coding_agents",
+ "for_who": "Developers wanting a terminal coding agent with ChatGPT plans or API keys",
+ "hardware": "",
+ "id": "965415649",
+ "install": "npm install -g @openai/codex",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "Using an API key instead of ChatGPT sign-in requires additional setup.",
+ "name": "openai/codex",
+ "platforms": [
+  "macOS",
+  "Windows",
+  "Linux"
+ ],
+ "pushed": "2026-12-23",
+ "stars": 139710,
+ "subs": 3,
+ "threads": 3,
+ "url": "https://github.com/openai/codex",
+ "users": 3,
+ "what": "A coding agent from OpenAI that runs in the terminal on your own computer."
+}

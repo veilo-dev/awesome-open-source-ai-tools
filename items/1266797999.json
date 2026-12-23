@@ -1,0 +1,19 @@
+{
+ "cat": "coding_agents",
+ "for_who": "Developers using AI coding agents who want smaller code changes",
+ "hardware": "",
+ "id": "1266797999",
+ "install": "codex plugin marketplace add DietrichGebert/ponytail",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "The status band needs Claude Code 2.1.290 or later; not shown in VS Code chat, cloud sessions or `claude -p`.",
+ "name": "DietrichGebert/ponytail",
+ "platforms": [],
+ "pushed": "2026-12-14",
+ "stars": 218425,
+ "subs": 9,
+ "threads": 18,
+ "url": "https://github.com/DietrichGebert/ponytail",
+ "users": 17,
+ "what": "A prompt skill and plugin that directs AI coding agents to reuse existing code and write only what the task needs."
+}

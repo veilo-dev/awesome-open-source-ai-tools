@@ -1,0 +1,23 @@
+{
+ "cat": "coding_agents",
+ "for_who": "DaVinci Resolve editors who want AI assistants to operate it",
+ "hardware": "",
+ "id": "950355259",
+ "install": "npx davinci-resolve-mcp setup",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "External scripting needs Resolve Studio; the free edition needs an in-app bridge, treated as a 21.0.x path.",
+ "name": "samuelgursky/davinci-resolve-mcp",
+ "platforms": [
+  "macOS",
+  "Windows",
+  "Linux"
+ ],
+ "pushed": "2026-12-22",
+ "stars": 4939,
+ "subs": 4,
+ "threads": 4,
+ "url": "https://github.com/samuelgursky/davinci-resolve-mcp",
+ "users": 3,
+ "what": "MCP server that lets AI assistants control DaVinci Resolve Studio through its official Scripting API."
+}

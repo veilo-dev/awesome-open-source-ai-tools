@@ -1,0 +1,21 @@
+{
+ "cat": "local_inference",
+ "for_who": "People running large open-weight models on Macs, DGX Spark or Strix Halo",
+ "hardware": "Macs with 64–96 GB+, NVIDIA CUDA, or Strix Halo",
+ "id": "1231148626",
+ "install": "",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Beta quality; not a general GGUF runner, only the project's own GGUF files work.",
+ "name": "antirez/ds4",
+ "platforms": [
+  "macOS"
+ ],
+ "pushed": "2026-12-19",
+ "stars": 25239,
+ "subs": 3,
+ "threads": 5,
+ "url": "https://github.com/antirez/ds4",
+ "users": 3,
+ "what": "Native inference engine that runs selected large language models on Metal, CUDA and ROCm, with an HTTP server and coding agent."
+}

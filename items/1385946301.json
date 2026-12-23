@@ -1,0 +1,23 @@
+{
+ "cat": "local_inference",
+ "for_who": "People running large MoE models on consumer GPUs or Macs",
+ "hardware": "NVIDIA, AMD, Intel Arc or Apple Silicon; varies by model",
+ "id": "1385946301",
+ "install": "curl -fsSL --connect-timeout 15 --max-time 120 https://github.com/Niko1221/Strata/releases/latest/download/install.sh -o install.sh && sh install.sh",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Memory needs vary by model; for example, the Ling 3.2 Air pack needs 96 GiB+ RAM or 128 GiB unified memory.",
+ "name": "Niko1221/Strata",
+ "platforms": [
+  "Windows",
+  "Linux",
+  "macOS"
+ ],
+ "pushed": "2026-12-23",
+ "stars": 67988,
+ "subs": 14,
+ "threads": 99,
+ "url": "https://github.com/Niko1221/Strata",
+ "users": 89,
+ "what": "Runs large AI models locally through a desktop or terminal app, overflowing to RAM or SSD, with OpenAI- and Anthropic-compatible APIs."
+}

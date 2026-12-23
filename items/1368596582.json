@@ -1,0 +1,21 @@
+{
+ "cat": "coding_agents",
+ "for_who": "Developers who design and review software with coding agents",
+ "hardware": "",
+ "id": "1368596582",
+ "install": "agy plugin install https://github.com/google/elephant-goldfish-model",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "Reviews require fresh subagent contexts; they do not replace tests or human judgment.",
+ "name": "google/elephant-goldfish-model",
+ "platforms": [
+  "Web"
+ ],
+ "pushed": "2026-12-22",
+ "stars": 28000,
+ "subs": 4,
+ "threads": 4,
+ "url": "https://github.com/google/elephant-goldfish-model",
+ "users": 4,
+ "what": "A plugin for AI assistants that drafts design specifications with project context and reviews them using fresh subagents."
+}

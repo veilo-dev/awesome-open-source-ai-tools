@@ -1,0 +1,19 @@
+{
+ "cat": "eval_utilities",
+ "for_who": "People preparing documents as text input for LLMs",
+ "hardware": "",
+ "id": "888092115",
+ "install": "pip install 'markitdown[all]'",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Requires Python 3.10–3.14. Image captioning and speech transcription rely on web services. Not for high-fidelity human-readable conversion.",
+ "name": "microsoft/markitdown",
+ "platforms": [],
+ "pushed": "2026-12-14",
+ "stars": 203770,
+ "subs": 3,
+ "threads": 3,
+ "url": "https://github.com/microsoft/markitdown",
+ "users": 3,
+ "what": "Python utility that converts PDFs, Office files, images, audio and other formats to Markdown for LLM pipelines."
+}

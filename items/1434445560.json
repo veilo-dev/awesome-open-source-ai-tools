@@ -1,0 +1,21 @@
+{
+ "cat": "media_generation",
+ "for_who": "ComfyUI users with NVIDIA GPUs who want video character swaps",
+ "hardware": "NVIDIA GPU; tested on RTX 4060 Ti 16GB, 64GB RAM",
+ "id": "1434445560",
+ "install": "",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Needs an NVIDIA GPU, ComfyUI 0.41.2+, Node.js 22.6+, Python and custom nodes; uploads capped at 512 MB.",
+ "name": "D3voz/openjutsu",
+ "platforms": [
+  "Windows"
+ ],
+ "pushed": "2026-10-30",
+ "stars": 2960,
+ "subs": 3,
+ "threads": 5,
+ "url": "https://github.com/D3voz/openjutsu",
+ "users": 5,
+ "what": "Swaps characters or objects in videos locally, using a Next.js front end over ComfyUI workflows with MiniMax H3."
+}

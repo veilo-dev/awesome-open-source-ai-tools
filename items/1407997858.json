@@ -1,0 +1,22 @@
+{
+ "cat": "local_inference",
+ "for_who": "People running large MoE models on consumer or workstation GPUs",
+ "hardware": "NVIDIA, AMD or Intel Arc GPU, from 8 GB VRAM",
+ "id": "1407997858",
+ "install": "git clone https://github.com/mw00/project-maya.git && cd project-maya",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Each supported model has its own engine; concurrent requests (up to 8) are listed only for certain models.",
+ "name": "mw00/project-maya",
+ "platforms": [
+  "Windows",
+  "Linux"
+ ],
+ "pushed": "2026-12-23",
+ "stars": 4414,
+ "subs": 2,
+ "threads": 20,
+ "url": "https://github.com/mw00/project-maya",
+ "users": 17,
+ "what": "Runs large mixture-of-experts models locally by spreading experts across GPU, RAM and SSD, with OpenAI- and Anthropic-compatible APIs."
+}

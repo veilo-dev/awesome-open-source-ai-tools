@@ -1,0 +1,19 @@
+{
+ "cat": "eval_utilities",
+ "for_who": "Power users chatting or roleplaying with LLMs",
+ "hardware": "",
+ "id": "599524116",
+ "install": "",
+ "license": "AGPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "",
+ "name": "SillyTavern/SillyTavern",
+ "platforms": [],
+ "pushed": "2026-12-23",
+ "stars": 37058,
+ "subs": 3,
+ "threads": 3,
+ "url": "https://github.com/SillyTavern/SillyTavern",
+ "users": 3,
+ "what": "A front end interface for interacting with large language models, aimed at power users."
+}

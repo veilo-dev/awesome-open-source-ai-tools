@@ -1,0 +1,22 @@
+{
+ "cat": "local_inference",
+ "for_who": "People training LoRAs for image and video models on consumer GPUs",
+ "hardware": "Consumer GPUs down to 8 GB VRAM",
+ "id": "1216463076",
+ "install": "",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "MiniMax H3 Image full fine-tuning needs a card with at least 24 GB.",
+ "name": "shootthesound/Fizgig",
+ "platforms": [
+  "Windows",
+  "Linux"
+ ],
+ "pushed": "2026-12-23",
+ "stars": 911,
+ "subs": 1,
+ "threads": 6,
+ "url": "https://github.com/shootthesound/Fizgig",
+ "users": 5,
+ "what": "Trains, fine-tunes, repairs and extracts LoRAs for image, video and music generation models."
+}

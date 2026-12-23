@@ -1,0 +1,23 @@
+{
+ "cat": "local_inference",
+ "for_who": "People running local LLMs on consumer NVIDIA GPUs or Macs",
+ "hardware": "NVIDIA RTX 20–50, or Apple Silicon Mac with 32 GB+",
+ "id": "1441928538",
+ "install": "",
+ "license": "Other",
+ "license_kind": "custom",
+ "limits": "Mac is text only; AMD only build-checked; commercial use needs written permission; Qwen4 needs about 32 GB free RAM.",
+ "name": "DevDock-AI/Speedy",
+ "platforms": [
+  "Linux",
+  "Windows",
+  "macOS"
+ ],
+ "pushed": "2026-12-15",
+ "stars": 170,
+ "subs": 3,
+ "threads": 8,
+ "url": "https://github.com/DevDock-AI/Speedy",
+ "users": 4,
+ "what": "Runs open-weight LLMs on NVIDIA gaming GPUs or Apple Silicon Macs, serving OpenAI and Anthropic compatible APIs to coding agents."
+}

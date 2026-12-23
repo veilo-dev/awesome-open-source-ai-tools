@@ -1,0 +1,25 @@
+{
+ "cat": "coding_agents",
+ "for_who": "Developers running several coding agents with their own subscriptions",
+ "hardware": "",
+ "id": "1183888342",
+ "install": "",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Requires your own coding agent, such as Claude Code or Codex.",
+ "name": "stablyai/orca",
+ "platforms": [
+  "macOS",
+  "Windows",
+  "Linux",
+  "iOS",
+  "Android"
+ ],
+ "pushed": "2026-12-23",
+ "stars": 205593,
+ "subs": 3,
+ "threads": 4,
+ "url": "https://github.com/stablyai/orca",
+ "users": 4,
+ "what": "An agent IDE that runs CLI coding agents in parallel worktrees, with orchestration, diff review, remote hosts and a mobile app."
+}

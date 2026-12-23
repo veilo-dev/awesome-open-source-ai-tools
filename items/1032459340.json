@@ -1,0 +1,23 @@
+{
+ "cat": "coding_agents",
+ "for_who": "Developers and teams planning work with AI coding assistants",
+ "hardware": "",
+ "id": "1032459340",
+ "install": "npm install -g @fission-ai/openspec@latest",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "npm install needs Node.js 22.20.0 or higher; Stores are in beta; works best with high-reasoning models.",
+ "name": "Fission-AI/OpenSpec",
+ "platforms": [
+  "macOS",
+  "Linux",
+  "Windows"
+ ],
+ "pushed": "2026-12-23",
+ "stars": 77659,
+ "subs": 2,
+ "threads": 4,
+ "url": "https://github.com/Fission-AI/OpenSpec",
+ "users": 3,
+ "what": "Adds a spec layer to AI coding assistants so proposals, requirements, design and tasks are agreed before code is written."
+}

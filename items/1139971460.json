@@ -1,0 +1,23 @@
+{
+ "cat": "coding_agents",
+ "for_who": "Developers using AI coding agents who want to cut token usage",
+ "hardware": "",
+ "id": "1139971460",
+ "install": "brew install rtk",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "By default, built-in tools like Read, Grep and Glob are not compressed; only shell commands are rewritten.",
+ "name": "rtk-ai/rtk",
+ "platforms": [
+  "macOS",
+  "Linux",
+  "Windows"
+ ],
+ "pushed": "2026-12-18",
+ "stars": 90837,
+ "subs": 4,
+ "threads": 5,
+ "url": "https://github.com/rtk-ai/rtk",
+ "users": 5,
+ "what": "A command-line proxy that compresses output from shell commands, such as tests, diffs and logs, before AI coding agents read it."
+}

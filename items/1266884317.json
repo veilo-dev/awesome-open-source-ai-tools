@@ -1,0 +1,22 @@
+{
+ "cat": "coding_agents",
+ "for_who": "Developers running several coding agent tasks in parallel",
+ "hardware": "",
+ "id": "1266884317",
+ "install": "git clone https://github.com/kunchenguid/firstmate && cd firstmate && claude",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Requires git, a signed-in GitHub CLI and a supported coding agent; macOS or Linux.",
+ "name": "kunchenguid/firstmate",
+ "platforms": [
+  "macOS",
+  "Linux"
+ ],
+ "pushed": "2026-12-17",
+ "stars": 9767,
+ "subs": 4,
+ "threads": 7,
+ "url": "https://github.com/kunchenguid/firstmate",
+ "users": 6,
+ "what": "Lets one agent direct a crew of coding agents, each in its own git worktree, returning pull requests for review."
+}

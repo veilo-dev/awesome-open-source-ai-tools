@@ -1,0 +1,24 @@
+{
+ "cat": "local_inference",
+ "for_who": "People running audio models locally without Python environments",
+ "hardware": "NVIDIA, AMD, Apple Silicon or CPU-only",
+ "id": "1278235302",
+ "install": "",
+ "license": "Other",
+ "license_kind": "custom",
+ "limits": "",
+ "name": "0xShug0/audio.cpp",
+ "platforms": [
+  "Windows",
+  "Linux",
+  "macOS",
+  "Web"
+ ],
+ "pushed": "2026-12-23",
+ "stars": 4966,
+ "subs": 4,
+ "threads": 7,
+ "url": "https://github.com/0xShug0/audio.cpp",
+ "users": 7,
+ "what": "A C++ inference framework built on ggml that runs audio models locally, including speech synthesis, recognition and music generation."
+}

@@ -1,0 +1,19 @@
+{
+ "cat": "media_generation",
+ "for_who": "Game and 3D creators using coding agents to build rigged models",
+ "hardware": "",
+ "id": "1445339232",
+ "install": "",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Experiments with no endpoint yet; needs Blender; cached source meshes for generated-mesh experiments are not included.",
+ "name": "apekshik/anymachine",
+ "platforms": [],
+ "pushed": "2026-12-09",
+ "stars": 1690,
+ "subs": 4,
+ "threads": 5,
+ "url": "https://github.com/apekshik/anymachine",
+ "users": 4,
+ "what": "Experimental Blender Python scripts and an agent pipeline for building rigged, animated 3D machines from reference images or generated meshes."
+}

@@ -1,0 +1,23 @@
+{
+ "cat": "coding_agents",
+ "for_who": "People running coding agents on local models with small context windows",
+ "hardware": "No GPU needed for the proxy itself",
+ "id": "1406280915",
+ "install": "pip install mnemonic-proxy",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Needs Python 3.10+, a running model server with 16K+ context and tool calling; search matches words, not meaning.",
+ "name": "lastreload/mnemonic-proxy",
+ "platforms": [
+  "Linux",
+  "macOS",
+  "Windows"
+ ],
+ "pushed": "2026-12-22",
+ "stars": 100,
+ "subs": 3,
+ "threads": 13,
+ "url": "https://github.com/lastreload/mnemonic-proxy",
+ "users": 4,
+ "what": "A proxy between coding agent and model server that moves old tool outputs into a SQLite archive, recallable on demand."
+}

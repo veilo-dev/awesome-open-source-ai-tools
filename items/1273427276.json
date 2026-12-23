@@ -1,0 +1,19 @@
+{
+ "cat": "coding_agents",
+ "for_who": "Developers auditing their own code security with coding agents",
+ "hardware": "",
+ "id": "1273427276",
+ "install": "git clone https://github.com/cloudflare/security-audit-skill.git ~/src/security-audit-skill",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Needs a coding agent with sub-agents, Node.js 18+ and git; default audit runs no code, so confirm findings.",
+ "name": "cloudflare/security-audit-skill",
+ "platforms": [],
+ "pushed": "2026-12-17",
+ "stars": 89698,
+ "subs": 10,
+ "threads": 12,
+ "url": "https://github.com/cloudflare/security-audit-skill",
+ "users": 11,
+ "what": "A coding-agent skill that audits codebases for security defects, reviews changes in CI, and can reproduce findings in a sandbox."
+}

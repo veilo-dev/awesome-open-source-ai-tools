@@ -1,0 +1,19 @@
+{
+ "cat": "media_generation",
+ "for_who": "ComfyUI users generating video or images with MiniMax-H3 or flow models",
+ "hardware": "",
+ "id": "1336567659",
+ "install": "git clone https://github.com/StanLukuvka/ComfyUI-SPEED.git",
+ "license": "Other",
+ "license_kind": "custom",
+ "limits": "Noncommercial license; KSampler nodes need flow models; masked denoising only for LTX-2.x image-to-video and guides.",
+ "name": "StanLukuvka/ComfyUI-SPEED-Sampler",
+ "platforms": [],
+ "pushed": "2026-11-20",
+ "stars": 132,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/StanLukuvka/ComfyUI-SPEED-Sampler",
+ "users": 3,
+ "what": "ComfyUI sampler nodes that start denoising at low resolution and increase it progressively to speed up video and image generation."
+}

@@ -1,0 +1,19 @@
+{
+ "cat": "local_inference",
+ "for_who": "AMD Strix Halo owners running local models for coding agents",
+ "hardware": "AMD Strix Halo; measured on Ryzen AI Max+ 395, 128 GB",
+ "id": "1347320778",
+ "install": "",
+ "license": "Other",
+ "license_kind": "custom",
+ "limits": "Runs only on one GPU type (AMD Strix Halo); BIOS dedicated VRAM carve-out should be set to minimum.",
+ "name": "peonist-ai/halogen-flash-server",
+ "platforms": [],
+ "pushed": "2026-12-23",
+ "stars": 1676,
+ "subs": 3,
+ "threads": 9,
+ "url": "https://github.com/peonist-ai/halogen-flash-server",
+ "users": 5,
+ "what": "Inference server running Qwen models on AMD Strix Halo, exposing OpenAI and Anthropic compatible APIs."
+}

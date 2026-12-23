@@ -1,0 +1,21 @@
+{
+ "cat": "coding_agents",
+ "for_who": "Claude users who want ready-made skills or examples for writing their own",
+ "hardware": "",
+ "id": "1061953414",
+ "install": "/plugin marketplace add anthropics/skills",
+ "license": "",
+ "license_kind": "none",
+ "limits": "For demonstration and educational purposes only; behavior in Claude may differ, so test thoroughly before critical use.",
+ "name": "anthropics/skills",
+ "platforms": [
+  "Web"
+ ],
+ "pushed": "2026-12-22",
+ "stars": 211005,
+ "subs": 4,
+ "threads": 5,
+ "url": "https://github.com/anthropics/skills",
+ "users": 5,
+ "what": "Provides example Agent Skills for Claude, including document, design and development skills, plus a specification and template."
+}

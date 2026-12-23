@@ -1,0 +1,21 @@
+{
+ "cat": "media_generation",
+ "for_who": "Game developers needing animations for custom rigged creatures",
+ "hardware": "NVIDIA GPU; 12 GB to train, 24 GB safer",
+ "id": "1435425970",
+ "install": "",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "Needs NVIDIA GPU, Blender 5.x, Python 3.11 and fal key; no cloud version; eight-legged walking fails.",
+ "name": "patch-gg/anymove",
+ "platforms": [
+  "Windows"
+ ],
+ "pushed": "2026-11-13",
+ "stars": 826,
+ "subs": 2,
+ "threads": 4,
+ "url": "https://github.com/patch-gg/anymove",
+ "users": 4,
+ "what": "Turns an AI-generated two-view video into a GLB animation for a rigged creature by tracking its joints in 3D."
+}

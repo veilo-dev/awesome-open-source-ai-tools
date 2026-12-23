@@ -1,0 +1,19 @@
+{
+ "cat": "media_generation",
+ "for_who": "Developers and agent users making videos as code",
+ "hardware": "",
+ "id": "274495425",
+ "install": "npx create-video@latest",
+ "license": "Other",
+ "license_kind": "custom",
+ "limits": "Has a special license; a company license is required in some cases.",
+ "name": "remotion-dev/remotion",
+ "platforms": [],
+ "pushed": "2026-12-23",
+ "stars": 81010,
+ "subs": 3,
+ "threads": 3,
+ "url": "https://github.com/remotion-dev/remotion",
+ "users": 3,
+ "what": "Creates videos programmatically with React, either written by hand, edited interactively, or generated through an AI agent."
+}

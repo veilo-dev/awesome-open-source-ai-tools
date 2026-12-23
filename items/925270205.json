@@ -1,0 +1,23 @@
+{
+ "cat": "coding_agents",
+ "for_who": "Developers giving AI agents control of desktops and browsers",
+ "hardware": "Apple Silicon for Lume VMs",
+ "id": "925270205",
+ "install": "",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Background operation depends on app and platform support; Lume requires Apple Silicon; Cua Spaces is in maintenance mode.",
+ "name": "trycua/cua",
+ "platforms": [
+  "macOS",
+  "Windows",
+  "Linux"
+ ],
+ "pushed": "2026-12-23",
+ "stars": 36844,
+ "subs": 3,
+ "threads": 3,
+ "url": "https://github.com/trycua/cua",
+ "users": 3,
+ "what": "Lets AI agents operate desktop apps and browsers through CLI and MCP, with tools for local VMs and sandboxes."
+}

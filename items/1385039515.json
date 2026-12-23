@@ -1,0 +1,22 @@
+{
+ "cat": "local_inference",
+ "for_who": "Agent users with one or two 16 GB RTX 50-series GPUs",
+ "hardware": "RTX 50-series (sm_120) GPU with 16 GB VRAM",
+ "id": "1385039515",
+ "install": "",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "Needs sm_120 GPUs with 16 GB and R580+ driver; some models need two GPUs or 64–96 GB RAM.",
+ "name": "ValerioDolci/capy-flash",
+ "platforms": [
+  "Linux",
+  "Windows"
+ ],
+ "pushed": "2026-12-22",
+ "stars": 213,
+ "subs": 3,
+ "threads": 6,
+ "url": "https://github.com/ValerioDolci/capy-flash",
+ "users": 4,
+ "what": "Inference server running six models on one or two 16 GB GPUs, with OpenAI- and Anthropic-compatible HTTP APIs."
+}

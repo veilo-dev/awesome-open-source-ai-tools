@@ -1,0 +1,19 @@
+{
+ "cat": "coding_agents",
+ "for_who": "People who want to learn topics with a coding agent or chatbot",
+ "hardware": "",
+ "id": "1444573070",
+ "install": "",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Maintainers accept no new skills or text-changing pull requests, and may not act on all issues.",
+ "name": "janestreet/agent_skills",
+ "platforms": [],
+ "pushed": "2026-11-30",
+ "stars": 21322,
+ "subs": 3,
+ "threads": 3,
+ "url": "https://github.com/janestreet/agent_skills",
+ "users": 3,
+ "what": "Provides agent skills, including a Socratic tutor that makes an LLM teach a chosen topic through questions."
+}

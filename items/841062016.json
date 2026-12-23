@@ -1,0 +1,19 @@
+{
+ "cat": "media_generation",
+ "for_who": "People generating images or video locally through an A1111-style GUI",
+ "hardware": "",
+ "id": "841062016",
+ "install": "",
+ "license": "AGPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "SD2, SD3, Hypernetworks and Textual Inversion training are removed; video export requires FFmpeg.",
+ "name": "Haoming02/sd-webui-forge-classic",
+ "platforms": [],
+ "pushed": "2026-12-20",
+ "stars": 1994,
+ "subs": 1,
+ "threads": 6,
+ "url": "https://github.com/Haoming02/sd-webui-forge-classic",
+ "users": 7,
+ "what": "A Gradio web interface, continuing Stable Diffusion WebUI Forge, for running recent image and video generation models."
+}

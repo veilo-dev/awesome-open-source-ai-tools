@@ -1,0 +1,22 @@
+{
+ "cat": "local_inference",
+ "for_who": "People running local LLMs on consumer NVIDIA RTX cards",
+ "hardware": "NVIDIA RTX 3000-5000, 8 GB+ VRAM, 32 GB RAM",
+ "id": "1429373527",
+ "install": "",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Supports only listed models; Windows runs four of them. Server does not check API keys.",
+ "name": "bpx03/QEngine",
+ "platforms": [
+  "Linux",
+  "Windows"
+ ],
+ "pushed": "2026-12-22",
+ "stars": 282,
+ "subs": 2,
+ "threads": 5,
+ "url": "https://github.com/bpx03/QEngine",
+ "users": 4,
+ "what": "Inference server running specific large language models on NVIDIA RTX GPUs, with OpenAI and Anthropic compatible APIs."
+}

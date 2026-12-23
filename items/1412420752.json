@@ -1,0 +1,22 @@
+{
+ "cat": "local_inference",
+ "for_who": "People running Qwen MoE models on a single consumer GPU",
+ "hardware": "Consumer GPU (AMD ROCm or CUDA); 16 GB RAM suffices",
+ "id": "1412420752",
+ "install": "",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "CUDA works, but kernels are still tuned for AMD RDNA3.",
+ "name": "freriadoc/Avalon",
+ "platforms": [
+  "Linux",
+  "Windows"
+ ],
+ "pushed": "2026-12-23",
+ "stars": 675,
+ "subs": 3,
+ "threads": 10,
+ "url": "https://github.com/freriadoc/Avalon",
+ "users": 8,
+ "what": "A llama.cpp fork that runs Qwen MoE models on one consumer GPU, keeping experts in system RAM."
+}

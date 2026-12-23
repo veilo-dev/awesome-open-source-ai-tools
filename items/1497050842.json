@@ -1,0 +1,23 @@
+{
+ "cat": "coding_agents",
+ "for_who": "People wanting voice-driven computer control with their chosen AI model.",
+ "hardware": "Apple silicon on Mac; Linux preview is x86_64",
+ "id": "1497050842",
+ "install": "",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Mac requires macOS 14+ on Apple silicon, no Intel; Windows and Linux are in preview.",
+ "name": "walidboulanouar/freefall",
+ "platforms": [
+  "macOS",
+  "Windows",
+  "Linux"
+ ],
+ "pushed": "2026-12-23",
+ "stars": 40464,
+ "subs": 3,
+ "threads": 3,
+ "url": "https://github.com/walidboulanouar/freefall",
+ "users": 3,
+ "what": "A voice and screen agent that controls your desktop from spoken requests, using hosted or local models."
+}

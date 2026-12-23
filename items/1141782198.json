@@ -1,0 +1,23 @@
+{
+ "cat": "media_generation",
+ "for_who": "People wanting local voice cloning, text-to-speech and dictation",
+ "hardware": "",
+ "id": "1141782198",
+ "install": "",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Intel Arc needs a source build; 0.7 is the last Intel macOS release; OmniVoice weights are non-commercial.",
+ "name": "jamiepine/voicebox",
+ "platforms": [
+  "macOS",
+  "Windows",
+  "Linux"
+ ],
+ "pushed": "2026-12-16",
+ "stars": 63467,
+ "subs": 4,
+ "threads": 4,
+ "url": "https://github.com/jamiepine/voicebox",
+ "users": 4,
+ "what": "A local voice studio for cloning voices, generating speech, dictating into apps, and giving AI agents spoken output."
+}

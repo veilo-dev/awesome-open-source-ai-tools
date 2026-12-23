@@ -1,0 +1,19 @@
+{
+ "cat": "local_inference",
+ "for_who": "People running llama.cpp on AMD RDNA GPUs or APUs",
+ "hardware": "AMD RDNA3, RDNA3.5 or RDNA4; RDNA2 best-effort",
+ "id": "1346702053",
+ "install": "",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Pinned llama.cpp base, not upstream master; RDNA2 is best-effort; some architectures are compiled but unvalidated.",
+ "name": "stew675/llama-cpp-rdna-boosts",
+ "platforms": [],
+ "pushed": "2026-12-23",
+ "stars": 629,
+ "subs": 2,
+ "threads": 17,
+ "url": "https://github.com/stew675/llama-cpp-rdna-boosts",
+ "users": 16,
+ "what": "A patch series for llama.cpp that adds AMD RDNA-specific performance optimizations to local model inference."
+}

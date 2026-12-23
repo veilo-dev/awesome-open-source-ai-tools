@@ -1,0 +1,23 @@
+{
+ "cat": "coding_agents",
+ "for_who": "Developers wanting a terminal coding agent with many model providers",
+ "hardware": "",
+ "id": "1125856365",
+ "install": "bun install -g @oh-my-pi/pi-coding-agent",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Requires bun 1.4.4 or later; Alpine/musl needs libstdc++ and libgcc installed first.",
+ "name": "can1357/oh-my-pi",
+ "platforms": [
+  "macOS",
+  "Linux",
+  "Windows"
+ ],
+ "pushed": "2026-12-23",
+ "stars": 41828,
+ "subs": 4,
+ "threads": 6,
+ "url": "https://github.com/can1357/oh-my-pi",
+ "users": 6,
+ "what": "A terminal coding agent, forked from Pi, with LSP, debugger, code execution and subagent tools."
+}

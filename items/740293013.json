@@ -1,0 +1,23 @@
+{
+ "cat": "local_inference",
+ "for_who": "People transcribing interviews, audio or video privately on their own computer",
+ "hardware": "",
+ "id": "740293013",
+ "install": "",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "",
+ "name": "thewh1teagle/vibe",
+ "platforms": [
+  "macOS",
+  "Windows",
+  "Linux"
+ ],
+ "pushed": "2026-12-01",
+ "stars": 8519,
+ "subs": 3,
+ "threads": 3,
+ "url": "https://github.com/thewh1teagle/vibe",
+ "users": 3,
+ "what": "Desktop app that transcribes audio and video on your own device using Whisper, Nemotron or Parakeet models."
+}

@@ -1,0 +1,22 @@
+{
+ "cat": "local_inference",
+ "for_who": "People running large MoE models on a gaming PC with NVIDIA GPUs",
+ "hardware": "NVIDIA GPU, x86_64; NVMe recommended for models",
+ "id": "1407738188",
+ "install": "",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Needs x86_64 and NVIDIA; XQ, XQT and XQ-EXL3 files don't run in upstream llama.cpp, Ollama or LM Studio.",
+ "name": "Indras-Mirror/Xolotl",
+ "platforms": [
+  "Linux",
+  "Windows"
+ ],
+ "pushed": "2026-12-23",
+ "stars": 637,
+ "subs": 3,
+ "threads": 7,
+ "url": "https://github.com/Indras-Mirror/Xolotl",
+ "users": 7,
+ "what": "Runs large mixture-of-experts models on one PC, tiering experts across VRAM, RAM and NVMe, with OpenAI- and Anthropic-compatible APIs."
+}

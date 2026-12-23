@@ -1,0 +1,23 @@
+{
+ "cat": "media_generation",
+ "for_who": "Krita users who paint or edit images with diffusion models",
+ "hardware": "6 GB+ VRAM NVIDIA GPU recommended for local use",
+ "id": "686161611",
+ "install": "",
+ "license": "GPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "Requires Krita 6.0.1 or newer; 6 GB+ NVIDIA VRAM recommended for local use; CPU is very slow.",
+ "name": "Acly/krita-ai-diffusion",
+ "platforms": [
+  "Windows",
+  "Linux",
+  "macOS"
+ ],
+ "pushed": "2026-12-22",
+ "stars": 11089,
+ "subs": 2,
+ "threads": 3,
+ "url": "https://github.com/Acly/krita-ai-diffusion",
+ "users": 3,
+ "what": "A Krita plugin for generating, inpainting and outpainting images with AI models, using ComfyUI as its backend."
+}

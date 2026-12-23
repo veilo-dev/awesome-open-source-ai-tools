@@ -1,0 +1,23 @@
+{
+ "cat": "eval_utilities",
+ "for_who": "Desktop users who want voice dictation with local or cloud models",
+ "hardware": "",
+ "id": "1004647857",
+ "install": "brew install --cask openwhispr",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Intel Macs lack some local features; free OpenWhispr Cloud is capped at 2,000 words/week and 5 meeting hours/month.",
+ "name": "OpenWhispr/openwhispr",
+ "platforms": [
+  "macOS",
+  "Windows",
+  "Linux"
+ ],
+ "pushed": "2026-12-23",
+ "stars": 13981,
+ "subs": 3,
+ "threads": 3,
+ "url": "https://github.com/OpenWhispr/openwhispr",
+ "users": 3,
+ "what": "Desktop app that dictates speech into text at your cursor, using local or cloud models, with meeting transcription and notes."
+}

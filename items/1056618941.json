@@ -1,0 +1,19 @@
+{
+ "cat": "coding_agents",
+ "for_who": "Home Assistant users who manage their setup with AI assistants",
+ "hardware": "",
+ "id": "1056618941",
+ "install": "",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Integration requires Home Assistant Core 2026.12.1 or newer; run only one server per Home Assistant instance.",
+ "name": "homeassistant-ai/ha-mcp",
+ "platforms": [],
+ "pushed": "2026-12-23",
+ "stars": 8543,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/homeassistant-ai/ha-mcp",
+ "users": 5,
+ "what": "An MCP server that lets AI assistants configure, manage and automate Home Assistant."
+}

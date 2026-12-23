@@ -1,0 +1,22 @@
+{
+ "cat": "local_inference",
+ "for_who": "People running Inkling 2 Mini locally on one consumer GPU",
+ "hardware": "NVIDIA sm_80+ (24 GB, or 8 GB+ offload) or AMD",
+ "id": "1466453544",
+ "install": "",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Parallel requests are single-GPU only; decode slows with context depth; UD-Q8_K_XL is not loaded.",
+ "name": "alesha-pro/maya-inkling-mini",
+ "platforms": [
+  "Linux",
+  "Windows"
+ ],
+ "pushed": "2026-11-29",
+ "stars": 236,
+ "subs": 2,
+ "threads": 5,
+ "url": "https://github.com/alesha-pro/maya-inkling-mini",
+ "users": 5,
+ "what": "An inference engine that runs the Inkling 2 Mini model on local GPUs, serving OpenAI and Anthropic compatible APIs."
+}

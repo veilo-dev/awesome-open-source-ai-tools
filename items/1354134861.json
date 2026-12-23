@@ -1,0 +1,22 @@
+{
+ "cat": "local_inference",
+ "for_who": "People running Qwen models for coding agents on one RTX card",
+ "hardware": "NVIDIA RTX 30 series or newer, 12 GB+ VRAM",
+ "id": "1354134861",
+ "install": "",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "Qwen models only; needs RTX 30 series or newer with 12 GB+; image model weights are non-commercial.",
+ "name": "gpillon/ignis",
+ "platforms": [
+  "Windows",
+  "Linux"
+ ],
+ "pushed": "2026-12-23",
+ "stars": 85,
+ "subs": 2,
+ "threads": 3,
+ "url": "https://github.com/gpillon/ignis",
+ "users": 3,
+ "what": "Single-GPU inference engine that serves Qwen text and image models on NVIDIA RTX cards through an OpenAI-compatible API."
+}

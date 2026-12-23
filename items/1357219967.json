@@ -1,0 +1,19 @@
+{
+ "cat": "local_inference",
+ "for_who": "People fitting quantized GGUF models into limited VRAM for English or code.",
+ "hardware": "",
+ "id": "1357219967",
+ "install": "",
+ "license": "",
+ "license_kind": "none",
+ "limits": "Needs Python 3, numpy and gguf; only byte-level BPE vocabularies (gpt2 or bpe), not SPM.",
+ "name": "bsaleh03/ASCII-Condensed-prune-tools",
+ "platforms": [],
+ "pushed": "2026-09-05",
+ "stars": 77,
+ "subs": 2,
+ "threads": 4,
+ "url": "https://github.com/bsaleh03/ASCII-Condensed-prune-tools",
+ "users": 4,
+ "what": "Prunes unused vocabulary tokens from byte-level BPE GGUF models to shrink their embedding and output tensors."
+}

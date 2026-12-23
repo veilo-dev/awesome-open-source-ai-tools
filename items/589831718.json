@@ -1,0 +1,23 @@
+{
+ "cat": "media_generation",
+ "for_who": "Visual creators wanting detailed control over local AI generation workflows",
+ "hardware": "As low as 4GB VRAM and 8GB RAM",
+ "id": "589831718",
+ "install": "pip install comfy-cli && comfy install",
+ "license": "GPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "Python 3.12 to 3.14 recommended; torch 2.7 minimally supported; cu130 or above required on Nvidia 20 series and newer.",
+ "name": "Comfy-Org/ComfyUI",
+ "platforms": [
+  "Windows",
+  "Linux",
+  "macOS"
+ ],
+ "pushed": "2026-12-23",
+ "stars": 152580,
+ "subs": 4,
+ "threads": 10,
+ "url": "https://github.com/Comfy-Org/ComfyUI",
+ "users": 5,
+ "what": "A node-graph interface and engine for running AI models that generate images, video, 3D, audio and text."
+}

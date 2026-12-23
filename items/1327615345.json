@@ -1,0 +1,19 @@
+{
+ "cat": "media_generation",
+ "for_who": "ComfyUI users making multi-shot AI videos and stills locally",
+ "hardware": "",
+ "id": "1327615345",
+ "install": "git clone https://github.com/roadmaus/ComfyUI-Continuity",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Requires ComfyUI and downloaded model weights; continued shots drift brighter and harder across seams.",
+ "name": "roadmaus/ComfyUI-Continuity",
+ "platforms": [],
+ "pushed": "2026-12-22",
+ "stars": 173,
+ "subs": 2,
+ "threads": 6,
+ "url": "https://github.com/roadmaus/ComfyUI-Continuity",
+ "users": 5,
+ "what": "A ComfyUI node that generates AI video and stills from prompts and attached media, with multi-shot timelines and local open-weight models."
+}

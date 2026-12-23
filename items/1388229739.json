@@ -1,0 +1,19 @@
+{
+ "cat": "media_generation",
+ "for_who": "ComfyUI users generating or editing still images with MiniMax H3",
+ "hardware": "",
+ "id": "1388229739",
+ "install": "git clone https://github.com/shootthesound/ComfyUI-Fizgig-H3-Still",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Sizes must be multiples of 32; smaller images are noticeably weaker than 3 MP and up; latent node is stills only.",
+ "name": "shootthesound/ComfyUI-Fizgig-H3-Still",
+ "platforms": [],
+ "pushed": "2026-09-26",
+ "stars": 196,
+ "subs": 2,
+ "threads": 10,
+ "url": "https://github.com/shootthesound/ComfyUI-Fizgig-H3-Still",
+ "users": 5,
+ "what": "Two ComfyUI nodes that make MiniMax H3 generate and decode true single-frame still images."
+}

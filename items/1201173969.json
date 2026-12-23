@@ -1,0 +1,23 @@
+{
+ "cat": "coding_agents",
+ "for_who": "Coding agent users who want to spend fewer tokens",
+ "hardware": "",
+ "id": "1201173969",
+ "install": "npx @caveman-ai/cli@latest",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "Needs Node.js 22.13+. Only Auto needs an account. Shorter answers save nothing on per-request billing.",
+ "name": "JuliusBrussee/caveman",
+ "platforms": [
+  "macOS",
+  "Linux",
+  "Windows"
+ ],
+ "pushed": "2026-12-23",
+ "stars": 128308,
+ "subs": 6,
+ "threads": 9,
+ "url": "https://github.com/JuliusBrussee/caveman",
+ "users": 9,
+ "what": "A skill and local proxy that make coding agents answer more briefly and compress tool output before the model reads it."
+}

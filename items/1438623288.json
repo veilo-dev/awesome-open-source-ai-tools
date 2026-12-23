@@ -1,0 +1,19 @@
+{
+ "cat": "coding_agents",
+ "for_who": "Developers fixing AI-looking UI in dashboards, apps and landing pages",
+ "hardware": "",
+ "id": "1438623288",
+ "install": "claude plugin install unslop --marketplace heydamir/unslop",
+ "license": "CC-BY-4.0",
+ "license_kind": "permissive",
+ "limits": "Site snapshots and story videos require Playwright with Chromium; story videos also require ffmpeg.",
+ "name": "heydamir/unslop",
+ "platforms": [],
+ "pushed": "2026-12-18",
+ "stars": 33048,
+ "subs": 5,
+ "threads": 6,
+ "url": "https://github.com/heydamir/unslop",
+ "users": 5,
+ "what": "A skill for Claude Code, Codex and Google Antigravity that audits AI-looking interfaces and redesigns them in passes."
+}

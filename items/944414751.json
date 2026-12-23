@@ -1,0 +1,23 @@
+{
+ "cat": "media_generation",
+ "for_who": "Blender users who want an AI assistant to build 3D scenes",
+ "hardware": "",
+ "id": "944414751",
+ "install": "uvx mcp-for-blender setup",
+ "license": "GPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "Requires Blender 3.0+, Python 3.10+ and uv; run only one MCP server instance.",
+ "name": "ahujasid/mcp-for-blender",
+ "platforms": [
+  "macOS",
+  "Windows",
+  "Linux"
+ ],
+ "pushed": "2026-12-21",
+ "stars": 40809,
+ "subs": 3,
+ "threads": 4,
+ "url": "https://github.com/ahujasid/mcp-for-blender",
+ "users": 4,
+ "what": "Connects Blender to AI assistants through MCP so they can create and modify 3D scenes by running Blender Python."
+}

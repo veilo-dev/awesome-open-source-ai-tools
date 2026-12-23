@@ -1,0 +1,22 @@
+{
+ "cat": "local_inference",
+ "for_who": "People running local MoE models on RTX 40-series GPUs",
+ "hardware": "NVIDIA RTX 40-series (sm_89) GPU",
+ "id": "1474406019",
+ "install": "",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Main GPU must be RTX 40-series; needs R580+ driver, CUDA 13 cuBLAS, and Linux (AVX2) or Windows x64.",
+ "name": "KurrynDev13/Basalt-Ada",
+ "platforms": [
+  "Linux",
+  "Windows"
+ ],
+ "pushed": "2026-12-22",
+ "stars": 702,
+ "subs": 2,
+ "threads": 8,
+ "url": "https://github.com/KurrynDev13/Basalt-Ada",
+ "users": 6,
+ "what": "Runs supported language models locally on NVIDIA RTX 40-series GPUs, serving OpenAI and Anthropic compatible APIs."
+}

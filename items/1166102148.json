@@ -1,0 +1,23 @@
+{
+ "cat": "coding_agents",
+ "for_who": "Developers using coding agents on larger repositories",
+ "hardware": "",
+ "id": "1166102148",
+ "install": "",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "CBM Lens UI is in open beta; Smart CI is experimental and covers supported C/C++ test harnesses.",
+ "name": "DeusData/codebase-memory-mcp",
+ "platforms": [
+  "macOS",
+  "Linux",
+  "Windows"
+ ],
+ "pushed": "2026-12-23",
+ "stars": 50284,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/DeusData/codebase-memory-mcp",
+ "users": 3,
+ "what": "MCP server that indexes code, documentation, configuration and infrastructure into a persistent local knowledge graph for coding agents."
+}

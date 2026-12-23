@@ -1,0 +1,25 @@
+{
+ "cat": "coding_agents",
+ "for_who": "People wanting self-hosted AI agent teammates as a Grok Bot alternative",
+ "hardware": "Server install: VPS with 2 vCPUs and 4 GB RAM",
+ "id": "1332781509",
+ "install": "",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "Published-image install needs Docker Engine, the Compose plugin, curl and OpenSSL.",
+ "name": "elie222/rakazo",
+ "platforms": [
+  "Web",
+  "macOS",
+  "iOS",
+  "Android",
+  "Linux"
+ ],
+ "pushed": "2026-12-23",
+ "stars": 12431,
+ "subs": 3,
+ "threads": 4,
+ "url": "https://github.com/elie222/rakazo",
+ "users": 4,
+ "what": "Self-hosted platform for AI bots that each have their own memory, routines, apps and computer, using a chosen model."
+}

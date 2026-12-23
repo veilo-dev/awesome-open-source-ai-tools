@@ -1,0 +1,21 @@
+{
+ "cat": "local_inference",
+ "for_who": "People serving selected models locally on NVIDIA workstations or DGX Spark",
+ "hardware": "NVIDIA SM103/SM120/SM121 GPUs",
+ "id": "1427329124",
+ "install": "",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "Covers only selected models and hardware; not a replacement for production inference engines like vLLM.",
+ "name": "NVIDIA/hyperflare-inference",
+ "platforms": [
+  "Windows"
+ ],
+ "pushed": "2026-12-23",
+ "stars": 1079,
+ "subs": 2,
+ "threads": 3,
+ "url": "https://github.com/NVIDIA/hyperflare-inference",
+ "users": 3,
+ "what": "A local inference server for selected models on NVIDIA SM103/SM120/SM121 GPUs, with a Rust serving runtime."
+}

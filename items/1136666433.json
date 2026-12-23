@@ -1,0 +1,19 @@
+{
+ "cat": "coding_agents",
+ "for_who": "People editing AI-drafted English text with coding agents or chatbots",
+ "hardware": "",
+ "id": "1136666433",
+ "install": "npx skills add blader/humanizer",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "English prose only; not built to bypass AI detectors; may add facts, so check new details.",
+ "name": "blader/humanizer",
+ "platforms": [],
+ "pushed": "2026-12-19",
+ "stars": 83641,
+ "subs": 3,
+ "threads": 6,
+ "url": "https://github.com/blader/humanizer",
+ "users": 7,
+ "what": "An agent skill that rewrites AI-sounding English prose, checking 26 writing patterns and optionally matching a writing sample."
+}

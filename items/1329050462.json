@@ -1,0 +1,21 @@
+{
+ "cat": "media_generation",
+ "for_who": "ComfyUI users writing prompts for MiniMax H3 video and images",
+ "hardware": "8 GB starting tier for recommended local Ollama setup",
+ "id": "1329050462",
+ "install": "",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Prompt models do not listen to uploaded audio; video understanding uses a contact sheet, not every frame.",
+ "name": "duckyshell/ComfyUI-MiniMaxH3-Prompt-Writer",
+ "platforms": [
+  "Windows"
+ ],
+ "pushed": "2026-12-22",
+ "stars": 351,
+ "subs": 2,
+ "threads": 6,
+ "url": "https://github.com/duckyshell/ComfyUI-MiniMaxH3-Prompt-Writer",
+ "users": 4,
+ "what": "Turns a short description and optional references into an editable prompt for MiniMax H3 video and image workflows."
+}

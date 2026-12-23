@@ -1,0 +1,21 @@
+{
+ "cat": "media_generation",
+ "for_who": "ComfyUI users managing large LoRA and model libraries",
+ "hardware": "",
+ "id": "922873328",
+ "install": "",
+ "license": "GPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "Optional browser extension has a 7-day trial, then requires a Supporter license; core manager does not require it.",
+ "name": "willmiao/ComfyUI-Lora-Manager",
+ "platforms": [
+  "Windows"
+ ],
+ "pushed": "2026-12-22",
+ "stars": 1706,
+ "subs": 2,
+ "threads": 5,
+ "url": "https://github.com/willmiao/ComfyUI-Lora-Manager",
+ "users": 5,
+ "what": "Organizes and downloads LoRAs, checkpoints, recipes and workflows, and sends them to ComfyUI or runs standalone."
+}

@@ -1,0 +1,22 @@
+{
+ "cat": "media_generation",
+ "for_who": "ComfyUI users running MiniMax H3 video generation with limited VRAM",
+ "hardware": "NVIDIA SM75+ for native Kitchen path",
+ "id": "1341542459",
+ "install": "git clone https://github.com/Zironic/H3-Optimizations",
+ "license": "",
+ "license_kind": "none",
+ "limits": "Requires ComfyUI 0.40.0+ and Python 3.10+; sparse attention can affect quality; bypass-mode LoRAs unsupported.",
+ "name": "Zironic/H3-Optimizations",
+ "platforms": [
+  "Windows",
+  "Linux"
+ ],
+ "pushed": "2026-11-17",
+ "stars": 207,
+ "subs": 2,
+ "threads": 9,
+ "url": "https://github.com/Zironic/H3-Optimizations",
+ "users": 3,
+ "what": "ComfyUI nodes for MiniMax H3 that reduce peak VRAM use and optionally speed up generation with sparse attention."
+}

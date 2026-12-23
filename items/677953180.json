@@ -1,0 +1,24 @@
+{
+ "cat": "media_generation",
+ "for_who": "People generating images or video locally on their own hardware",
+ "hardware": "",
+ "id": "677953180",
+ "install": "",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Under active development; API and command-line options may change frequently.",
+ "name": "leejet/stable-diffusion.cpp",
+ "platforms": [
+  "Linux",
+  "macOS",
+  "Windows",
+  "Android"
+ ],
+ "pushed": "2026-12-22",
+ "stars": 8431,
+ "subs": 2,
+ "threads": 4,
+ "url": "https://github.com/leejet/stable-diffusion.cpp",
+ "users": 3,
+ "what": "Runs image and video diffusion model inference in plain C/C++ using ggml, with a command-line tool and web UI."
+}

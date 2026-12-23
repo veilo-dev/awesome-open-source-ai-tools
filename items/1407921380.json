@@ -1,0 +1,23 @@
+{
+ "cat": "local_inference",
+ "for_who": "People running large MoE models on consumer graphics cards",
+ "hardware": "Varies by model; GPU needed, e.g. 8–32 GB VRAM",
+ "id": "1407921380",
+ "install": "",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Models on PolyStrata's own engine are experimental and tested on few machines.",
+ "name": "simplexai-labs/PolyStrata",
+ "platforms": [
+  "Windows",
+  "Linux",
+  "macOS"
+ ],
+ "pushed": "2026-12-23",
+ "stars": 3065,
+ "subs": 8,
+ "threads": 38,
+ "url": "https://github.com/simplexai-labs/PolyStrata",
+ "users": 30,
+ "what": "Runs large mixture-of-experts AI models locally on a PC, for chat, coding, apps and coding agents."
+}

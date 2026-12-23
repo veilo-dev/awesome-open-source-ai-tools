@@ -1,0 +1,22 @@
+{
+ "cat": "local_inference",
+ "for_who": "People running local LLMs on RTX 40-Series or other Ada GPUs",
+ "hardware": "NVIDIA RTX 40-Series or supported Ada GPU",
+ "id": "1472433629",
+ "install": "",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Needs an Ada GPU and CUDA Toolkit 13; release archive lacks CUDA libraries; server needs Python 3.12+ and uv.",
+ "name": "FahadAlAlawi/Basalt-RTX40",
+ "platforms": [
+  "Windows",
+  "Linux"
+ ],
+ "pushed": "2026-12-23",
+ "stars": 216,
+ "subs": 2,
+ "threads": 8,
+ "url": "https://github.com/FahadAlAlawi/Basalt-RTX40",
+ "users": 7,
+ "what": "Runs local LLMs on NVIDIA RTX 40-Series GPUs, serving OpenAI-compatible and Anthropic-compatible APIs."
+}

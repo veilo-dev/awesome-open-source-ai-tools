@@ -1,0 +1,23 @@
+{
+ "cat": "media_generation",
+ "for_who": "Animators and game developers capturing character motion from video",
+ "hardware": "",
+ "id": "1434992606",
+ "install": "install.cmd",
+ "license": "Other",
+ "license_kind": "custom",
+ "limits": "Object tracking is experimental and inaccurate; some model files require account registration and manual download.",
+ "name": "toyxyz/toyxyz_RGBMocap",
+ "platforms": [
+  "Windows",
+  "Linux",
+  "macOS"
+ ],
+ "pushed": "2026-12-22",
+ "stars": 5789,
+ "subs": 2,
+ "threads": 5,
+ "url": "https://github.com/toyxyz/toyxyz_RGBMocap",
+ "users": 5,
+ "what": "Windows app that uses local AI models to turn video into editable human animation, with retargeting and FBX/VMD export."
+}

@@ -1,0 +1,21 @@
+{
+ "cat": "coding_agents",
+ "for_who": "Developers using Claude Code, Codex or other coding agents",
+ "hardware": "",
+ "id": "1136590548",
+ "install": "npx ecc-universal@2.2.3 setup",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Requires Node.js 18+; Claude plugin setup needs Git and Claude Code 2.1+. Some harness adapters are capability-limited.",
+ "name": "affaan-m/ECC",
+ "platforms": [
+  "Windows"
+ ],
+ "pushed": "2026-12-22",
+ "stars": 326992,
+ "subs": 3,
+ "threads": 3,
+ "url": "https://github.com/affaan-m/ECC",
+ "users": 3,
+ "what": "Adds agents, skills, commands, hooks, rules and memory to Claude Code, Codex and other coding agent harnesses."
+}

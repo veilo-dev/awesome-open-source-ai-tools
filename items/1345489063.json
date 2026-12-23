@@ -1,0 +1,22 @@
+{
+ "cat": "local_inference",
+ "for_who": "People running long-context Qwen or Gemma models on one NVIDIA GPU",
+ "hardware": "One CUDA GPU (Turing or newer for direct attention)",
+ "id": "1345489063",
+ "install": "",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Runs on one CUDA GPU; listed models are Qwen3.8-27B and Gemma 4 31B; not every feature combination is qualified.",
+ "name": "RaymondHuang210129/llama.cpp-adaptive-kv-streaming",
+ "platforms": [
+  "Linux",
+  "Windows"
+ ],
+ "pushed": "2026-12-21",
+ "stars": 512,
+ "subs": 4,
+ "threads": 19,
+ "url": "https://github.com/RaymondHuang210129/llama.cpp-adaptive-kv-streaming",
+ "users": 14,
+ "what": "A llama.cpp fork that keeps full KV cache in system RAM and streams needed portions into VRAM through a ring buffer."
+}

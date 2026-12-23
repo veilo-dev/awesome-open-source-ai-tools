@@ -1,0 +1,19 @@
+{
+ "cat": "coding_agents",
+ "for_who": "Cursor users wanting ready-made agent skills and service integrations",
+ "hardware": "",
+ "id": "1140229822",
+ "install": "",
+ "license": "",
+ "license_kind": "none",
+ "limits": "",
+ "name": "cursor/plugins",
+ "platforms": [],
+ "pushed": "2026-12-23",
+ "stars": 27204,
+ "subs": 9,
+ "threads": 11,
+ "url": "https://github.com/cursor/plugins",
+ "users": 11,
+ "what": "Official Cursor plugins providing agent skills, workflows and integrations for developer tools, frameworks and SaaS products."
+}

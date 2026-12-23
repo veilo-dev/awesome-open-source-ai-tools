@@ -1,0 +1,22 @@
+{
+ "cat": "local_inference",
+ "for_who": "People running local models on AMD Ryzen AI unified-memory machines",
+ "hardware": "AMD Ryzen AI (Strix/Gorgon), 32–192 GiB unified memory",
+ "id": "1331203700",
+ "install": "",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "AMD Ryzen AI unified-memory machines only; at most two models per class slot; model weights keep publishers' licenses.",
+ "name": "gufo-org/gufo",
+ "platforms": [
+  "Linux",
+  "Windows"
+ ],
+ "pushed": "2026-12-23",
+ "stars": 1734,
+ "subs": 2,
+ "threads": 7,
+ "url": "https://github.com/gufo-org/gufo",
+ "users": 5,
+ "what": "Inference engine for AMD Ryzen AI machines, serving language, speech, image, video and music models over OpenAI-compatible APIs."
+}

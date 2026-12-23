@@ -1,0 +1,22 @@
+{
+ "cat": "local_inference",
+ "for_who": "People running local LLMs on a single NVIDIA GPU",
+ "hardware": "NVIDIA RTX 30/40/50, L4, L40S, A100 or H100",
+ "id": "1468507631",
+ "install": "",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "Requires NVIDIA driver 580 or newer; single GPU; only supported model architectures.",
+ "name": "enwove/flyx",
+ "platforms": [
+  "Windows",
+  "Linux"
+ ],
+ "pushed": "2026-12-23",
+ "stars": 407,
+ "subs": 2,
+ "threads": 5,
+ "url": "https://github.com/enwove/flyx",
+ "users": 3,
+ "what": "Local LLM engine that runs GGUF models on NVIDIA GPUs and serves them over OpenAI- and Anthropic-compatible APIs."
+}

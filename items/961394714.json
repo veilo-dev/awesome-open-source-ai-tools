@@ -1,0 +1,22 @@
+{
+ "cat": "local_inference",
+ "for_who": "People running local LLMs on NVIDIA or AMD consumer GPUs",
+ "hardware": "NVIDIA Turing+ (CUDA) or AMD RDNA+ (ROCm) GPU",
+ "id": "961394714",
+ "install": "pip install exllamav3",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "NVIDIA Turing or newer; AMD RDNA or newer on Linux only; CDNA unsupported; PyTorch must be installed separately.",
+ "name": "turboderp-org/exllamav3",
+ "platforms": [
+  "Linux",
+  "Windows"
+ ],
+ "pushed": "2026-12-23",
+ "stars": 2039,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/turboderp-org/exllamav3",
+ "users": 3,
+ "what": "Inference library that runs and quantizes LLMs locally on NVIDIA and AMD consumer GPUs, with parallel inference."
+}

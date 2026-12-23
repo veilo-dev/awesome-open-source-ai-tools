@@ -1,0 +1,23 @@
+{
+ "cat": "coding_agents",
+ "for_who": "Developers wanting a token-efficient, scriptable terminal coding agent",
+ "hardware": "",
+ "id": "1157304112",
+ "install": "",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Building from source needs a C/C++ toolchain and cmake. Rewind restores chat history only, not code.",
+ "name": "tontinton/maki",
+ "platforms": [
+  "Linux",
+  "macOS",
+  "Windows"
+ ],
+ "pushed": "2026-12-23",
+ "stars": 1609,
+ "subs": 2,
+ "threads": 4,
+ "url": "https://github.com/tontinton/maki",
+ "users": 4,
+ "what": "A terminal AI coding agent in Rust that limits context token use and is extendable with Lua plugins."
+}

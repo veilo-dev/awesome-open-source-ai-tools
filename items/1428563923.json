@@ -1,0 +1,21 @@
+{
+ "cat": "local_inference",
+ "for_who": "Apple Silicon Mac users running MoE models with limited RAM",
+ "hardware": "Apple Silicon Mac, 8 GB+ RAM, 34–120 GB SSD",
+ "id": "1428563923",
+ "install": "brew install davide-troiani/moeshift/moeshift",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Alpha; needs Apple Silicon with 8 GB+ RAM; server handles one request at a time.",
+ "name": "davide-troiani/moeshift",
+ "platforms": [
+  "macOS"
+ ],
+ "pushed": "2026-12-19",
+ "stars": 220,
+ "subs": 3,
+ "threads": 3,
+ "url": "https://github.com/davide-troiani/moeshift",
+ "users": 3,
+ "what": "Runs Mixture-of-Experts language models on Apple Silicon by streaming experts from SSD on demand."
+}

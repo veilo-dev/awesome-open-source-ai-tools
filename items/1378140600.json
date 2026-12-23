@@ -1,0 +1,21 @@
+{
+ "cat": "local_inference",
+ "for_who": "DGX Spark owners running DeepSeek V4.1 Flash on one or more nodes",
+ "hardware": "1 to 8 NVIDIA DGX Sparks",
+ "id": "1378140600",
+ "install": "",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "Needs DGX OS 26.09.2+, about 480 GiB free disk per node, Docker with NVIDIA runtime, passwordless SSH and sudo.",
+ "name": "christopherowen/spark-ds41f",
+ "platforms": [
+  "Linux"
+ ],
+ "pushed": "2026-12-23",
+ "stars": 472,
+ "subs": 4,
+ "threads": 4,
+ "url": "https://github.com/christopherowen/spark-ds41f",
+ "users": 4,
+ "what": "Deploys, tunes and benchmarks DeepSeek V4.1 Flash with Docker and vLLM across one to eight DGX Sparks."
+}

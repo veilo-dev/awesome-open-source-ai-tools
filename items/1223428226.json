@@ -1,0 +1,22 @@
+{
+ "cat": "local_inference",
+ "for_who": "People running local LLMs on one or more RTX 3090s",
+ "hardware": "NVIDIA GPUs, mainly RTX 3090; also 4090, 5090",
+ "id": "1223428226",
+ "install": "git clone https://github.com/noonghunna/club-3090.git && cd club-3090",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "Needs Linux (or WSL2 on Windows), Docker with NVIDIA Container Toolkit, and disk space for weights.",
+ "name": "noonghunna/club-3090",
+ "platforms": [
+  "Linux",
+  "Windows"
+ ],
+ "pushed": "2026-12-23",
+ "stars": 2560,
+ "subs": 2,
+ "threads": 8,
+ "url": "https://github.com/noonghunna/club-3090",
+ "users": 9,
+ "what": "Provides Docker Compose configs, patches and measured results for serving LLMs locally on RTX 3090s and other NVIDIA GPUs."
+}

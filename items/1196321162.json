@@ -1,0 +1,19 @@
+{
+ "cat": "coding_agents",
+ "for_who": "Claude Code users who also want to use Codex",
+ "hardware": "",
+ "id": "1196321162",
+ "install": "/plugin marketplace add openai/codex-plugin-cc",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "Needs a ChatGPT subscription or OpenAI API key and Node.js 18.18+; usage counts toward Codex limits.",
+ "name": "openai/codex-plugin-cc",
+ "platforms": [],
+ "pushed": "2026-07-08",
+ "stars": 36128,
+ "subs": 3,
+ "threads": 9,
+ "url": "https://github.com/openai/codex-plugin-cc",
+ "users": 9,
+ "what": "A Claude Code plugin that runs Codex for code reviews, delegated tasks, and session handoffs."
+}

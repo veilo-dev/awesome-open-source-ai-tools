@@ -1,0 +1,19 @@
+{
+ "cat": "coding_agents",
+ "for_who": "People organizing knowledge bases for AI agents and humans",
+ "hardware": "",
+ "id": "1331237925",
+ "install": "",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "Repository is deprecated and no longer updated; development moved to open-knowledge-format/open-knowledge-format.",
+ "name": "GoogleCloudPlatform/open-knowledge-format",
+ "platforms": [],
+ "pushed": "2026-11-18",
+ "stars": 1712,
+ "subs": 3,
+ "threads": 3,
+ "url": "https://github.com/GoogleCloudPlatform/open-knowledge-format",
+ "users": 4,
+ "what": "Specifies a markdown-with-YAML-frontmatter format for agent-readable knowledge, with a proof-of-concept agent and visualizer; repository is deprecated."
+}

@@ -1,0 +1,21 @@
+{
+ "cat": "eval_utilities",
+ "for_who": "Linux users wanting Claude Desktop on distros Anthropic doesn't package for",
+ "hardware": "KVM virtualization for default Cowork; amd64/arm64 .deb",
+ "id": "908658171",
+ "install": "nix profile install github:aaddrick/claude-desktop-debian",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "Unofficial; cannot run simultaneously with the official package; Cowork needs KVM, or the opt-in bubblewrap backend.",
+ "name": "aaddrick/claude-desktop-debian",
+ "platforms": [
+  "Linux"
+ ],
+ "pushed": "2026-12-23",
+ "stars": 5576,
+ "subs": 3,
+ "threads": 3,
+ "url": "https://github.com/aaddrick/claude-desktop-debian",
+ "users": 4,
+ "what": "Repackages Anthropic's official Linux Claude Desktop .deb into RPM, AppImage and Nix formats, adding a launcher and diagnostics."
+}

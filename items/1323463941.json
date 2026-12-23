@@ -1,0 +1,19 @@
+{
+ "cat": "media_generation",
+ "for_who": "ComfyUI users generating video with MiniMax H3",
+ "hardware": "",
+ "id": "1323463941",
+ "install": "",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Masked video editing needs the SAM 3.1 checkpoint. The experimental Reference Cache changes results and needs extra RAM.",
+ "name": "Adudeguyman/ComfyUI-Fantastic-MiniMaxH3-PromptBuilder",
+ "platforms": [],
+ "pushed": "2026-10-17",
+ "stars": 365,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/Adudeguyman/ComfyUI-Fantastic-MiniMaxH3-PromptBuilder",
+ "users": 3,
+ "what": "ComfyUI nodes for writing structured MiniMax H3 video prompts and managing reference media and RefMods."
+}

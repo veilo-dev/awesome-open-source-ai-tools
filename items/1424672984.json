@@ -1,0 +1,19 @@
+{
+ "cat": "local_inference",
+ "for_who": "Owners of two DGX Sparks wanting to run DeepSeek-V4.1-Flash locally",
+ "hardware": "Two NVIDIA DGX Sparks, 128 GB each",
+ "id": "1424672984",
+ "install": "",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "Needs two DGX Sparks with direct ConnectX-7 link; about 600 GiB free disk on head, 300 GiB on worker.",
+ "name": "MiaAI-Lab/DeepSeek-V4.1-Flash-1214-2x-DGX-Sparks",
+ "platforms": [],
+ "pushed": "2026-12-20",
+ "stars": 771,
+ "subs": 2,
+ "threads": 9,
+ "url": "https://github.com/MiaAI-Lab/DeepSeek-V4.1-Flash-1214-2x-DGX-Sparks",
+ "users": 5,
+ "what": "Serves DeepSeek-V4.1-Flash on two DGX Sparks through OpenAI-compatible and Anthropic Messages APIs using patched TensorFold."
+}

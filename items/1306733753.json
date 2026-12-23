@@ -1,0 +1,19 @@
+{
+ "cat": "coding_agents",
+ "for_who": "Claude Code users wanting clearer agent output and technical text",
+ "hardware": "",
+ "id": "1306733753",
+ "install": "npx skills add danyuchn/asd-ste100-skill",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Lacks ASD's official approved dictionary; linter checks structure only, not preserved meaning; not for creative or marketing writing.",
+ "name": "danyuchn/asd-ste100-skill",
+ "platforms": [],
+ "pushed": "2026-12-20",
+ "stars": 7640,
+ "subs": 4,
+ "threads": 8,
+ "url": "https://github.com/danyuchn/asd-ste100-skill",
+ "users": 6,
+ "what": "A Claude Code skill that rewrites dense or ambiguous English into ASD-STE100 Simplified Technical English."
+}

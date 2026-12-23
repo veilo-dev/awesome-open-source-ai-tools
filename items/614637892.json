@@ -1,0 +1,24 @@
+{
+ "cat": "local_inference",
+ "for_who": "People running AI models on their own computer",
+ "hardware": "CPU or GPU; dedicated GPU optional",
+ "id": "614637892",
+ "install": "curl -fLo koboldcpp-linux-x64 https://github.com/LostRuins/koboldcpp/releases/latest/download/koboldcpp-linux-x64 && chmod +x koboldcpp-linux-x64 && ./koboldcpp-linux-x64",
+ "license": "AGPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "Models must be downloaded separately; Intel Macs require building from source.",
+ "name": "LostRuins/koboldcpp",
+ "platforms": [
+  "Windows",
+  "Linux",
+  "macOS",
+  "Android"
+ ],
+ "pushed": "2026-12-22",
+ "stars": 12601,
+ "subs": 4,
+ "threads": 4,
+ "url": "https://github.com/LostRuins/koboldcpp",
+ "users": 4,
+ "what": "Runs GGUF language models locally with a built-in web UI, plus image, video, speech and music generation."
+}

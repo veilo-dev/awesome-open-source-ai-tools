@@ -1,0 +1,22 @@
+{
+ "cat": "local_inference",
+ "for_who": "People running local LLMs on NVIDIA RTX 30-series GPUs",
+ "hardware": "NVIDIA RTX 30-series GPU, 8 GB to 24+ GB",
+ "id": "1360317755",
+ "install": "",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Needs an RTX 30-series GPU and NVIDIA driver R550+; the Linux build targets Ubuntu 22.04+.",
+ "name": "JakeATX/llamAmpere",
+ "platforms": [
+  "Linux",
+  "Windows"
+ ],
+ "pushed": "2026-12-23",
+ "stars": 668,
+ "subs": 2,
+ "threads": 14,
+ "url": "https://github.com/JakeATX/llamAmpere",
+ "users": 8,
+ "what": "A llama.cpp fork tuned for NVIDIA RTX 30-series GPUs, with custom CUDA kernels and a 4-bit KV cache."
+}

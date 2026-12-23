@@ -1,0 +1,23 @@
+{
+ "cat": "coding_agents",
+ "for_who": "People wanting a self-hosted alternative to Grok Bot-style agent apps",
+ "hardware": "",
+ "id": "1331261687",
+ "install": "",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "Host computer control: macOS and Windows x64; Ubuntu Xorg needs opt-in; Ubuntu Wayland host control is disabled.",
+ "name": "milind-soni/OpenMausBot",
+ "platforms": [
+  "macOS",
+  "Windows",
+  "Linux"
+ ],
+ "pushed": "2026-12-23",
+ "stars": 33143,
+ "subs": 3,
+ "threads": 4,
+ "url": "https://github.com/milind-soni/OpenMausBot",
+ "users": 3,
+ "what": "A chat-style app that runs multiple AI agents via Claude, Codex or Grok Build, each with its own model, computer and apps."
+}

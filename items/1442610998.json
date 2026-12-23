@@ -1,0 +1,22 @@
+{
+ "cat": "local_inference",
+ "for_who": "RTX 40/30-series owners running Qwen3.8-Flash-Next locally",
+ "hardware": "NVIDIA RTX 40- or 30-series GPU, CUDA 13",
+ "id": "1442610998",
+ "install": "",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Early development; needs CUDA 13 and Ada or Ampere GPUs; the Ampere build is not yet validated.",
+ "name": "nixcat-dev/adamant",
+ "platforms": [
+  "Linux",
+  "Windows"
+ ],
+ "pushed": "2026-11-11",
+ "stars": 197,
+ "subs": 2,
+ "threads": 9,
+ "url": "https://github.com/nixcat-dev/adamant",
+ "users": 9,
+ "what": "Runs the Qwen3.8-Flash-Next MoE model on RTX 40/30-series GPUs, spilling experts to system RAM, via OpenAI- and Anthropic-compatible APIs."
+}

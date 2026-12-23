@@ -1,0 +1,21 @@
+{
+ "cat": "local_inference",
+ "for_who": "People running large Qwen models locally on Tesla V100 GPUs",
+ "hardware": "Tesla V100; other NVIDIA and AMD GPUs supported",
+ "id": "1392508725",
+ "install": "",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "V100 builds need a CUDA 12.x toolkit; CUDA 13 does not compile sm_70 code.",
+ "name": "jmnargi/Strata-V100",
+ "platforms": [
+  "Linux"
+ ],
+ "pushed": "2026-12-18",
+ "stars": 217,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/jmnargi/Strata-V100",
+ "users": 3,
+ "what": "A fork of Strata that runs Qwen3.8-Flash-Next locally, keeping NVIDIA Tesla V100 (sm_70) support working."
+}

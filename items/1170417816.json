@@ -1,0 +1,22 @@
+{
+ "cat": "coding_agents",
+ "for_who": "People running tool-using AI agents on their own hardware",
+ "hardware": "",
+ "id": "1170417816",
+ "install": "pip install turnstone",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "Requires Python 3.13+ and an OpenAI-compatible endpoint, Anthropic API key, or Google Gemini API key.",
+ "name": "turnstonelabs/turnstone",
+ "platforms": [
+  "Linux",
+  "Web"
+ ],
+ "pushed": "2026-12-21",
+ "stars": 2142,
+ "subs": 3,
+ "threads": 5,
+ "url": "https://github.com/turnstonelabs/turnstone",
+ "users": 4,
+ "what": "Self-hosted orchestrator that gives LLM agents shell, file, search and web tools and runs them across a cluster."
+}

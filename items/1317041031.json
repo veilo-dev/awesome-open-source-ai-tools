@@ -1,0 +1,21 @@
+{
+ "cat": "media_generation",
+ "for_who": "People generating video with MiniMax H3 or writing prompts for it",
+ "hardware": "",
+ "id": "1317041031",
+ "install": "npx skills add https://github.com/MiniMax-AI/MiniMax-H3 --skill h3-prompt-writing",
+ "license": "",
+ "license_kind": "none",
+ "limits": "H3-Context-IR is not open-sourced; clips are 4–15 seconds; eight of nine skills only work in MiniMax Hub.",
+ "name": "MiniMax-AI/MiniMax-H3",
+ "platforms": [
+  "Web"
+ ],
+ "pushed": "2026-10-28",
+ "stars": 12908,
+ "subs": 3,
+ "threads": 5,
+ "url": "https://github.com/MiniMax-AI/MiniMax-H3",
+ "users": 6,
+ "what": "Multimodal model that generates video with stereo audio from text, images, video and audio, bundled with prompt-writing skills."
+}

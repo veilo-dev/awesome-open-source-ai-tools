@@ -1,0 +1,22 @@
+{
+ "cat": "media_generation",
+ "for_who": "ComfyUI users with existing SeedVR2 upscaling workflows.",
+ "hardware": "",
+ "id": "1005668849",
+ "install": "",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No longer maintained; 2.5.24 is the last release. ComfyUI supports SeedVR2 natively since v0.28.0.",
+ "name": "numz/ComfyUI-SeedVR2_VideoUpscaler",
+ "platforms": [
+  "macOS",
+  "Windows"
+ ],
+ "pushed": "2026-11-26",
+ "stars": 3047,
+ "subs": 2,
+ "threads": 3,
+ "url": "https://github.com/numz/ComfyUI-SeedVR2_VideoUpscaler",
+ "users": 3,
+ "what": "ComfyUI custom node and standalone CLI that upscales videos and images using SeedVR2 models."
+}

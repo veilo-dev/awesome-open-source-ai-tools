@@ -1,0 +1,21 @@
+{
+ "cat": "local_inference",
+ "for_who": "Mac users running local models for coding agents",
+ "hardware": "Apple silicon Mac (M1 or newer)",
+ "id": "1421473890",
+ "install": "brew install nace-ai/tap/kapitsa",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "Apple silicon only, macOS 14 or later; no Linux or Windows. Some models read text only, not images.",
+ "name": "nace-ai/kapitsa",
+ "platforms": [
+  "macOS"
+ ],
+ "pushed": "2026-12-22",
+ "stars": 1061,
+ "subs": 3,
+ "threads": 7,
+ "url": "https://github.com/nace-ai/kapitsa",
+ "users": 6,
+ "what": "An inference engine for Apple silicon that runs local models for coding agents and serves OpenAI and Anthropic APIs."
+}

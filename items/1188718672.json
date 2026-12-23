@@ -1,0 +1,24 @@
+{
+ "cat": "coding_agents",
+ "for_who": "Pi coding agent users who prefer a browser interface",
+ "hardware": "",
+ "id": "1188718672",
+ "install": "npx @agegr/pi-web@latest",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "npm install needs Node.js 22.19.0+. Anyone who can reach it can run commands; password does not encrypt connections.",
+ "name": "agegr/pi-web",
+ "platforms": [
+  "macOS",
+  "Windows",
+  "Linux",
+  "Web"
+ ],
+ "pushed": "2026-12-23",
+ "stars": 8807,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/agegr/pi-web",
+ "users": 4,
+ "what": "Local browser interface for the pi coding agent to run sessions, configure models, and inspect project files."
+}

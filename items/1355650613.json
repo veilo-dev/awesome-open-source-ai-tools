@@ -1,0 +1,19 @@
+{
+ "cat": "media_generation",
+ "for_who": "ComfyUI users making longer or looping MiniMax H3 videos",
+ "hardware": "",
+ "id": "1355650613",
+ "install": "",
+ "license": "GPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "Latest workflow needs comfyui-obvpm 0.2.16 or newer and comfyui-obvpm-timeline 0.1.4 or newer.",
+ "name": "chanon/comfyui-obvpm-timeline",
+ "platforms": [],
+ "pushed": "2026-10-23",
+ "stars": 351,
+ "subs": 3,
+ "threads": 21,
+ "url": "https://github.com/chanon/comfyui-obvpm-timeline",
+ "users": 14,
+ "what": "ComfyUI workflow and timeline nodes for generating, extending, prepending, bridging, editing and looping MiniMax H3 videos."
+}

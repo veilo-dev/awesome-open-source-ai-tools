@@ -1,0 +1,19 @@
+{
+ "cat": "coding_agents",
+ "for_who": "Solo builders and teams developing software with AI coding tools",
+ "hardware": "",
+ "id": "965615190",
+ "install": "npx bmad-method",
+ "license": "Other",
+ "license_kind": "custom",
+ "limits": "Needs a skills-capable AI coding tool, uv, Node.js 22+ with npm, and Git.",
+ "name": "bmad-code-org/BMAD-METHOD",
+ "platforms": [],
+ "pushed": "2026-12-23",
+ "stars": 57222,
+ "subs": 2,
+ "threads": 4,
+ "url": "https://github.com/bmad-code-org/BMAD-METHOD",
+ "users": 3,
+ "what": "Provides agent skills and workflows that guide AI coding tools through planning, designing, building and verifying software changes."
+}

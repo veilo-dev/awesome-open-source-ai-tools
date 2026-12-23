@@ -1,0 +1,25 @@
+{
+ "cat": "coding_agents",
+ "for_who": "People wanting a persistent AI agent on their computer or server",
+ "hardware": "",
+ "id": "1024554267",
+ "install": "",
+ "license": "Other",
+ "license_kind": "custom",
+ "limits": "",
+ "name": "NousResearch/hermes-agent",
+ "platforms": [
+  "macOS",
+  "Windows",
+  "Linux",
+  "Android",
+  "iOS"
+ ],
+ "pushed": "2026-12-23",
+ "stars": 275551,
+ "subs": 3,
+ "threads": 4,
+ "url": "https://github.com/NousResearch/hermes-agent",
+ "users": 4,
+ "what": "An AI agent that remembers preferences, searches past conversations, and turns complex tasks into reusable skills."
+}

@@ -1,0 +1,21 @@
+{
+ "cat": "local_inference",
+ "for_who": "People running long-context LLMs on 16 GB AMD RDNA 4 GPUs",
+ "hardware": "AMD RDNA 4/ROCm GPU, 16 GB+ VRAM, 32 GB+ RAM",
+ "id": "1417816440",
+ "install": "",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Requires ROCm 7.2.3 or later on Linux, a ROCm GPU with at least 16 GB VRAM, and 32 GB RAM.",
+ "name": "achyudh/llama.cpp",
+ "platforms": [
+  "Linux"
+ ],
+ "pushed": "2026-12-22",
+ "stars": 110,
+ "subs": 2,
+ "threads": 15,
+ "url": "https://github.com/achyudh/llama.cpp",
+ "users": 6,
+ "what": "A llama.cpp fork adding KV cache streaming between host RAM and GPU VRAM, plus ROCm optimizations for AMD RDNA 4."
+}

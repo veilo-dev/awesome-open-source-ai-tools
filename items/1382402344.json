@@ -1,0 +1,19 @@
+{
+ "cat": "eval_utilities",
+ "for_who": "Claude users checking whether a model got worse after launch",
+ "hardware": "",
+ "id": "1382402344",
+ "install": "",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Could not distinguish Opus 5 from Opus 5.5 at 99% in validation.",
+ "name": "ninjahawk/livenerf",
+ "platforms": [],
+ "pushed": "2026-12-23",
+ "stars": 2249,
+ "subs": 10,
+ "threads": 52,
+ "url": "https://github.com/ninjahawk/livenerf",
+ "users": 61,
+ "what": "Runs a fixed question panel daily against Claude models to detect performance drift after launch."
+}

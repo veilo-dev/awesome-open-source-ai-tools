@@ -1,0 +1,19 @@
+{
+ "cat": "local_inference",
+ "for_who": "RTX PRO 6000 owners running long-context coding agents locally",
+ "hardware": "NVIDIA RTX PRO 6000 Blackwell 96 GB (SM120)",
+ "id": "1345516815",
+ "install": "",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "Supports only Qwen3.8 Flash-Next ModelOpt NVFP4 checkpoints in original shard layout; user-repacked checkpoints are unsupported.",
+ "name": "jpezzulli/pennyroyal",
+ "platforms": [],
+ "pushed": "2026-12-22",
+ "stars": 231,
+ "subs": 2,
+ "threads": 6,
+ "url": "https://github.com/jpezzulli/pennyroyal",
+ "users": 6,
+ "what": "Runs Qwen3.8 Flash-Next NVFP4 on one RTX PRO 6000 Blackwell using SGLang, with persistent conversation caching."
+}

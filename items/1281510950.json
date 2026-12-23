@@ -1,0 +1,21 @@
+{
+ "cat": "local_inference",
+ "for_who": "People running supported models locally on RTX 5090 or DGX Spark",
+ "hardware": "RTX 5090 or DGX Spark (one or two)",
+ "id": "1281510950",
+ "install": "",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "Selected models only; build natively on Linux for RTX 5090 or DGX Spark; no installed C++ SDK.",
+ "name": "Neroued/ninfer",
+ "platforms": [
+  "Linux"
+ ],
+ "pushed": "2026-12-21",
+ "stars": 3696,
+ "subs": 3,
+ "threads": 3,
+ "url": "https://github.com/Neroued/ninfer",
+ "users": 4,
+ "what": "Native C++/CUDA inference engine for selected models on RTX 5090 and DGX Spark, with CLI and OpenAI/Anthropic-compatible APIs."
+}

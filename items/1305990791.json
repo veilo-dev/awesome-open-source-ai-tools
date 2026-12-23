@@ -1,0 +1,19 @@
+{
+ "cat": "media_generation",
+ "for_who": "ComfyUI users choosing art styles for KREA 2 or Qwen models",
+ "hardware": "",
+ "id": "1305990791",
+ "install": "git clone https://github.com/lumenastrum/clio-style-preview clio-style-node",
+ "license": "Other",
+ "license_kind": "custom",
+ "limits": "Built for long-context text encoders; styles exceed CLIP's 77-token window. Prompt weights don't work on KREA 2 in ComfyUI.",
+ "name": "lumenastrum/clio-style-preview",
+ "platforms": [],
+ "pushed": "2026-11-30",
+ "stars": 212,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/lumenastrum/clio-style-preview",
+ "users": 3,
+ "what": "A ComfyUI custom node that adds one of 414 art-style text prompts to your prompt, with thumbnail previews."
+}

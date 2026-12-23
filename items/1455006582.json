@@ -1,0 +1,21 @@
+{
+ "cat": "eval_utilities",
+ "for_who": "DeepSeek API key holders wanting a browser chat interface",
+ "hardware": "",
+ "id": "1455006582",
+ "install": "",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Requires an API key; the configured service must support its extensions for search, link reading, titles and latest_reminder.",
+ "name": "deepseek-ai/chat-demo",
+ "platforms": [
+  "Web"
+ ],
+ "pushed": "2026-11-24",
+ "stars": 5862,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/deepseek-ai/chat-demo",
+ "users": 3,
+ "what": "A static browser chat front end that connects directly to the DeepSeek API using your own API key."
+}

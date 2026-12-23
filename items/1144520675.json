@@ -1,0 +1,23 @@
+{
+ "cat": "coding_agents",
+ "for_who": "Coding agent users wanting free or alternative model providers",
+ "hardware": "",
+ "id": "1144520675",
+ "install": "",
+ "license": "Other",
+ "license_kind": "custom",
+ "limits": "Free-tier availability and limits are set by each provider and may change.",
+ "name": "Alishahryar1/free-claude-code",
+ "platforms": [
+  "macOS",
+  "Windows",
+  "Linux"
+ ],
+ "pushed": "2026-12-22",
+ "stars": 81637,
+ "subs": 3,
+ "threads": 3,
+ "url": "https://github.com/Alishahryar1/free-claude-code",
+ "users": 3,
+ "what": "Routes coding agents such as Claude Code and Codex to models from free, paid, subscription, or local providers."
+}

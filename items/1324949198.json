@@ -1,0 +1,19 @@
+{
+ "cat": "coding_agents",
+ "for_who": "Coding agent users running long sessions or small context windows",
+ "hardware": "",
+ "id": "1324949198",
+ "install": "npm install -g billion-context --prefix=~/.local",
+ "license": "Other",
+ "license_kind": "custom",
+ "limits": "",
+ "name": "ranxianglei/billion-context",
+ "platforms": [],
+ "pushed": "2026-12-23",
+ "stars": 9662,
+ "subs": 1,
+ "threads": 5,
+ "url": "https://github.com/ranxianglei/billion-context",
+ "users": 3,
+ "what": "A proxy and plugin between coding agents and model APIs that lets the model compress conversation history into reversible summaries."
+}

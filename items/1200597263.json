@@ -1,0 +1,23 @@
+{
+ "cat": "coding_agents",
+ "for_who": "Developers using coding agents to understand codebases",
+ "hardware": "",
+ "id": "1200597263",
+ "install": "uv tool install graphifyy",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "Needs Python 3.11.5–3.14 and uv or pipx; docs, PDFs, images and video need a model or API key.",
+ "name": "Graphify-Labs/graphify",
+ "platforms": [
+  "macOS",
+  "Linux",
+  "Windows"
+ ],
+ "pushed": "2026-12-20",
+ "stars": 164094,
+ "subs": 4,
+ "threads": 7,
+ "url": "https://github.com/Graphify-Labs/graphify",
+ "users": 5,
+ "what": "Turns a codebase and its documents into a queryable knowledge graph that AI coding assistants can use."
+}
