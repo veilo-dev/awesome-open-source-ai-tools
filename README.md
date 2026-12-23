@@ -32,7 +32,7 @@ npx skills add veilo-dev/awesome-open-source-ai-tools
 ## 🔄 Live Update Status & Rising This Week
 
 - **Schedule:** every Monday at 03:20 UTC
-- **Each run checks:** whether every repository is still alive, star changes, and new community recommendations
+- **Each run checks:** whether every repository is still alive, star and push activity, and licence status
 - **Removed automatically:** archived repositories and projects with no push in 180 days
 - **Current data:** recommendations from 2026-10-23 to 2026-12-17 · repository facts checked 2026-12-23
 

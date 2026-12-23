@@ -32,7 +32,7 @@ npx skills add veilo-dev/awesome-open-source-ai-tools
 ## 🔄 Update-Status und Aufsteiger der Woche
 
 - **Zeitplan:** jeden Montag um 03:20 UTC
-- **Geprüft wird jedes Mal:** ob die Repositorys noch aktiv sind, wie sich die Sterne verändern und welche Empfehlungen aus der Community hinzukommen
+- **Geprüft wird jedes Mal:** ob die Repositorys noch aktiv sind, wie sich Sterne und Pushes entwickeln und welcher Lizenzstatus gilt
 - **Automatisch entfernt:** archivierte Repositorys und Projekte ohne Push seit 180 Tagen
 - **Aktueller Stand:** Empfehlungen vom 2026-10-23 bis 2026-12-17 · Repository-Daten geprüft am 2026-12-23
 
