@@ -1,0 +1,23 @@
+{
+ "cat": "eval_utilities",
+ "for_who": "People wanting to control their desktop by voice or text with AI",
+ "hardware": "Apple Silicon Mac, or x64 Windows or Linux",
+ "id": "1496974666",
+ "install": "",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Linux needs extra desktop tools and manual Whisper setup for voice; niri and Sway support is experimental.",
+ "name": "saadkamal/opensky",
+ "platforms": [
+  "macOS",
+  "Windows",
+  "Linux"
+ ],
+ "pushed": "2026-12-24",
+ "stars": 7844,
+ "subs": 2,
+ "threads": 3,
+ "url": "https://github.com/saadkamal/opensky",
+ "users": 3,
+ "what": "A desktop AI agent that takes voice or text commands to open apps, click, scroll and type across windows."
+}

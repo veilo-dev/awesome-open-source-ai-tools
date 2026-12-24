@@ -1,0 +1,19 @@
+{
+ "cat": "local_inference",
+ "for_who": "People running Bonsai low-bit models on their own hardware",
+ "hardware": "",
+ "id": "1166965963",
+ "install": "",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Deprecated legacy Q2_0 files do not load; don't build from prism-v6 or mix its ggml libraries with stock llama.cpp.",
+ "name": "PrismML-Eng/llama.cpp",
+ "platforms": [],
+ "pushed": "2026-12-23",
+ "stars": 1161,
+ "subs": 3,
+ "threads": 3,
+ "url": "https://github.com/PrismML-Eng/llama.cpp",
+ "users": 3,
+ "what": "A llama.cpp fork that adds low-bit model formats and runtime features for running PrismML's Bonsai models."
+}

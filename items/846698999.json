@@ -1,0 +1,23 @@
+{
+ "cat": "coding_agents",
+ "for_who": "Developers wanting an open source agent for coding or app backends",
+ "hardware": "",
+ "id": "846698999",
+ "install": "",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "oi-kit is in alpha; its Python and Kotlin bindings cover only model providers, streaming, and conversation compaction.",
+ "name": "aaif-goose/goose",
+ "platforms": [
+  "macOS",
+  "Linux",
+  "Windows"
+ ],
+ "pushed": "2026-12-23",
+ "stars": 58133,
+ "subs": 2,
+ "threads": 3,
+ "url": "https://github.com/aaif-goose/goose",
+ "users": 3,
+ "what": "A general-purpose AI agent with desktop app, CLI and ACP server, plus reusable Rust components for building agents."
+}

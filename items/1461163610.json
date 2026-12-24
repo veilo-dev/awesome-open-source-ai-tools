@@ -1,0 +1,23 @@
+{
+ "cat": "coding_agents",
+ "for_who": "Developers running coding agents with frontier models",
+ "hardware": "",
+ "id": "1461163610",
+ "install": "pip install freehand-ai",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Alpha with no sandbox; commands run with your permissions unprompted. With weaker models, traditional harnesses do better.",
+ "name": "microsoft/FreeHand",
+ "platforms": [
+  "macOS",
+  "Linux",
+  "Windows"
+ ],
+ "pushed": "2026-12-23",
+ "stars": 14392,
+ "subs": 2,
+ "threads": 4,
+ "url": "https://github.com/microsoft/FreeHand",
+ "users": 4,
+ "what": "An agent harness giving a model one bash tool, a short runtime description, and control over its own context."
+}

@@ -1,0 +1,23 @@
+{
+ "cat": "coding_agents",
+ "for_who": "Developers sandboxing coding agents or untrusted code locally",
+ "hardware": "Apple Silicon (macOS); KVM (Linux); WHP (Windows)",
+ "id": "867192625",
+ "install": "",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "Beta software with possible breaking changes; needs Apple Silicon on macOS, KVM on Linux, WHP on Windows.",
+ "name": "superradcompany/microsandbox",
+ "platforms": [
+  "macOS",
+  "Linux",
+  "Windows"
+ ],
+ "pushed": "2026-12-23",
+ "stars": 9568,
+ "subs": 2,
+ "threads": 4,
+ "url": "https://github.com/superradcompany/microsandbox",
+ "users": 3,
+ "what": "Runs untrusted workloads, such as AI agents and user code, inside local microVMs with a CLI and SDKs."
+}

@@ -1,0 +1,21 @@
+{
+ "cat": "local_inference",
+ "for_who": "Researchers and learners training their own small LLMs",
+ "hardware": "8XH100 node for speedrun; single GPU or CPU/MPS possible",
+ "id": "1075431749",
+ "install": "uv sync --extra gpu",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "GPUs under 80GB need smaller batch sizes; CPU or Apple Silicon example does not give strong results.",
+ "name": "karpathy/nanochat",
+ "platforms": [
+  "macOS"
+ ],
+ "pushed": "2026-09-07",
+ "stars": 61495,
+ "subs": 3,
+ "threads": 6,
+ "url": "https://github.com/karpathy/nanochat",
+ "users": 5,
+ "what": "Trains small LLMs from scratch, covering tokenization, pretraining, finetuning, evaluation and inference with a chat CLI."
+}

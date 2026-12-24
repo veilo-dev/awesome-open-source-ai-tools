@@ -1,0 +1,23 @@
+{
+ "cat": "coding_agents",
+ "for_who": "Developers whose AI agents need to drive a web browser",
+ "hardware": "",
+ "id": "1132001614",
+ "install": "npm install -g agent-browser",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "Element refs go stale after navigation or DOM changes; take a new snapshot before reusing them.",
+ "name": "vercel-labs/agent-browser",
+ "platforms": [
+  "macOS",
+  "Linux",
+  "Windows"
+ ],
+ "pushed": "2026-12-23",
+ "stars": 56748,
+ "subs": 3,
+ "threads": 3,
+ "url": "https://github.com/vercel-labs/agent-browser",
+ "users": 3,
+ "what": "A command-line tool that lets AI agents open web pages, read them as accessibility trees, and act on elements."
+}

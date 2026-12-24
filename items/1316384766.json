@@ -1,0 +1,19 @@
+{
+ "cat": "coding_agents",
+ "for_who": "Claude Code users writing documentation, pull-request text, and comments",
+ "hardware": "",
+ "id": "1316384766",
+ "install": "git clone https://github.com/1fc0nfig/ste-writing.git ~/.claude/skills/ste-writing",
+ "license": "Other",
+ "license_kind": "custom",
+ "limits": "Linter needs Python 3. Not for code, marketing copy or essays. Not a certified ASD-STE100 checker.",
+ "name": "1fc0nfig/ste-writing",
+ "platforms": [],
+ "pushed": "2026-07-29",
+ "stars": 98,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/1fc0nfig/ste-writing",
+ "users": 4,
+ "what": "A Claude Code skill that rewrites prose into ASD-STE100 Simplified Technical English, with a linter that scores violations."
+}

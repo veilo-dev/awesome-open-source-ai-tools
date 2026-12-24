@@ -1,0 +1,19 @@
+{
+ "cat": "coding_agents",
+ "for_who": "People giving AI agents local search over notes and docs",
+ "hardware": "",
+ "id": "1112365301",
+ "install": "npm install -g @tobilu/qmd",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "HTTP server endpoints are unauthenticated; add your own authentication if reachable off-host.",
+ "name": "tobi/qmd",
+ "platforms": [],
+ "pushed": "2026-12-19",
+ "stars": 32247,
+ "subs": 3,
+ "threads": 3,
+ "url": "https://github.com/tobi/qmd",
+ "users": 3,
+ "what": "On-device search engine for markdown notes and documents, combining keyword search, vector search and LLM re-ranking."
+}

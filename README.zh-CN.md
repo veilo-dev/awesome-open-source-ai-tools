@@ -1,14 +1,14 @@
 <a name="top"></a>
 
-<p align="center"><img src="assets/hero-banner.svg" alt="开源 AI 工具精选：收录 149 个工具，其中 47 个黑马项目" width="100%"></p>
+<p align="center"><img src="assets/hero-banner.svg" alt="开源 AI 工具精选：收录 162 个工具，其中 50 个黑马项目" width="100%"></p>
 
 <h1 align="center">开源 AI 工具精选</h1>
 
-<p align="center">149 个 AI 工具，每个都有至少 3 位不同的 Reddit 或 Hacker News 用户在至少 3 个不同的讨论串里推荐给别人。发布帖和自我推广不计。</p>
+<p align="center">162 个 AI 工具，每个都有至少 3 位不同的 Reddit 或 Hacker News 用户在至少 3 个不同的讨论串里推荐给别人。发布帖和自我推广不计。</p>
 
 <p align="center">
-<img src="https://img.shields.io/badge/%E6%94%B6%E5%BD%95%E5%B7%A5%E5%85%B7-149-2dd4bf?style=flat-square&amp;labelColor=161b29" alt="收录工具: 149">
-<img src="https://img.shields.io/badge/%E4%B8%8D%E8%B6%B3%201%2C000%E2%98%85%20%E7%9A%84%E9%BB%91%E9%A9%AC-47-fbbf24?style=flat-square&amp;labelColor=161b29" alt="不足 1,000★ 的黑马: 47">
+<img src="https://img.shields.io/badge/%E6%94%B6%E5%BD%95%E5%B7%A5%E5%85%B7-162-2dd4bf?style=flat-square&amp;labelColor=161b29" alt="收录工具: 162">
+<img src="https://img.shields.io/badge/%E4%B8%8D%E8%B6%B3%201%2C000%E2%98%85%20%E7%9A%84%E9%BB%91%E9%A9%AC-50-fbbf24?style=flat-square&amp;labelColor=161b29" alt="不足 1,000★ 的黑马: 50">
 <img src="https://img.shields.io/badge/%E8%87%AA%E5%8A%A8%E5%88%B7%E6%96%B0-%E6%AF%8F%E5%91%A8%E4%B8%80-38bdf8?style=flat-square&amp;labelColor=161b29" alt="自动刷新: 每周一">
 <img src="https://img.shields.io/badge/%E6%9C%80%E8%BF%91%E6%A3%80%E6%9F%A5-2026--12--24-64748b?style=flat-square&amp;labelColor=161b29" alt="最近检查: 2026-12-24"><br>
 <a href="https://www.veilo.dev/resources/open-source-ai-tools"><img src="https://img.shields.io/badge/%E7%BD%91%E7%AB%99-%E5%9C%A8%E7%BA%BF%E7%AD%9B%E9%80%89-a78bfa?style=flat-square&amp;labelColor=161b29" alt="网站: 在线筛选"></a>
@@ -75,7 +75,7 @@ npx skills add veilo-dev/awesome-open-source-ai-tools
 
 ## 💎 黑马项目精选
 
-不到 1,000 星，但每个都有至少 3 人推荐。以下是 47 个黑马中推荐人数最多的 12 个：
+不到 1,000 星，但每个都有至少 3 人推荐。以下是 50 个黑马中推荐人数最多的 12 个：
 
 <table>
 <tr>
@@ -175,10 +175,10 @@ Strata 推理引擎的 fork，针对在一块或两块 AMD RDNA3 GPU 上运行 Q
 ## 📚 目录
 
 - [💎 黑马项目精选](#gems)
-- [本地推理与 GPU 加速](#c-local_inference) (56)
-- [编程智能体、技能与插件](#c-coding_agents) (52)
+- [本地推理与 GPU 加速](#c-local_inference) (59)
+- [编程智能体、技能与插件](#c-coding_agents) (61)
 - [图像、视频与音频生成](#c-media_generation) (35)
-- [评测、提示词与实用工具](#c-eval_utilities) (6)
+- [评测、提示词与实用工具](#c-eval_utilities) (7)
 - [🔍 入选方法](#method)
 
 <a name="c-local_inference"></a>
@@ -188,9 +188,9 @@ Strata 推理引擎的 fork，针对在一块或两块 AMD RDNA3 GPU 上运行 Q
 在自己的硬件上运行、量化或加速模型。
 
 <details>
-<summary>快速索引：56 个工具</summary>
+<summary>快速索引：59 个工具</summary>
 
-[Niko1221/Strata](#t-1385946301) · [jesdga95/basalt](#t-1407972121) · [simplexai-labs/PolyStrata](#t-1407921380) · [mw00/project-maya](#t-1407997858) · [incoai/splash](#t-1376380844) · [stew675/llama-cpp-rdna-boosts](#t-1346702053) · [ggml-org/llama.cpp](#t-612354784) · [RaymondHuang210129/llama.cpp-adaptive-kv-streaming](#t-1345489063) · [iamwavecut/ninfer-all](#t-1340874555) · [Helldez/BigMoeOnEdge](#t-1296688895) · [syv-ai/HyperQwen](#t-1334946608) · [nixcat-dev/adamant](#t-1442610998) · [noonghunna/club-3090](#t-1223428226) · [freriadoc/Avalon](#t-1412420752) · [FahadAlAlawi/Basalt-RTX40](#t-1472433629) · [Indras-Mirror/Xolotl](#t-1407738188) · [gufo-org/gufo](#t-1331203700) · [KurrynDev13/Basalt-Ada](#t-1474406019) · [nicejunjie/Strata-rdna3](#t-1408268005) · [beamivalice/sushi](#t-1378426032) · [0xShug0/audio.cpp](#t-1278235302) · [jpezzulli/pennyroyal](#t-1345516815) · [achyudh/llama.cpp](#t-1417816440) · [peonist-ai/halogen-flash-server](#t-1347320778) · [nace-ai/kapitsa](#t-1421473890) · [paperniuk/splash](#t-1381062208) · [JakeATX/llamAmpere](#t-1360317755) · [MiaAI-Lab/DeepSeek-V4.1-Flash-1214-2x-DGX-Sparks](#t-1424672984) · [aikitoria/open-gpu-kernel-modules](#t-872549946) · [bpx03/QEngine](#t-1429373527) · [local-inference-lab/rtx6kpro](#t-1176907145) · [shootthesound/Fizgig](#t-1216463076) · [cjpais/Handy](#t-931888694) · [christopherowen/spark-ds41f](#t-1378140600) · [alesha-pro/maya-inkling-mini](#t-1466453544) · [Neroued/ninfer](#t-1281510950) · [DevDock-AI/Speedy](#t-1441928538) · [ValerioDolci/capy-flash](#t-1385039515) · [dunkman/Basalt-Ampere](#t-1490575347) · [antirez/ds4](#t-1231148626) · [RustingStudio/RustingStrata](#t-1413067901) · [datalab-to/marker](#t-712111618) · [LostRuins/koboldcpp](#t-614637892) · [bsaleh03/ASCII-Condensed-prune-tools](#t-1357219967) · [enwove/flyx](#t-1468507631) · [baidu/Unlimited-OCR](#t-1273138090) · [thewh1teagle/vibe](#t-740293013) · [davide-troiani/moeshift](#t-1428563923) · [lyogavin/airllm](#t-652712035) · [NVIDIA/hyperflare-inference](#t-1427329124) · [gpillon/ignis](#t-1354134861) · [ikawrakow/ik_llama.cpp](#t-820758892) · [turboderp-org/exllamav3](#t-961394714) · [zellige-ai/basinkv](#t-1478613205) · [jmnargi/Strata-V100](#t-1392508725) · [unslothai/unsloth](#t-725205304)
+[Niko1221/Strata](#t-1385946301) · [jesdga95/basalt](#t-1407972121) · [simplexai-labs/PolyStrata](#t-1407921380) · [mw00/project-maya](#t-1407997858) · [incoai/splash](#t-1376380844) · [stew675/llama-cpp-rdna-boosts](#t-1346702053) · [ggml-org/llama.cpp](#t-612354784) · [RaymondHuang210129/llama.cpp-adaptive-kv-streaming](#t-1345489063) · [iamwavecut/ninfer-all](#t-1340874555) · [Helldez/BigMoeOnEdge](#t-1296688895) · [syv-ai/HyperQwen](#t-1334946608) · [nixcat-dev/adamant](#t-1442610998) · [noonghunna/club-3090](#t-1223428226) · [freriadoc/Avalon](#t-1412420752) · [FahadAlAlawi/Basalt-RTX40](#t-1472433629) · [Indras-Mirror/Xolotl](#t-1407738188) · [gufo-org/gufo](#t-1331203700) · [KurrynDev13/Basalt-Ada](#t-1474406019) · [nicejunjie/Strata-rdna3](#t-1408268005) · [beamivalice/sushi](#t-1378426032) · [0xShug0/audio.cpp](#t-1278235302) · [jpezzulli/pennyroyal](#t-1345516815) · [achyudh/llama.cpp](#t-1417816440) · [peonist-ai/halogen-flash-server](#t-1347320778) · [nace-ai/kapitsa](#t-1421473890) · [paperniuk/splash](#t-1381062208) · [JakeATX/llamAmpere](#t-1360317755) · [MiaAI-Lab/DeepSeek-V4.1-Flash-1214-2x-DGX-Sparks](#t-1424672984) · [karpathy/nanochat](#t-1075431749) · [aikitoria/open-gpu-kernel-modules](#t-872549946) · [bpx03/QEngine](#t-1429373527) · [local-inference-lab/rtx6kpro](#t-1176907145) · [shootthesound/Fizgig](#t-1216463076) · [cjpais/Handy](#t-931888694) · [christopherowen/spark-ds41f](#t-1378140600) · [alesha-pro/maya-inkling-mini](#t-1466453544) · [Neroued/ninfer](#t-1281510950) · [DevDock-AI/Speedy](#t-1441928538) · [ValerioDolci/capy-flash](#t-1385039515) · [dunkman/Basalt-Ampere](#t-1490575347) · [antirez/ds4](#t-1231148626) · [RustingStudio/RustingStrata](#t-1413067901) · [datalab-to/marker](#t-712111618) · [LostRuins/koboldcpp](#t-614637892) · [bsaleh03/ASCII-Condensed-prune-tools](#t-1357219967) · [enwove/flyx](#t-1468507631) · [baidu/Unlimited-OCR](#t-1273138090) · [thewh1teagle/vibe](#t-740293013) · [PrismML-Eng/llama.cpp](#t-1166965963) · [davide-troiani/moeshift](#t-1428563923) · [L-Forster/open-jet](#t-1158840727) · [lyogavin/airllm](#t-652712035) · [NVIDIA/hyperflare-inference](#t-1427329124) · [gpillon/ignis](#t-1354134861) · [ikawrakow/ik_llama.cpp](#t-820758892) · [turboderp-org/exllamav3](#t-961394714) · [zellige-ai/basinkv](#t-1478613205) · [jmnargi/Strata-V100](#t-1392508725) · [unslothai/unsloth](#t-725205304)
 
 </details>
 
@@ -497,6 +497,17 @@ Inco 的 Splash 推理引擎的非官方移植版，在 M1/M2 Mac 上为智能�
 <sub><b>获取代码</b>：<code>git clone https://github.com/MiaAI-Lab/DeepSeek-V4.1-Flash-1214-2x-DGX-Sparks</code></sub></td>
 </tr>
 <tr>
+<td width="240" valign="top"><a href="https://github.com/karpathy/nanochat"><img src="assets/previews/1075431749.png" width="220" alt="karpathy/nanochat 效果预览"></a></td>
+<td valign="top"><a name="t-1075431749"></a><a href="https://github.com/karpathy/nanochat"><b>karpathy/nanochat</b></a><br>
+<sub>🔥 3 个社区的 5 人推荐 · ⭐ 61,495 · 🕒 最近推送 2026-09-07 · ⚖️ MIT (一般可商用)</sub><br>
+从零训练小型 LLM，涵盖分词、预训练、微调、评测，以及通过聊天 CLI 进行推理。<br>
+<sub><b>适合</b>：训练自己的小型 LLM 的研究人员和学习者</sub><br>
+<sub><b>平台</b>：macOS</sub><br>
+<sub><b>硬件</b>：speedrun 使用 8XH100 节点；也可使用单 GPU 或 CPU/MPS</sub><br>
+<sub><b>限制</b>：显存低于 80GB 的 GPU 需要调小批大小；CPU 或 Apple Silicon 示例无法取得很好的效果。</sub><br>
+<sub><b>安装</b>：<code>uv sync --extra gpu</code></sub></td>
+</tr>
+<tr>
 <td width="240" valign="top"><a href="https://github.com/aikitoria/open-gpu-kernel-modules"><img src="assets/previews/872549946.png" width="220" alt="aikitoria/open-gpu-kernel-modules 效果预览"></a></td>
 <td valign="top"><a name="t-872549946"></a><a href="https://github.com/aikitoria/open-gpu-kernel-modules"><b>aikitoria/open-gpu-kernel-modules</b></a><br>
 <sub>🔥 3 个社区的 5 人推荐 · ⭐ 805 · 🕒 最近推送 2026-12-05 · ⚖️ 自定义许可证 (商用前请先阅读条款)</sub><br>
@@ -699,6 +710,15 @@ OCR 模型，单次请求即可解析多页文档，可通过 Transformers 或 S
 <sub><b>获取代码</b>：<code>git clone https://github.com/thewh1teagle/vibe</code></sub></td>
 </tr>
 <tr>
+<td width="240" valign="top"><a href="https://github.com/PrismML-Eng/llama.cpp"><img src="assets/previews/1166965963.png" width="220" alt="PrismML-Eng/llama.cpp 效果预览"></a></td>
+<td valign="top"><a name="t-1166965963"></a><a href="https://github.com/PrismML-Eng/llama.cpp"><b>PrismML-Eng/llama.cpp</b></a><br>
+<sub>🔥 3 个社区的 3 人推荐 · ⭐ 1,161 · 🕒 最近推送 2026-12-23 · ⚖️ MIT (一般可商用)</sub><br>
+llama.cpp 的 fork，增加了低比特模型格式和运行时功能，用于运行 PrismML 的 Bonsai 模型。<br>
+<sub><b>适合</b>：在自有硬件上运行 Bonsai 低比特模型的用户</sub><br>
+<sub><b>限制</b>：已弃用的旧版 Q2_0 文件无法加载；不要从 prism-v6 构建，也不要将其 ggml 库与原版 llama.cpp 混用。</sub><br>
+<sub><b>获取代码</b>：<code>git clone https://github.com/PrismML-Eng/llama.cpp</code></sub></td>
+</tr>
+<tr>
 <td width="240" valign="top"><a href="https://github.com/davide-troiani/moeshift"><img src="assets/previews/1428563923.png" width="220" alt="davide-troiani/moeshift 效果预览"></a></td>
 <td valign="top"><a name="t-1428563923"></a><a href="https://github.com/davide-troiani/moeshift"><b>davide-troiani/moeshift</b></a><br>
 <sub>🔥 3 个社区的 3 人推荐 · ⭐ 221 · 🕒 最近推送 2026-12-19 · ⚖️ MIT (一般可商用)</sub><br>
@@ -708,6 +728,17 @@ OCR 模型，单次请求即可解析多页文档，可通过 Transformers 或 S
 <sub><b>硬件</b>：Apple Silicon Mac，8 GB+ 内存，34–120 GB SSD</sub><br>
 <sub><b>限制</b>：Alpha 阶段；需要配备 8 GB+ 内存的 Apple Silicon；服务器一次只处理一个请求。</sub><br>
 <sub><b>安装</b>：<code>brew install davide-troiani/moeshift/moeshift</code></sub></td>
+</tr>
+<tr>
+<td width="240" valign="top"><a href="https://github.com/L-Forster/open-jet"><img src="assets/previews/1158840727.png" width="220" alt="L-Forster/open-jet 效果预览"></a></td>
+<td valign="top"><a name="t-1158840727"></a><a href="https://github.com/L-Forster/open-jet"><b>L-Forster/open-jet</b></a><br>
+<sub>🔥 3 个社区的 3 人推荐 · ⭐ 154 · 🕒 最近推送 2026-11-25 · ⚖️ AGPL-3.0 (可商用，但有开放源代码的义务)</sub><br>
+用自有引擎或 llama.cpp 在 GPU 上运行本地模型，为编程工具或其自带的终端智能体提供服务。<br>
+<sub><b>适合</b>：在消费级 GPU 上运行本地编程模型的用户</sub><br>
+<sub><b>平台</b>：Linux、Windows、macOS</sub><br>
+<sub><b>硬件</b>：NVIDIA RTX 30/40/50（6-24 GB）；其他硬件使用 llama.cpp</sub><br>
+<sub><b>限制</b>：自有引擎需要 Linux 和 NVIDIA RTX 30/40/50；Qwen3.8-27B 引擎需要 24 GB 以及 580+ 版本驱动。</sub><br>
+<sub><b>安装</b>：<code>pip install open-jet</code></sub></td>
 </tr>
 <tr>
 <td width="240" valign="top"><a href="https://github.com/lyogavin/airllm"><img src="assets/previews/652712035.png" width="220" alt="lyogavin/airllm 效果预览"></a></td>
@@ -808,9 +839,9 @@ Strata 的 fork，在本地运行 Qwen3.8-Flash-Next，并保持对 NVIDIA Tesla
 会写代码的智能体，以及扩展它们的技能、插件和记忆工具。
 
 <details>
-<summary>快速索引：52 个工具</summary>
+<summary>快速索引：61 个工具</summary>
 
-[mattpocock/skills](#t-1148788086) · [DietrichGebert/ponytail](#t-1266797999) · [obra/superpowers](#t-1073224795) · [ayghri/i-have-adhd](#t-1238120057) · [cursor/plugins](#t-1140229822) · [cloudflare/security-audit-skill](#t-1273427276) · [gastownhall/beads](#t-1074561042) · [JuliusBrussee/caveman](#t-1201173969) · [janestreet/agent_skills](#t-1444573070) · [pbakaus/impeccable](#t-1097346685) · [pingdotgg/t3code](#t-1153130349) · [openai/codex-plugin-cc](#t-1196321162) · [blader/humanizer](#t-1136666433) · [danyuchn/asd-ste100-skill](#t-1306733753) · [addyosmani/agent-skills](#t-1158722119) · [earendil-works/pi](#t-1035029907) · [can1357/oh-my-pi](#t-1125856365) · [AminBlg/SimpleEnglish](#t-1307568662) · [kunchenguid/firstmate](#t-1266884317) · [anthropics/skills](#t-1061953414) · [rtk-ai/rtk](#t-1139971460) · [Graphify-Labs/graphify](#t-1200597263) · [heydamir/unslop](#t-1438623288) · [NousResearch/hermes-agent](#t-1024554267) · [stablyai/orca](#t-1183888342) · [elie222/rakazo](#t-1332781509) · [nolabs-ai/nono](#t-1146550474) · [homeassistant-ai/ha-mcp](#t-1056618941) · [Dicklesworthstone/destructive_command_guard](#t-1130004860) · [lastreload/mnemonic-proxy](#t-1406280915) · [ranxianglei/billion-context](#t-1324949198) · [Fission-AI/OpenSpec](#t-1032459340) · [turnstonelabs/turnstone](#t-1170417816) · [openai/codex](#t-965415649) · [trycua/cua](#t-925270205) · [google/elephant-goldfish-model](#t-1368596582) · [akitaonrails/ai-memory](#t-1246148135) · [tontinton/maki](#t-1157304112) · [agegr/pi-web](#t-1188718672) · [GoogleCloudPlatform/open-knowledge-format](#t-1331237925) · [samuelgursky/davinci-resolve-mcp](#t-950355259) · [milind-soni/OpenMausBot](#t-1331261687) · [bmad-code-org/BMAD-METHOD](#t-965615190) · [affaan-m/ECC](#t-1136590548) · [Alishahryar1/free-claude-code](#t-1144520675) · [walidboulanouar/freefall](#t-1497050842) · [alvinunreal/oh-my-opencode-slim](#t-1135179558) · [hindsightai/hindsight](#t-1086419061) · [EveryInc/compound-engineering-plugin](#t-1073224021) · [anthropics/sandbox-runtime](#t-1079560616) · [DeusData/codebase-memory-mcp](#t-1166102148) · [vadympetryshyn/effort-pilot](#t-1443262471)
+[mattpocock/skills](#t-1148788086) · [DietrichGebert/ponytail](#t-1266797999) · [obra/superpowers](#t-1073224795) · [ayghri/i-have-adhd](#t-1238120057) · [cursor/plugins](#t-1140229822) · [cloudflare/security-audit-skill](#t-1273427276) · [gastownhall/beads](#t-1074561042) · [JuliusBrussee/caveman](#t-1201173969) · [janestreet/agent_skills](#t-1444573070) · [pbakaus/impeccable](#t-1097346685) · [pingdotgg/t3code](#t-1153130349) · [openai/codex-plugin-cc](#t-1196321162) · [blader/humanizer](#t-1136666433) · [danyuchn/asd-ste100-skill](#t-1306733753) · [addyosmani/agent-skills](#t-1158722119) · [earendil-works/pi](#t-1035029907) · [can1357/oh-my-pi](#t-1125856365) · [AminBlg/SimpleEnglish](#t-1307568662) · [kunchenguid/firstmate](#t-1266884317) · [anthropics/skills](#t-1061953414) · [rtk-ai/rtk](#t-1139971460) · [Graphify-Labs/graphify](#t-1200597263) · [heydamir/unslop](#t-1438623288) · [NousResearch/hermes-agent](#t-1024554267) · [stablyai/orca](#t-1183888342) · [elie222/rakazo](#t-1332781509) · [nolabs-ai/nono](#t-1146550474) · [homeassistant-ai/ha-mcp](#t-1056618941) · [Dicklesworthstone/destructive_command_guard](#t-1130004860) · [lastreload/mnemonic-proxy](#t-1406280915) · [ranxianglei/billion-context](#t-1324949198) · [Fission-AI/OpenSpec](#t-1032459340) · [turnstonelabs/turnstone](#t-1170417816) · [openai/codex](#t-965415649) · [trycua/cua](#t-925270205) · [google/elephant-goldfish-model](#t-1368596582) · [akitaonrails/ai-memory](#t-1246148135) · [microsoft/FreeHand](#t-1461163610) · [tontinton/maki](#t-1157304112) · [agegr/pi-web](#t-1188718672) · [1fc0nfig/ste-writing](#t-1316384766) · [GoogleCloudPlatform/open-knowledge-format](#t-1331237925) · [samuelgursky/davinci-resolve-mcp](#t-950355259) · [milind-soni/OpenMausBot](#t-1331261687) · [bmad-code-org/BMAD-METHOD](#t-965615190) · [superradcompany/microsandbox](#t-867192625) · [affaan-m/ECC](#t-1136590548) · [Alishahryar1/free-claude-code](#t-1144520675) · [vercel-labs/agent-browser](#t-1132001614) · [walidboulanouar/freefall](#t-1497050842) · [tobi/qmd](#t-1112365301) · [alvinunreal/oh-my-opencode-slim](#t-1135179558) · [wrr/drop](#t-1026136236) · [hindsightai/hindsight](#t-1086419061) · [aaif-goose/goose](#t-846698999) · [getpaseo/paseo](#t-1075381375) · [EveryInc/compound-engineering-plugin](#t-1073224021) · [anthropics/sandbox-runtime](#t-1079560616) · [DeusData/codebase-memory-mcp](#t-1166102148) · [smol-machines/smolvm](#t-1119210021) · [vadympetryshyn/effort-pilot](#t-1443262471)
 
 </details>
 
@@ -1169,6 +1200,16 @@ OpenAI 推出的编程智能体，在你自己电脑的终端中运行。<br>
 <sub><b>获取代码</b>：<code>git clone https://github.com/akitaonrails/ai-memory</code></sub></td>
 </tr>
 <tr>
+<td width="240" valign="top"><a href="https://github.com/microsoft/FreeHand"><img src="assets/previews/1461163610.png" width="220" alt="microsoft/FreeHand 效果预览"></a></td>
+<td valign="top"><a name="t-1461163610"></a><a href="https://github.com/microsoft/FreeHand"><b>microsoft/FreeHand</b></a><br>
+<sub>🔥 2 个社区的 4 人推荐 · ⭐ 14,392 · 🕒 最近推送 2026-12-23 · ⚖️ MIT (一般可商用)</sub><br>
+智能体框架，为模型提供一个 bash 工具、一段简短的运行环境说明，以及对自身上下文的控制权。<br>
+<sub><b>适合</b>：使用前沿模型运行编程智能体的开发者</sub><br>
+<sub><b>平台</b>：macOS、Linux、Windows</sub><br>
+<sub><b>限制</b>：Alpha 阶段，无沙箱；命令以你的权限运行，且不会询问确认。使用较弱的模型时，传统框架效果更好。</sub><br>
+<sub><b>安装</b>：<code>pip install freehand-ai</code></sub></td>
+</tr>
+<tr>
 <td width="240" valign="top"><a href="https://github.com/tontinton/maki"><img src="assets/previews/1157304112.png" width="220" alt="tontinton/maki 效果预览"></a></td>
 <td valign="top"><a name="t-1157304112"></a><a href="https://github.com/tontinton/maki"><b>tontinton/maki</b></a><br>
 <sub>🔥 2 个社区的 4 人推荐 · ⭐ 1,616 · 🕒 最近推送 2026-12-23 · ⚖️ MIT (一般可商用)</sub><br>
@@ -1187,6 +1228,15 @@ pi 编程智能体的本地浏览器界面，可运行会话、配置模型和�
 <sub><b>平台</b>：macOS、Windows、Linux、Web</sub><br>
 <sub><b>限制</b>：npm install 需要 Node.js 22.19.0+。任何能访问它的人都可以运行命令；密码不会加密连接。</sub><br>
 <sub><b>安装</b>：<code>npx @agegr/pi-web@latest</code></sub></td>
+</tr>
+<tr>
+<td width="240" valign="top"><a href="https://github.com/1fc0nfig/ste-writing"><img src="assets/previews/1316384766.png" width="220" alt="1fc0nfig/ste-writing 效果预览"></a></td>
+<td valign="top"><a name="t-1316384766"></a><a href="https://github.com/1fc0nfig/ste-writing"><b>1fc0nfig/ste-writing</b></a><br>
+<sub>🔥 1 个社区的 4 人推荐 · ⭐ 98 · 🕒 最近推送 2026-07-29 · ⚖️ 自定义许可证 (商用前请先阅读条款)</sub><br>
+Claude Code skill，将文章改写为 ASD-STE100 Simplified Technical English，并附带为违规情况打分的 linter。<br>
+<sub><b>适合</b>：编写文档、pull request 文本和注释的 Claude Code 用户</sub><br>
+<sub><b>限制</b>：Linter 需要 Python 3。不适用于代码、营销文案或随笔类文章。并非经过认证的 ASD-STE100 检查工具。</sub><br>
+<sub><b>安装</b>：<code>git clone https://github.com/1fc0nfig/ste-writing.git ~/.claude/skills/ste-writing</code></sub></td>
 </tr>
 <tr>
 <td width="240" valign="top"><a href="https://github.com/GoogleCloudPlatform/open-knowledge-format"><img src="assets/previews/1331237925.png" width="220" alt="GoogleCloudPlatform/open-knowledge-format 效果预览"></a></td>
@@ -1227,6 +1277,17 @@ MCP server，让 AI 助手通过官方 Scripting API 控制 DaVinci Resolve Stud
 <sub><b>安装</b>：<code>npx bmad-method</code></sub></td>
 </tr>
 <tr>
+<td width="240" valign="top"><a href="https://github.com/superradcompany/microsandbox"><img src="assets/previews/867192625.png" width="220" alt="superradcompany/microsandbox 效果预览"></a></td>
+<td valign="top"><a name="t-867192625"></a><a href="https://github.com/superradcompany/microsandbox"><b>superradcompany/microsandbox</b></a><br>
+<sub>🔥 2 个社区的 3 人推荐 · ⭐ 9,568 · 🕒 最近推送 2026-12-23 · ⚖️ Apache-2.0 (一般可商用)</sub><br>
+在本地 microVM 中运行不受信任的工作负载（如 AI 智能体和用户代码），提供 CLI 和 SDK。<br>
+<sub><b>适合</b>：在本地用沙盒隔离编程智能体或不受信任代码的开发者</sub><br>
+<sub><b>平台</b>：macOS、Linux、Windows</sub><br>
+<sub><b>硬件</b>：Apple Silicon（macOS）；KVM（Linux）；WHP（Windows）</sub><br>
+<sub><b>限制</b>：Beta 版软件，可能出现破坏性变更；macOS 需要 Apple Silicon，Linux 需要 KVM，Windows 需要 WHP。</sub><br>
+<sub><b>获取代码</b>：<code>git clone https://github.com/superradcompany/microsandbox</code></sub></td>
+</tr>
+<tr>
 <td width="240" valign="top"><a href="https://github.com/affaan-m/ECC"><img src="assets/previews/1136590548.png" width="220" alt="affaan-m/ECC 效果预览"></a></td>
 <td valign="top"><a name="t-1136590548"></a><a href="https://github.com/affaan-m/ECC"><b>affaan-m/ECC</b></a><br>
 <sub>🔥 3 个社区的 3 人推荐 · ⭐ 327,479 · 🕒 最近推送 2026-12-23 · ⚖️ MIT (一般可商用)</sub><br>
@@ -1247,6 +1308,16 @@ MCP server，让 AI 助手通过官方 Scripting API 控制 DaVinci Resolve Stud
 <sub><b>获取代码</b>：<code>git clone https://github.com/Alishahryar1/free-claude-code</code></sub></td>
 </tr>
 <tr>
+<td width="240" valign="top"><a href="https://github.com/vercel-labs/agent-browser"><img src="assets/previews/1132001614.png" width="220" alt="vercel-labs/agent-browser 效果预览"></a></td>
+<td valign="top"><a name="t-1132001614"></a><a href="https://github.com/vercel-labs/agent-browser"><b>vercel-labs/agent-browser</b></a><br>
+<sub>🔥 3 个社区的 3 人推荐 · ⭐ 56,748 · 🕒 最近推送 2026-12-23 · ⚖️ Apache-2.0 (一般可商用)</sub><br>
+命令行工具，让 AI 智能体打开网页、以无障碍树的形式读取页面，并对元素执行操作。<br>
+<sub><b>适合</b>：需要让 AI 智能体操控网页浏览器的开发者</sub><br>
+<sub><b>平台</b>：macOS、Linux、Windows</sub><br>
+<sub><b>限制</b>：导航或 DOM 变化后元素引用会失效；复用前须重新获取快照。</sub><br>
+<sub><b>安装</b>：<code>npm install -g agent-browser</code></sub></td>
+</tr>
+<tr>
 <td width="240" valign="top"><a href="https://github.com/walidboulanouar/freefall"><img src="assets/previews/1497050842.png" width="220" alt="walidboulanouar/freefall 效果预览"></a></td>
 <td valign="top"><a name="t-1497050842"></a><a href="https://github.com/walidboulanouar/freefall"><b>walidboulanouar/freefall</b></a><br>
 <sub>🔥 3 个社区的 3 人推荐 · ⭐ 41,593 · 🕒 最近推送 2026-12-23 · ⚖️ MIT (一般可商用)</sub><br>
@@ -1258,6 +1329,15 @@ MCP server，让 AI 助手通过官方 Scripting API 控制 DaVinci Resolve Stud
 <sub><b>获取代码</b>：<code>git clone https://github.com/walidboulanouar/freefall</code></sub></td>
 </tr>
 <tr>
+<td width="240" valign="top"><a href="https://github.com/tobi/qmd"><img src="assets/previews/1112365301.png" width="220" alt="tobi/qmd 效果预览"></a></td>
+<td valign="top"><a name="t-1112365301"></a><a href="https://github.com/tobi/qmd"><b>tobi/qmd</b></a><br>
+<sub>🔥 3 个社区的 3 人推荐 · ⭐ 32,247 · 🕒 最近推送 2026-12-19 · ⚖️ MIT (一般可商用)</sub><br>
+面向 Markdown 笔记和文档的设备端搜索引擎，结合关键词搜索、向量搜索和 LLM 重排序。<br>
+<sub><b>适合</b>：想让 AI 智能体在本地搜索笔记和文档的用户</sub><br>
+<sub><b>限制</b>：HTTP 服务器端点没有身份验证；如果可从主机外部访问，须自行添加身份验证。</sub><br>
+<sub><b>安装</b>：<code>npm install -g @tobilu/qmd</code></sub></td>
+</tr>
+<tr>
 <td width="240" valign="top"><a href="https://github.com/alvinunreal/oh-my-opencode-slim"><img src="assets/previews/1135179558.png" width="220" alt="alvinunreal/oh-my-opencode-slim 效果预览"></a></td>
 <td valign="top"><a name="t-1135179558"></a><a href="https://github.com/alvinunreal/oh-my-opencode-slim"><b>alvinunreal/oh-my-opencode-slim</b></a><br>
 <sub>🔥 3 个社区的 3 人推荐 · ⭐ 10,639 · 🕒 最近推送 2026-12-23 · ⚖️ MIT (一般可商用)</sub><br>
@@ -1265,6 +1345,16 @@ OpenCode 插件，由编排器将编码任务分派给各个专用智能体，�
 <sub><b>适合</b>：希望在多个专用智能体间混用模型的 OpenCode 用户</sub><br>
 <sub><b>限制</b>：需要 OpenCode 2.6.0 或更高版本。</sub><br>
 <sub><b>安装</b>：<code>bunx oh-my-opencode-slim@latest install</code></sub></td>
+</tr>
+<tr>
+<td width="240" valign="top"><a href="https://github.com/wrr/drop"><img src="assets/previews/1026136236.png" width="220" alt="wrr/drop 效果预览"></a></td>
+<td valign="top"><a name="t-1026136236"></a><a href="https://github.com/wrr/drop"><b>wrr/drop</b></a><br>
+<sub>🔥 3 个社区的 3 人推荐 · ⭐ 414 · 🕒 最近推送 2026-12-23 · ⚖️ Apache-2.0 (一般可商用)</sub><br>
+创建 Linux 沙盒来隔离程序和编程智能体，同时保留对已安装程序和选定配置文件的访问。<br>
+<sub><b>适合</b>：想在本地用沙盒隔离编程智能体的 Linux 开发者</sub><br>
+<sub><b>平台</b>：Linux</sub><br>
+<sub><b>限制</b>：需要 passt/pasta；默认仅支持终端；不支持声音、setuid 程序、Podman 或 Snap 程序。</sub><br>
+<sub><b>获取代码</b>：<code>git clone https://github.com/wrr/drop</code></sub></td>
 </tr>
 <tr>
 <td width="240" valign="top"><a href="https://github.com/hindsightai/hindsight"><img src="assets/previews/1086419061.png" width="220" alt="hindsightai/hindsight 效果预览"></a></td>
@@ -1275,6 +1365,26 @@ OpenCode 插件，由编排器将编码任务分派给各个专用智能体，�
 <sub><b>平台</b>：Linux、macOS、Windows</sub><br>
 <sub><b>限制</b>：Intel Mac 上进行 Python 嵌入式安装需使用 hindsight-all-slim。</sub><br>
 <sub><b>安装</b>：<code>pip install hindsight-all -U</code></sub></td>
+</tr>
+<tr>
+<td width="240" valign="top"><a href="https://github.com/aaif-goose/goose"><img src="assets/previews/846698999.png" width="220" alt="aaif-goose/goose 效果预览"></a></td>
+<td valign="top"><a name="t-846698999"></a><a href="https://github.com/aaif-goose/goose"><b>aaif-goose/goose</b></a><br>
+<sub>🔥 2 个社区的 3 人推荐 · ⭐ 58,133 · 🕒 最近推送 2026-12-23 · ⚖️ Apache-2.0 (一般可商用)</sub><br>
+通用 AI 智能体，提供桌面应用、CLI 和 ACP 服务器，以及用于构建智能体的可复用 Rust 组件。<br>
+<sub><b>适合</b>：想将开源智能体用于编程或应用后端的开发者</sub><br>
+<sub><b>平台</b>：macOS、Linux、Windows</sub><br>
+<sub><b>限制</b>：oi-kit 处于 alpha 阶段；其 Python 和 Kotlin 绑定仅涵盖模型提供商、流式传输和对话压缩。</sub><br>
+<sub><b>获取代码</b>：<code>git clone https://github.com/aaif-goose/goose</code></sub></td>
+</tr>
+<tr>
+<td width="240" valign="top"><a href="https://github.com/getpaseo/paseo"><img src="assets/previews/1075381375.png" width="220" alt="getpaseo/paseo 效果预览"></a></td>
+<td valign="top"><a name="t-1075381375"></a><a href="https://github.com/getpaseo/paseo"><b>getpaseo/paseo</b></a><br>
+<sub>🔥 2 个社区的 3 人推荐 · ⭐ 28,749 · 🕒 最近推送 2026-12-23 · ⚖️ 自定义许可证 (商用前请先阅读条款)</sub><br>
+在你自己的机器上运行和编排多个编程智能体，可通过桌面端、移动端、网页或 CLI 控制。<br>
+<sub><b>适合</b>：同时运行多个编程智能体（包括通过手机操作）的开发者</sub><br>
+<sub><b>平台</b>：macOS、Windows、Linux、Android、iOS、Web</sub><br>
+<sub><b>限制</b>：需要至少安装一个智能体 CLI，并用你的凭据完成配置。</sub><br>
+<sub><b>安装</b>：<code>npm install -g @getpaseo/cli</code></sub></td>
 </tr>
 <tr>
 <td width="240" valign="top"><a href="https://github.com/EveryInc/compound-engineering-plugin"><img src="assets/previews/1073224021.png" width="220" alt="EveryInc/compound-engineering-plugin 效果预览"></a></td>
@@ -1304,6 +1414,17 @@ MCP 服务器，将代码、文档、配置和基础设施索引到持久化的�
 <sub><b>平台</b>：macOS、Linux、Windows</sub><br>
 <sub><b>限制</b>：CBM Lens UI 处于公开测试阶段；Smart CI 为实验性功能，覆盖受支持的 C/C++ 测试框架。</sub><br>
 <sub><b>获取代码</b>：<code>git clone https://github.com/DeusData/codebase-memory-mcp</code></sub></td>
+</tr>
+<tr>
+<td width="240" valign="top"><a href="https://github.com/smol-machines/smolvm"><img src="assets/previews/1119210021.png" width="220" alt="smol-machines/smolvm 效果预览"></a></td>
+<td valign="top"><a name="t-1119210021"></a><a href="https://github.com/smol-machines/smolvm"><b>smol-machines/smolvm</b></a><br>
+<sub>🔥 1 个社区的 3 人推荐 · ⭐ 7,472 · 🕒 最近推送 2026-12-23 · ⚖️ Apache-2.0 (一般可商用)</sub><br>
+在硬件隔离的轻量级 Linux microVM 中运行 AI 智能体及其他工作负载，这些虚拟机支持检查点、分支和打包。<br>
+<sub><b>适合</b>：为 AI 智能体提供沙箱或在软件中嵌入虚拟机的开发者</sub><br>
+<sub><b>平台</b>：macOS、Linux、Windows</sub><br>
+<sub><b>硬件</b>：Apple Silicon，或 KVM/WHP 硬件虚拟化</sub><br>
+<sub><b>限制</b>：Linux 需要 KVM；Windows 需要 Hypervisor Platform，且不支持 Vulkan GPU；Intel Mac 未经测试，没有发布版构建。</sub><br>
+<sub><b>获取代码</b>：<code>git clone https://github.com/smol-machines/smolvm</code></sub></td>
 </tr>
 <tr>
 <td width="240" valign="top"><a href="https://github.com/vadympetryshyn/effort-pilot"><img src="assets/previews/1443262471.png" width="220" alt="vadympetryshyn/effort-pilot 效果预览"></a></td>
@@ -1685,9 +1806,9 @@ ComfyUI 采样器节点，先以低分辨率开始去噪，再逐步提高分辨
 基准测试、提示词工具、聊天前端和其他周边工具。
 
 <details>
-<summary>快速索引：6 个工具</summary>
+<summary>快速索引：7 个工具</summary>
 
-[ninjahawk/livenerf](#t-1382402344) · [aaddrick/claude-desktop-debian](#t-908658171) · [microsoft/markitdown](#t-888092115) · [SillyTavern/SillyTavern](#t-599524116) · [OpenWhispr/openwhispr](#t-1004647857) · [deepseek-ai/chat-demo](#t-1455006582)
+[ninjahawk/livenerf](#t-1382402344) · [aaddrick/claude-desktop-debian](#t-908658171) · [microsoft/markitdown](#t-888092115) · [SillyTavern/SillyTavern](#t-599524116) · [OpenWhispr/openwhispr](#t-1004647857) · [saadkamal/opensky](#t-1496974666) · [deepseek-ai/chat-demo](#t-1455006582)
 
 </details>
 
@@ -1738,6 +1859,17 @@ ComfyUI 采样器节点，先以低分辨率开始去噪，再逐步提高分辨
 <sub><b>平台</b>：macOS、Windows、Linux</sub><br>
 <sub><b>限制</b>：Intel Mac 缺少部分本地功能；免费版 OpenWhispr Cloud 上限为每周 2,000 词、每月 5 小时会议时长。</sub><br>
 <sub><b>安装</b>：<code>brew install --cask openwhispr</code></sub></td>
+</tr>
+<tr>
+<td width="240" valign="top"><a href="https://github.com/saadkamal/opensky"><img src="assets/previews/1496974666.png" width="220" alt="saadkamal/opensky 效果预览"></a></td>
+<td valign="top"><a name="t-1496974666"></a><a href="https://github.com/saadkamal/opensky"><b>saadkamal/opensky</b></a><br>
+<sub>🔥 2 个社区的 3 人推荐 · ⭐ 7,844 · 🕒 最近推送 2026-12-24 · ⚖️ MIT (一般可商用)</sub><br>
+桌面 AI 智能体，接收语音或文字指令，跨窗口打开应用、点击、滚动和输入。<br>
+<sub><b>适合</b>：希望借助 AI 用语音或文字控制桌面的用户</sub><br>
+<sub><b>平台</b>：macOS、Windows、Linux</sub><br>
+<sub><b>硬件</b>：Apple Silicon Mac，或 x64 架构的 Windows 或 Linux</sub><br>
+<sub><b>限制</b>：Linux 上需要额外的桌面工具，语音功能需手动配置 Whisper；对 niri 和 Sway 的支持为实验性。</sub><br>
+<sub><b>获取代码</b>：<code>git clone https://github.com/saadkamal/opensky</code></sub></td>
 </tr>
 <tr>
 <td width="240" valign="top"><a href="https://github.com/deepseek-ai/chat-demo"><img src="assets/previews/1455006582.png" width="220" alt="deepseek-ai/chat-demo 效果预览"></a></td>

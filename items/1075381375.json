@@ -1,0 +1,26 @@
+{
+ "cat": "coding_agents",
+ "for_who": "Developers running several coding agents, including from their phones",
+ "hardware": "",
+ "id": "1075381375",
+ "install": "npm install -g @getpaseo/cli",
+ "license": "Other",
+ "license_kind": "custom",
+ "limits": "Requires at least one agent CLI installed and configured with your credentials.",
+ "name": "getpaseo/paseo",
+ "platforms": [
+  "macOS",
+  "Windows",
+  "Linux",
+  "Android",
+  "iOS",
+  "Web"
+ ],
+ "pushed": "2026-12-23",
+ "stars": 28749,
+ "subs": 2,
+ "threads": 3,
+ "url": "https://github.com/getpaseo/paseo",
+ "users": 3,
+ "what": "Runs and orchestrates multiple coding agents on your own machines, controlled from desktop, mobile, web or CLI."
+}

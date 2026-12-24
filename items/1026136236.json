@@ -1,0 +1,21 @@
+{
+ "cat": "coding_agents",
+ "for_who": "Linux developers who want to sandbox coding agents locally",
+ "hardware": "",
+ "id": "1026136236",
+ "install": "",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "Needs passt/pasta; terminal only by default; no sound, setuid programs, Podman or Snap programs.",
+ "name": "wrr/drop",
+ "platforms": [
+  "Linux"
+ ],
+ "pushed": "2026-12-23",
+ "stars": 414,
+ "subs": 3,
+ "threads": 3,
+ "url": "https://github.com/wrr/drop",
+ "users": 3,
+ "what": "Creates Linux sandboxes that isolate programs and coding agents while keeping your installed programs and selected config files available."
+}

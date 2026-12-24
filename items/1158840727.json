@@ -1,0 +1,23 @@
+{
+ "cat": "local_inference",
+ "for_who": "People running local coding models on consumer GPUs",
+ "hardware": "NVIDIA RTX 30/40/50 (6-24 GB); others use llama.cpp",
+ "id": "1158840727",
+ "install": "pip install open-jet",
+ "license": "AGPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "Own engines need Linux and NVIDIA RTX 30/40/50; Qwen3.8-27B engine needs 24 GB and driver 580+.",
+ "name": "L-Forster/open-jet",
+ "platforms": [
+  "Linux",
+  "Windows",
+  "macOS"
+ ],
+ "pushed": "2026-11-25",
+ "stars": 154,
+ "subs": 3,
+ "threads": 3,
+ "url": "https://github.com/L-Forster/open-jet",
+ "users": 3,
+ "what": "Runs local models on your GPU with its own engine or llama.cpp, serving coding tools or its own terminal agent."
+}

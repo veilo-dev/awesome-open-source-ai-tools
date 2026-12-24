@@ -1,0 +1,23 @@
+{
+ "cat": "coding_agents",
+ "for_who": "Developers sandboxing AI agents or embedding VMs in their software",
+ "hardware": "Apple Silicon, or KVM/WHP hardware virtualization",
+ "id": "1119210021",
+ "install": "",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "Linux needs KVM; Windows needs Hypervisor Platform and lacks Vulkan GPU; Intel Mac untested, no release build.",
+ "name": "smol-machines/smolvm",
+ "platforms": [
+  "macOS",
+  "Linux",
+  "Windows"
+ ],
+ "pushed": "2026-12-23",
+ "stars": 7472,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/smol-machines/smolvm",
+ "users": 3,
+ "what": "Runs AI agents and other workloads in lightweight, hardware-isolated Linux microVMs that can be checkpointed, branched and packaged."
+}
