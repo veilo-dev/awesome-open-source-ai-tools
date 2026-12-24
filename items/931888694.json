@@ -14,10 +14,10 @@
   "Linux"
  ],
  "pushed": "2026-12-22",
- "stars": 43558,
- "subs": 4,
- "threads": 4,
+ "stars": 43688,
+ "subs": 5,
+ "threads": 5,
  "url": "https://github.com/cjpais/Handy",
- "users": 4,
+ "users": 5,
  "what": "Desktop app that transcribes speech locally with Whisper or Parakeet models and pastes text into any text field."
 }

@@ -13,11 +13,11 @@
   "Linux",
   "macOS"
  ],
- "pushed": "2026-12-23",
- "stars": 3065,
- "subs": 8,
- "threads": 38,
+ "pushed": "2026-12-24",
+ "stars": 3089,
+ "subs": 9,
+ "threads": 39,
  "url": "https://github.com/simplexai-labs/PolyStrata",
- "users": 30,
+ "users": 31,
  "what": "Runs large mixture-of-experts AI models locally on a PC, for chat, coding, apps and coding agents."
 }

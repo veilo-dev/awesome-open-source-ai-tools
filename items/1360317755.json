@@ -13,10 +13,10 @@
   "Windows"
  ],
  "pushed": "2026-12-23",
- "stars": 668,
+ "stars": 677,
  "subs": 2,
- "threads": 14,
+ "threads": 11,
  "url": "https://github.com/JakeATX/llamAmpere",
- "users": 8,
+ "users": 5,
  "what": "A llama.cpp fork tuned for NVIDIA RTX 30-series GPUs, with custom CUDA kernels and a 4-bit KV cache."
 }

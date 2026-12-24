@@ -13,10 +13,10 @@
   "Linux"
  ],
  "pushed": "2026-12-23",
- "stars": 4414,
- "subs": 2,
- "threads": 20,
+ "stars": 4443,
+ "subs": 3,
+ "threads": 24,
  "url": "https://github.com/mw00/project-maya",
- "users": 17,
+ "users": 20,
  "what": "Runs large mixture-of-experts models locally by spreading experts across GPU, RAM and SSD, with OpenAI- and Anthropic-compatible APIs."
 }

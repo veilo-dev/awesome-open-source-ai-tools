@@ -15,11 +15,11 @@
   "Android",
   "iOS"
  ],
- "pushed": "2026-12-23",
- "stars": 275551,
- "subs": 3,
- "threads": 4,
+ "pushed": "2026-12-24",
+ "stars": 275739,
+ "subs": 4,
+ "threads": 5,
  "url": "https://github.com/NousResearch/hermes-agent",
- "users": 4,
+ "users": 5,
  "what": "An AI agent that remembers preferences, searches past conversations, and turns complex tasks into reusable skills."
 }

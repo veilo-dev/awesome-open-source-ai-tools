@@ -12,10 +12,10 @@
   "Linux",
   "Windows"
  ],
- "pushed": "2026-12-23",
- "stars": 665,
- "subs": 3,
- "threads": 17,
+ "pushed": "2026-12-24",
+ "stars": 679,
+ "subs": 4,
+ "threads": 16,
  "url": "https://github.com/iamwavecut/ninfer-all",
  "users": 11,
  "what": "A C++/CUDA inference engine that runs language models on NVIDIA GPUs and serves OpenAI, Anthropic and llama.cpp APIs."

@@ -13,11 +13,11 @@
   "Windows",
   "Linux"
  ],
- "pushed": "2026-12-23",
- "stars": 36844,
- "subs": 3,
- "threads": 3,
+ "pushed": "2026-12-24",
+ "stars": 36927,
+ "subs": 4,
+ "threads": 4,
  "url": "https://github.com/trycua/cua",
- "users": 3,
+ "users": 4,
  "what": "Lets AI agents operate desktop apps and browsers through CLI and MCP, with tools for local VMs and sandboxes."
 }

@@ -12,10 +12,10 @@
   "Linux"
  ],
  "pushed": "2026-12-23",
- "stars": 472,
- "subs": 4,
- "threads": 4,
+ "stars": 473,
+ "subs": 5,
+ "threads": 5,
  "url": "https://github.com/christopherowen/spark-ds41f",
- "users": 4,
+ "users": 5,
  "what": "Deploys, tunes and benchmarks DeepSeek V4.1 Flash with Docker and vLLM across one to eight DGX Sparks."
 }

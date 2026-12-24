@@ -12,11 +12,11 @@
   "Linux",
   "Windows"
  ],
- "pushed": "2026-12-23",
- "stars": 1734,
- "subs": 2,
- "threads": 7,
+ "pushed": "2026-12-24",
+ "stars": 1743,
+ "subs": 3,
+ "threads": 9,
  "url": "https://github.com/gufo-org/gufo",
- "users": 5,
+ "users": 7,
  "what": "Inference engine for AMD Ryzen AI machines, serving language, speech, image, video and music models over OpenAI-compatible APIs."
 }

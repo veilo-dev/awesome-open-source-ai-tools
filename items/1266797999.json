@@ -10,10 +10,10 @@
  "name": "DietrichGebert/ponytail",
  "platforms": [],
  "pushed": "2026-12-14",
- "stars": 218425,
- "subs": 9,
- "threads": 18,
+ "stars": 218839,
+ "subs": 10,
+ "threads": 19,
  "url": "https://github.com/DietrichGebert/ponytail",
- "users": 17,
+ "users": 18,
  "what": "A prompt skill and plugin that directs AI coding agents to reuse existing code and write only what the task needs."
 }

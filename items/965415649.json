@@ -14,10 +14,10 @@
   "Linux"
  ],
  "pushed": "2026-12-23",
- "stars": 139710,
- "subs": 3,
- "threads": 3,
+ "stars": 139794,
+ "subs": 4,
+ "threads": 4,
  "url": "https://github.com/openai/codex",
- "users": 3,
+ "users": 4,
  "what": "A coding agent from OpenAI that runs in the terminal on your own computer."
 }

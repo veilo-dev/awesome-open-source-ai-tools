@@ -12,10 +12,10 @@
   "macOS"
  ],
  "pushed": "2026-12-23",
- "stars": 4770,
- "subs": 10,
- "threads": 22,
+ "stars": 4851,
+ "subs": 11,
+ "threads": 29,
  "url": "https://github.com/incoai/splash",
- "users": 13,
+ "users": 19,
  "what": "Local inference engine for Apple silicon that serves coding agents and OpenAI- or Anthropic-compatible applications on one Mac."
 }

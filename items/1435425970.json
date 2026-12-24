@@ -12,10 +12,10 @@
   "Windows"
  ],
  "pushed": "2026-11-13",
- "stars": 826,
- "subs": 2,
- "threads": 4,
+ "stars": 827,
+ "subs": 3,
+ "threads": 5,
  "url": "https://github.com/patch-gg/anymove",
- "users": 4,
+ "users": 5,
  "what": "Turns an AI-generated two-view video into a GLB animation for a rigged creature by tracking its joints in 3D."
 }

@@ -14,10 +14,10 @@
   "macOS"
  ],
  "pushed": "2026-12-23",
- "stars": 67988,
+ "stars": 68397,
  "subs": 14,
- "threads": 99,
+ "threads": 116,
  "url": "https://github.com/Niko1221/Strata",
- "users": 89,
+ "users": 107,
  "what": "Runs large AI models locally through a desktop or terminal app, overflowing to RAM or SSD, with OpenAI- and Anthropic-compatible APIs."
 }

@@ -13,11 +13,11 @@
   "Linux",
   "Windows"
  ],
- "pushed": "2026-12-22",
- "stars": 5552,
- "subs": 3,
- "threads": 3,
+ "pushed": "2026-12-23",
+ "stars": 5566,
+ "subs": 4,
+ "threads": 5,
  "url": "https://github.com/nolabs-ai/nono",
- "users": 3,
+ "users": 5,
  "what": "Sandboxes AI agents with kernel-enforced limits on files, network and credentials, with auditing and file rollback."
 }

@@ -10,10 +10,10 @@
  "name": "stew675/llama-cpp-rdna-boosts",
  "platforms": [],
  "pushed": "2026-12-23",
- "stars": 629,
- "subs": 2,
- "threads": 17,
+ "stars": 631,
+ "subs": 3,
+ "threads": 19,
  "url": "https://github.com/stew675/llama-cpp-rdna-boosts",
- "users": 16,
+ "users": 18,
  "what": "A patch series for llama.cpp that adds AMD RDNA-specific performance optimizations to local model inference."
 }

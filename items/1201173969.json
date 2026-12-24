@@ -14,10 +14,10 @@
   "Windows"
  ],
  "pushed": "2026-12-23",
- "stars": 128308,
- "subs": 6,
- "threads": 9,
+ "stars": 128441,
+ "subs": 7,
+ "threads": 11,
  "url": "https://github.com/JuliusBrussee/caveman",
- "users": 9,
+ "users": 11,
  "what": "A skill and local proxy that make coding agents answer more briefly and compress tool output before the model reads it."
 }

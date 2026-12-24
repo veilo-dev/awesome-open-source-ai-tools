@@ -14,11 +14,11 @@
   "Linux",
   "Web"
  ],
- "pushed": "2026-12-23",
- "stars": 84975,
- "subs": 2,
- "threads": 3,
+ "pushed": "2026-12-24",
+ "stars": 85050,
+ "subs": 1,
+ "threads": 2,
  "url": "https://github.com/unslothai/unsloth",
- "users": 3,
+ "users": 2,
  "what": "Desktop app, web UI and code library for running and fine-tuning LLMs, diffusion and audio models locally."
 }

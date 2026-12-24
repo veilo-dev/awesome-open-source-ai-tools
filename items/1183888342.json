@@ -15,11 +15,11 @@
   "iOS",
   "Android"
  ],
- "pushed": "2026-12-23",
- "stars": 205593,
- "subs": 3,
- "threads": 4,
+ "pushed": "2026-12-24",
+ "stars": 207724,
+ "subs": 4,
+ "threads": 5,
  "url": "https://github.com/stablyai/orca",
- "users": 4,
+ "users": 5,
  "what": "An agent IDE that runs CLI coding agents in parallel worktrees, with orchestration, diff review, remote hosts and a mobile app."
 }

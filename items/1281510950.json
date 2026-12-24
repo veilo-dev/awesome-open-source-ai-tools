@@ -12,10 +12,10 @@
   "Linux"
  ],
  "pushed": "2026-12-21",
- "stars": 3696,
- "subs": 3,
- "threads": 3,
+ "stars": 3701,
+ "subs": 4,
+ "threads": 4,
  "url": "https://github.com/Neroued/ninfer",
- "users": 4,
+ "users": 5,
  "what": "Native C++/CUDA inference engine for selected models on RTX 5090 and DGX Spark, with CLI and OpenAI/Anthropic-compatible APIs."
 }

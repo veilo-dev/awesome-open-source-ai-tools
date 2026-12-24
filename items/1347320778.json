@@ -10,10 +10,10 @@
  "name": "peonist-ai/halogen-flash-server",
  "platforms": [],
  "pushed": "2026-12-23",
- "stars": 1676,
- "subs": 3,
- "threads": 9,
+ "stars": 1678,
+ "subs": 4,
+ "threads": 10,
  "url": "https://github.com/peonist-ai/halogen-flash-server",
- "users": 5,
+ "users": 6,
  "what": "Inference server running Qwen models on AMD Strix Halo, exposing OpenAI and Anthropic compatible APIs."
 }

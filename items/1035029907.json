@@ -14,10 +14,10 @@
   "Windows"
  ],
  "pushed": "2026-12-23",
- "stars": 128626,
- "subs": 4,
- "threads": 4,
+ "stars": 128958,
+ "subs": 5,
+ "threads": 7,
  "url": "https://github.com/earendil-works/pi",
- "users": 4,
+ "users": 7,
  "what": "An extensible terminal coding agent harness with libraries for multi-provider LLM access, agent runtime and terminal UI."
 }

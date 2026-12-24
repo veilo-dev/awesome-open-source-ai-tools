@@ -13,10 +13,10 @@
   "Android"
  ],
  "pushed": "2026-12-23",
- "stars": 140295,
- "subs": 5,
- "threads": 20,
+ "stars": 140415,
+ "subs": 6,
+ "threads": 16,
  "url": "https://github.com/ggml-org/llama.cpp",
- "users": 20,
+ "users": 17,
  "what": "A C/C++ engine that runs LLM and multimodal model inference locally or in the cloud, with an OpenAI-compatible server."
 }

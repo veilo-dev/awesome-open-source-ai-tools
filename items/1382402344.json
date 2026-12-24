@@ -10,10 +10,10 @@
  "name": "ninjahawk/livenerf",
  "platforms": [],
  "pushed": "2026-12-23",
- "stars": 2249,
+ "stars": 2252,
  "subs": 10,
- "threads": 52,
+ "threads": 55,
  "url": "https://github.com/ninjahawk/livenerf",
- "users": 61,
+ "users": 65,
  "what": "Runs a fixed question panel daily against Claude models to detect performance drift after launch."
 }

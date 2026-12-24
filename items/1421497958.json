@@ -12,10 +12,10 @@
   "macOS"
  ],
  "pushed": "2026-12-01",
- "stars": 3345,
- "subs": 2,
- "threads": 3,
+ "stars": 3353,
+ "subs": 3,
+ "threads": 5,
  "url": "https://github.com/OpenMOSS/MOSS-Image",
- "users": 3,
+ "users": 4,
  "what": "Official code for MOSS-Image, a 5B text-to-image diffusion model with text rendering and spatial layout control."
 }

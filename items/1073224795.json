@@ -10,10 +10,10 @@
  "name": "obra/superpowers",
  "platforms": [],
  "pushed": "2026-12-18",
- "stars": 342464,
- "subs": 9,
- "threads": 15,
+ "stars": 342902,
+ "subs": 10,
+ "threads": 18,
  "url": "https://github.com/obra/superpowers",
- "users": 14,
+ "users": 17,
  "what": "A set of composable skills and instructions that guide coding agents through design, planning, test-driven development and code review."
 }

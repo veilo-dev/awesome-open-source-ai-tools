@@ -12,10 +12,10 @@
   "Linux"
  ],
  "pushed": "2026-12-05",
- "stars": 803,
- "subs": 2,
- "threads": 5,
+ "stars": 805,
+ "subs": 3,
+ "threads": 6,
  "url": "https://github.com/aikitoria/open-gpu-kernel-modules",
- "users": 3,
+ "users": 5,
  "what": "Patched NVIDIA Linux kernel modules enabling GPU-to-GPU transfers over PCIe BAR1 or NVLink on RTX 30, 40 and 50 series."
 }

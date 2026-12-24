@@ -13,10 +13,10 @@
   "Windows"
  ],
  "pushed": "2026-12-23",
- "stars": 637,
- "subs": 3,
- "threads": 7,
+ "stars": 639,
+ "subs": 4,
+ "threads": 8,
  "url": "https://github.com/Indras-Mirror/Xolotl",
- "users": 7,
+ "users": 8,
  "what": "Runs large mixture-of-experts models on one PC, tiering experts across VRAM, RAM and NVMe, with OpenAI- and Anthropic-compatible APIs."
 }

@@ -12,10 +12,10 @@
   "Web"
  ],
  "pushed": "2026-12-22",
- "stars": 211005,
- "subs": 4,
- "threads": 5,
+ "stars": 211298,
+ "subs": 5,
+ "threads": 6,
  "url": "https://github.com/anthropics/skills",
- "users": 5,
+ "users": 6,
  "what": "Provides example Agent Skills for Claude, including document, design and development skills, plus a specification and template."
 }

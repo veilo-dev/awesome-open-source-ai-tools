@@ -10,10 +10,10 @@
  "name": "ranxianglei/billion-context",
  "platforms": [],
  "pushed": "2026-12-23",
- "stars": 9662,
- "subs": 1,
- "threads": 5,
+ "stars": 9686,
+ "subs": 2,
+ "threads": 6,
  "url": "https://github.com/ranxianglei/billion-context",
- "users": 3,
+ "users": 4,
  "what": "A proxy and plugin between coding agents and model APIs that lets the model compress conversation history into reversible summaries."
 }

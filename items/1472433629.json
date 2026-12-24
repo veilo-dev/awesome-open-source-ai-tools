@@ -13,10 +13,10 @@
   "Linux"
  ],
  "pushed": "2026-12-23",
- "stars": 216,
- "subs": 2,
- "threads": 8,
+ "stars": 224,
+ "subs": 3,
+ "threads": 9,
  "url": "https://github.com/FahadAlAlawi/Basalt-RTX40",
- "users": 7,
+ "users": 8,
  "what": "Runs local LLMs on NVIDIA RTX 40-Series GPUs, serving OpenAI-compatible and Anthropic-compatible APIs."
 }

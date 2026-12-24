@@ -10,10 +10,10 @@
  "name": "AminBlg/SimpleEnglish",
  "platforms": [],
  "pushed": "2026-12-21",
- "stars": 4922,
- "subs": 4,
- "threads": 5,
+ "stars": 4925,
+ "subs": 5,
+ "threads": 6,
  "url": "https://github.com/AminBlg/SimpleEnglish",
- "users": 6,
+ "users": 7,
  "what": "An agent skill that makes AI agents write plain English, based on ASD-STE100 Simplified Technical English, with an optional strict mode."
 }

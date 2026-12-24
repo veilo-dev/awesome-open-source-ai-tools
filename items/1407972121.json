@@ -12,11 +12,11 @@
   "Linux",
   "Windows"
  ],
- "pushed": "2026-12-23",
- "stars": 9452,
- "subs": 4,
- "threads": 41,
+ "pushed": "2026-12-24",
+ "stars": 9621,
+ "subs": 5,
+ "threads": 43,
  "url": "https://github.com/jesdga95/basalt",
- "users": 33,
+ "users": 35,
  "what": "Local LLM inference engine for NVIDIA Blackwell GPUs that keeps overflow mixture-of-experts weights in system RAM."
 }

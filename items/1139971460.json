@@ -13,11 +13,11 @@
   "Linux",
   "Windows"
  ],
- "pushed": "2026-12-18",
- "stars": 90837,
- "subs": 4,
- "threads": 5,
+ "pushed": "2026-12-23",
+ "stars": 90946,
+ "subs": 5,
+ "threads": 6,
  "url": "https://github.com/rtk-ai/rtk",
- "users": 5,
+ "users": 6,
  "what": "A command-line proxy that compresses output from shell commands, such as tests, diffs and logs, before AI coding agents read it."
 }

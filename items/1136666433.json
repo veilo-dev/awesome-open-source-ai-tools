@@ -10,10 +10,10 @@
  "name": "blader/humanizer",
  "platforms": [],
  "pushed": "2026-12-19",
- "stars": 83641,
- "subs": 3,
- "threads": 6,
+ "stars": 83902,
+ "subs": 4,
+ "threads": 7,
  "url": "https://github.com/blader/humanizer",
- "users": 7,
+ "users": 8,
  "what": "An agent skill that rewrites AI-sounding English prose, checking 26 writing patterns and optionally matching a writing sample."
 }

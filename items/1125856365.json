@@ -14,10 +14,10 @@
   "Windows"
  ],
  "pushed": "2026-12-23",
- "stars": 41828,
- "subs": 4,
- "threads": 6,
+ "stars": 41873,
+ "subs": 5,
+ "threads": 7,
  "url": "https://github.com/can1357/oh-my-pi",
- "users": 6,
+ "users": 7,
  "what": "A terminal coding agent, forked from Pi, with LSP, debugger, code execution and subagent tools."
 }

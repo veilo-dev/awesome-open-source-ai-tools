@@ -13,10 +13,10 @@
   "Windows"
  ],
  "pushed": "2026-12-22",
- "stars": 702,
- "subs": 2,
- "threads": 8,
+ "stars": 737,
+ "subs": 3,
+ "threads": 9,
  "url": "https://github.com/KurrynDev13/Basalt-Ada",
- "users": 6,
+ "users": 7,
  "what": "Runs supported language models locally on NVIDIA RTX 40-series GPUs, serving OpenAI and Anthropic compatible APIs."
 }

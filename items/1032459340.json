@@ -14,10 +14,10 @@
   "Windows"
  ],
  "pushed": "2026-12-23",
- "stars": 77659,
- "subs": 2,
- "threads": 4,
+ "stars": 77702,
+ "subs": 3,
+ "threads": 5,
  "url": "https://github.com/Fission-AI/OpenSpec",
- "users": 3,
+ "users": 4,
  "what": "Adds a spec layer to AI coding assistants so proposals, requirements, design and tasks are agreed before code is written."
 }

@@ -12,11 +12,11 @@
   "Linux",
   "Windows"
  ],
- "pushed": "2026-12-22",
- "stars": 282,
- "subs": 2,
- "threads": 5,
+ "pushed": "2026-12-23",
+ "stars": 287,
+ "subs": 3,
+ "threads": 6,
  "url": "https://github.com/bpx03/QEngine",
- "users": 4,
+ "users": 5,
  "what": "Inference server running specific large language models on NVIDIA RTX GPUs, with OpenAI and Anthropic compatible APIs."
 }

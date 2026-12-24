@@ -16,11 +16,11 @@
   "iOS",
   "Web"
  ],
- "pushed": "2026-12-23",
- "stars": 108998,
- "subs": 5,
- "threads": 7,
+ "pushed": "2026-12-24",
+ "stars": 109871,
+ "subs": 6,
+ "threads": 9,
  "url": "https://github.com/pingdotgg/t3code",
- "users": 7,
+ "users": 9,
  "what": "Runs coding agents such as Claude Code and Codex on your machine, controlled from desktop, web, or phone."
 }
