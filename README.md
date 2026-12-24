@@ -4,7 +4,7 @@
 
 <h1 align="center">Awesome Open-Source AI Tools</h1>
 
-<p align="center">149 AI tools that at least three different Reddit users recommended to someone else, in at least three separate threads. Launch posts and self-promotion are not counted.</p>
+<p align="center">149 AI tools that at least three different people on Reddit or Hacker News recommended to someone else, in at least three separate threads. Launch posts and self-promotion are not counted.</p>
 
 <p align="center">
 <img src="https://img.shields.io/badge/tools-149-2dd4bf?style=flat-square&amp;labelColor=161b29" alt="tools: 149">
@@ -34,7 +34,7 @@ npx skills add veilo-dev/awesome-open-source-ai-tools
 - **Schedule:** every Monday at 03:20 UTC
 - **Each run checks:** whether every repository is still alive, star and push activity, and licence status
 - **Removed automatically:** archived repositories and projects with no push in 180 days
-- **Current data:** recommendations from 2026-10-23 to 2026-12-17 · repository facts checked 2026-12-23
+- **Current data:** recommendations from 2026-10-23 to 2026-12-23 · repository facts checked 2026-12-23
 
 The first star snapshot was taken on 2026-12-23. Star changes and new entries appear here after the next Monday refresh.
 
@@ -1758,7 +1758,7 @@ A static browser chat front end that connects directly to the DeepSeek API using
 
 ## 🔍 How a tool gets listed
 
-- We read public Reddit comments that link to a GitHub repository and count people, not links.
+- We read public Reddit and Hacker News comments that link to a GitHub repository and count people, not links.
 - A tool needs recommendations from at least three different people in at least three separate threads.
 - Comments by the thread's author, the maintainer, bots, and comments under the project's own launch post are left out.
 - A model labels each comment as a recommendation, a neutral mention, a complaint or self-promotion. Only recommendations count. It can be wrong; tell us and we fix it.

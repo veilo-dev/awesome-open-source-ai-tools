@@ -4,7 +4,7 @@
 
 <h1 align="center">Ausgewählte Open-Source-KI-Tools</h1>
 
-<p align="center">149 KI-Tools, die jeweils mindestens drei verschiedene Reddit-Nutzer in mindestens drei verschiedenen Threads anderen empfohlen haben. Ankündigungsposts und Eigenwerbung zählen nicht.</p>
+<p align="center">149 KI-Tools, die jeweils mindestens drei verschiedene Nutzer auf Reddit oder Hacker News in mindestens drei verschiedenen Threads anderen empfohlen haben. Ankündigungsposts und Eigenwerbung zählen nicht.</p>
 
 <p align="center">
 <img src="https://img.shields.io/badge/Tools-149-2dd4bf?style=flat-square&amp;labelColor=161b29" alt="Tools: 149">
@@ -34,7 +34,7 @@ npx skills add veilo-dev/awesome-open-source-ai-tools
 - **Zeitplan:** jeden Montag um 03:20 UTC
 - **Geprüft wird jedes Mal:** ob die Repositorys noch aktiv sind, wie sich Sterne und Pushes entwickeln und welcher Lizenzstatus gilt
 - **Automatisch entfernt:** archivierte Repositorys und Projekte ohne Push seit 180 Tagen
-- **Aktueller Stand:** Empfehlungen vom 2026-10-23 bis 2026-12-17 · Repository-Daten geprüft am 2026-12-23
+- **Aktueller Stand:** Empfehlungen vom 2026-10-23 bis 2026-12-23 · Repository-Daten geprüft am 2026-12-23
 
 Der erste Sterne-Stand wurde am 2026-12-23 erfasst. Veränderungen und Neuzugänge erscheinen hier nach dem nächsten Montags-Update.
 
@@ -1758,7 +1758,7 @@ Ein statisches Chat-Frontend für den Browser, das sich mit dem eigenen API-Key 
 
 ## 🔍 So kommt ein Tool auf die Liste
 
-- Wir lesen öffentliche Reddit-Kommentare, die auf ein GitHub-Repository verlinken, und zählen Personen, nicht Links.
+- Wir lesen öffentliche Kommentare auf Reddit und Hacker News, die auf ein GitHub-Repository verlinken, und zählen Personen, nicht Links.
 - Ein Tool braucht Empfehlungen von mindestens drei verschiedenen Personen in mindestens drei verschiedenen Threads.
 - Kommentare der Thread-Ersteller, der Maintainer und von Bots sowie Kommentare unter dem Ankündigungspost des Projekts bleiben außen vor.
 - Ein Modell stuft jeden Kommentar als Empfehlung, neutrale Erwähnung, Beschwerde oder Eigenwerbung ein. Nur Empfehlungen zählen. Fehler sind möglich; sag uns Bescheid, und wir korrigieren sie.
