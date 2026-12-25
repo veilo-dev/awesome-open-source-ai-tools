@@ -12,11 +12,11 @@
   "Linux",
   "Windows"
  ],
- "pushed": "2026-12-23",
- "stars": 3644,
- "subs": 1,
- "threads": 3,
+ "pushed": "2026-12-25",
+ "stars": 3653,
+ "subs": 2,
+ "threads": 4,
  "url": "https://github.com/ikawrakow/ik_llama.cpp",
- "users": 3,
+ "users": 4,
  "what": "A llama.cpp fork for running GGUF models on CPU and CUDA GPUs, with additional quantization types."
 }

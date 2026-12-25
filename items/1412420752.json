@@ -12,11 +12,11 @@
   "Linux",
   "Windows"
  ],
- "pushed": "2026-12-23",
- "stars": 677,
- "subs": 3,
- "threads": 10,
+ "pushed": "2026-12-25",
+ "stars": 684,
+ "subs": 4,
+ "threads": 11,
  "url": "https://github.com/freriadoc/Avalon",
- "users": 8,
+ "users": 9,
  "what": "A llama.cpp fork that runs Qwen MoE models on one consumer GPU, keeping experts in system RAM."
 }

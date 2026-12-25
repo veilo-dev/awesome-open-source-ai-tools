@@ -13,11 +13,11 @@
   "Windows",
   "macOS"
  ],
- "pushed": "2026-12-15",
+ "pushed": "2026-12-25",
  "stars": 170,
  "subs": 3,
- "threads": 8,
+ "threads": 7,
  "url": "https://github.com/DevDock-AI/Speedy",
- "users": 4,
+ "users": 3,
  "what": "Runs open-weight LLMs on NVIDIA gaming GPUs or Apple Silicon Macs, serving OpenAI and Anthropic compatible APIs to coding agents."
 }

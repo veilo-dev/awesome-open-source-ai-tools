@@ -14,11 +14,11 @@
   "Windows",
   "Android"
  ],
- "pushed": "2026-12-23",
- "stars": 8444,
- "subs": 2,
- "threads": 4,
+ "pushed": "2026-12-25",
+ "stars": 8482,
+ "subs": 3,
+ "threads": 5,
  "url": "https://github.com/leejet/stable-diffusion.cpp",
- "users": 3,
+ "users": 4,
  "what": "Runs image and video diffusion model inference in plain C/C++ using ggml, with a command-line tool and web UI."
 }

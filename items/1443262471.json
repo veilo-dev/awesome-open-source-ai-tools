@@ -9,7 +9,7 @@
  "limits": "Works on Opus and Fable; needs a recent Claude Code; stands aside where switching effort would rewrite the prompt cache.",
  "name": "vadympetryshyn/effort-pilot",
  "platforms": [],
- "pushed": "2026-12-23",
+ "pushed": "2026-12-25",
  "stars": 11,
  "subs": 1,
  "threads": 3,

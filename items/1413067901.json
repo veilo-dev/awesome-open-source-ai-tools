@@ -12,11 +12,11 @@
   "Windows",
   "Linux"
  ],
- "pushed": "2026-12-23",
- "stars": 1217,
- "subs": 2,
- "threads": 5,
+ "pushed": "2026-12-25",
+ "stars": 1272,
+ "subs": 3,
+ "threads": 6,
  "url": "https://github.com/RustingStudio/RustingStrata",
- "users": 4,
+ "users": 5,
  "what": "A pure-Rust inference engine for GGUF models that runs MoE experts exceeding VRAM on the CPU alongside the GPU."
 }

@@ -13,11 +13,11 @@
   "Linux",
   "Windows"
  ],
- "pushed": "2026-12-23",
- "stars": 9568,
+ "pushed": "2026-12-24",
+ "stars": 9594,
  "subs": 2,
  "threads": 4,
  "url": "https://github.com/superradcompany/microsandbox",
- "users": 3,
+ "users": 2,
  "what": "Runs untrusted workloads, such as AI agents and user code, inside local microVMs with a CLI and SDKs."
 }

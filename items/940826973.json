@@ -9,11 +9,11 @@
  "limits": "",
  "name": "Comfy-Org/workflow_templates",
  "platforms": [],
- "pushed": "2026-12-23",
- "stars": 1621,
+ "pushed": "2026-12-25",
+ "stars": 1625,
  "subs": 2,
- "threads": 6,
+ "threads": 7,
  "url": "https://github.com/Comfy-Org/workflow_templates",
- "users": 6,
+ "users": 7,
  "what": "Hosts the official ComfyUI workflow templates and subgraph blueprints."
 }

@@ -9,11 +9,11 @@
  "limits": "Requires ComfyUI 0.34.0 or newer (version 0.3.1 covers older); chained clips must share the same resolution.",
  "name": "NikoDemon80/ComfyUI-H3-Motion-Context",
  "platforms": [],
- "pushed": "2026-12-12",
- "stars": 1541,
+ "pushed": "2026-12-25",
+ "stars": 1574,
  "subs": 2,
- "threads": 6,
+ "threads": 5,
  "url": "https://github.com/NikoDemon80/ComfyUI-H3-Motion-Context",
- "users": 6,
+ "users": 5,
  "what": "ComfyUI nodes that chain MiniMax H3 video clips so motion and audio continue across the join."
 }

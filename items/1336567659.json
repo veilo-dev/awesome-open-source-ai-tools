@@ -9,7 +9,7 @@
  "limits": "Noncommercial license; KSampler nodes need flow models; masked denoising only for LTX-2.x image-to-video and guides.",
  "name": "StanLukuvka/ComfyUI-SPEED-Sampler",
  "platforms": [],
- "pushed": "2026-12-23",
+ "pushed": "2026-12-25",
  "stars": 132,
  "subs": 1,
  "threads": 3,
