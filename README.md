@@ -1912,7 +1912,7 @@ Built by the same maintainers with the same evidence-first method:
 <table>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/veilo-dev/awesome-agent-rules"><b>Awesome CLAUDE.md &amp; AGENTS.md</b></a><br>
-160+ real CLAUDE.md and AGENTS.md instruction files from active open-source repositories, structured by verification commands, architecture maps, safety rails and Git workflows.<br>
+330+ real CLAUDE.md and AGENTS.md instruction files from active open-source repositories, structured by verification commands, architecture maps, safety rails and Git workflows.<br>
 <sub><a href="https://github.com/veilo-dev/awesome-agent-rules">⭐ Star on GitHub</a> · <a href="https://www.veilo.dev/resources/agent-rules">browse and filter</a></sub></td>
 </tr>
 </table>

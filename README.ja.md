@@ -1912,7 +1912,7 @@ PDF、Office ファイル、画像、音声などの形式を LLM パイプラ�
 <table>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/veilo-dev/awesome-agent-rules"><b>CLAUDE.md・AGENTS.md 実例集</b></a><br>
-実際に使われている CLAUDE.md と AGENTS.md を 160+ 件収録。利用を認めるライセンスのオープンソースリポジトリから集め、検証コマンド、アーキテクチャ、安全ルール、Git ワークフローの観点で整理しています。<br>
+実際に使われている CLAUDE.md と AGENTS.md を 330+ 件収録。利用を認めるライセンスのオープンソースリポジトリから集め、検証コマンド、アーキテクチャ、安全ルール、Git ワークフローの観点で整理しています。<br>
 <sub><a href="https://github.com/veilo-dev/awesome-agent-rules">⭐ GitHub で Star を付ける</a> · <a href="https://www.veilo.dev/resources/agent-rules">絞り込み検索</a></sub></td>
 </tr>
 </table>
