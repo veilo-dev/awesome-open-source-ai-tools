@@ -9,10 +9,10 @@
 <p align="center">
 <img src="https://img.shields.io/badge/%E6%94%B6%E5%BD%95%E5%B7%A5%E5%85%B7-162-2dd4bf?style=flat-square&amp;labelColor=161b29" alt="收录工具: 162">
 <img src="https://img.shields.io/badge/%E4%B8%8D%E8%B6%B3%201%2C000%E2%98%85%20%E7%9A%84%E9%BB%91%E9%A9%AC-50-fbbf24?style=flat-square&amp;labelColor=161b29" alt="不足 1,000★ 的黑马: 50">
-<img src="https://img.shields.io/badge/%E8%87%AA%E5%8A%A8%E5%88%B7%E6%96%B0-%E6%AF%8F%E5%91%A8%E4%B8%80-38bdf8?style=flat-square&amp;labelColor=161b29" alt="自动刷新: 每周一">
+<img src="https://img.shields.io/badge/%E8%87%AA%E5%8A%A8%E5%88%B7%E6%96%B0-%E6%AF%8F%E5%A4%A9-38bdf8?style=flat-square&amp;labelColor=161b29" alt="自动刷新: 每天">
 <img src="https://img.shields.io/badge/%E6%9C%80%E8%BF%91%E6%A3%80%E6%9F%A5-2026--12--24-64748b?style=flat-square&amp;labelColor=161b29" alt="最近检查: 2026-12-24"><br>
 <a href="https://www.veilo.dev/resources/open-source-ai-tools"><img src="https://img.shields.io/badge/%E7%BD%91%E7%AB%99-%E5%9C%A8%E7%BA%BF%E7%AD%9B%E9%80%89-a78bfa?style=flat-square&amp;labelColor=161b29" alt="网站: 在线筛选"></a>
-<a href="https://www.veilo.dev/go/x?from=repo"><img src="https://img.shields.io/badge/%E5%85%B3%E6%B3%A8-%40yanqingbuilds-0f1419?style=flat-square&amp;labelColor=161b29&amp;logo=x" alt="关注: @yanqingbuilds"></a>
+<a href="https://www.veilo.dev/go/x?from=repo_tools_top"><img src="https://img.shields.io/badge/%E5%85%B3%E6%B3%A8-%40yanqingbuilds-0f1419?style=flat-square&amp;labelColor=161b29&amp;logo=x" alt="关注: @yanqingbuilds"></a>
 </p>
 
 <div align="center">
@@ -29,14 +29,16 @@
 npx skills add veilo-dev/awesome-open-source-ai-tools
 ```
 
+> 点右上角的 **⭐ Star** 和 **Watch → Custom → Releases**，每次有新的黑马项目发布，GitHub 都会通知你。想看每周精选解读，可以在 X 关注 **[@yanqingbuilds](https://www.veilo.dev/go/x?from=repo_tools_cta)**（项目动态：**[@veilodev](https://x.com/veilodev)**）。
+
 ## 🔄 自动更新状态与本周动态
 
-- **更新时间：** 每周一 03:20 UTC
+- **更新时间：** 每天 03:20 UTC
 - **每次检查：** 仓库是否仍在维护、星数与推送动态、许可证状态
 - **自动移除：** 已归档的仓库，以及 180 天没有推送的项目
 - **当前数据：** 推荐统计区间 2026-10-23 至 2026-12-24 · 仓库信息检查于 2026-12-24
 
-首份星数快照记录于 2026-12-24。下个周一刷新后，这里会显示星数变化和新收录的工具。
+首份星数快照记录于 2026-12-24。积累满一周的快照后，这里会显示星数变化和新收录的工具。
 
 ### 🔥 当前推荐人数最多
 
@@ -171,6 +173,8 @@ Strata 推理引擎的 fork，针对在一块或两块 AMD RDNA3 GPU 上运行 Q
 <sub><b>获取代码</b>：<code>git clone https://github.com/jpezzulli/pennyroyal</code></sub></td>
 </tr>
 </table>
+
+发现了没见过的宝藏项目？顺手点一颗 ⭐ Star，让更多人看到；新发现会先发在 X：[@yanqingbuilds](https://www.veilo.dev/go/x?from=repo_tools_mid)。
 
 ## 📚 目录
 
@@ -1900,6 +1904,20 @@ ComfyUI 采样器节点，先以低分辨率开始去噪，再逐步提高分辨
 标为“自定义许可证”“未声明许可证”或“非开源”的项目，商用前请先阅读其条款。许可证提示只供快速参考，不构成法律意见。
 
 预览图取自各项目自己的 README，版权归原作者所有。没有合适截图的项目，使用根据项目信息生成的规格卡。
+
+## 🔗 姊妹开源合集
+
+同一批维护者，用同样看证据的方法整理：
+
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/veilo-dev/awesome-agent-rules"><b>CLAUDE.md 与 AGENTS.md 实战精选</b></a><br>
+160+ 份真实在用的 CLAUDE.md 与 AGENTS.md 规则，来自许可证允许使用的开源仓库，按验证命令、架构地图、安全红线和 Git 工作流整理。<br>
+<sub><a href="https://github.com/veilo-dev/awesome-agent-rules">⭐ 去 GitHub 点 Star</a> · <a href="https://www.veilo.dev/resources/agent-rules">在线筛选</a></sub></td>
+</tr>
+</table>
+
+每周的新发现都发在 X：关注 [@yanqingbuilds](https://www.veilo.dev/go/x?from=repo_tools_foot)。
 
 ## ✉️ 推荐或撤下工具
 

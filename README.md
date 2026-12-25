@@ -9,10 +9,10 @@
 <p align="center">
 <img src="https://img.shields.io/badge/tools-162-2dd4bf?style=flat-square&amp;labelColor=161b29" alt="tools: 162">
 <img src="https://img.shields.io/badge/under%201%2C000%E2%98%85-50-fbbf24?style=flat-square&amp;labelColor=161b29" alt="under 1,000★: 50">
-<img src="https://img.shields.io/badge/auto--refresh-every%20Monday-38bdf8?style=flat-square&amp;labelColor=161b29" alt="auto-refresh: every Monday">
+<img src="https://img.shields.io/badge/auto--refresh-every%20day-38bdf8?style=flat-square&amp;labelColor=161b29" alt="auto-refresh: every day">
 <img src="https://img.shields.io/badge/last%20checked-2026--12--24-64748b?style=flat-square&amp;labelColor=161b29" alt="last checked: 2026-12-24"><br>
 <a href="https://www.veilo.dev/resources/open-source-ai-tools"><img src="https://img.shields.io/badge/website-browse%20and%20filter-a78bfa?style=flat-square&amp;labelColor=161b29" alt="website: browse and filter"></a>
-<a href="https://www.veilo.dev/go/x?from=repo"><img src="https://img.shields.io/badge/follow-%40yanqingbuilds-0f1419?style=flat-square&amp;labelColor=161b29&amp;logo=x" alt="follow: @yanqingbuilds"></a>
+<a href="https://www.veilo.dev/go/x?from=repo_tools_top"><img src="https://img.shields.io/badge/follow-%40yanqingbuilds-0f1419?style=flat-square&amp;labelColor=161b29&amp;logo=x" alt="follow: @yanqingbuilds"></a>
 </p>
 
 <div align="center">
@@ -29,14 +29,16 @@ Install this list as a skill in Claude Code, Cursor or Codex, then ask your agen
 npx skills add veilo-dev/awesome-open-source-ai-tools
 ```
 
+> Click **⭐ Star** and **Watch → Custom → Releases** at the top right, and GitHub notifies you whenever new hidden gems are released. For the weekly picks explained, follow **[@yanqingbuilds](https://www.veilo.dev/go/x?from=repo_tools_cta)** on X (project news: **[@veilodev](https://x.com/veilodev)**).
+
 ## 🔄 Live Update Status & Rising This Week
 
-- **Schedule:** every Monday at 03:20 UTC
+- **Schedule:** every day at 03:20 UTC
 - **Each run checks:** whether every repository is still alive, star and push activity, and licence status
 - **Removed automatically:** archived repositories and projects with no push in 180 days
 - **Current data:** recommendations from 2026-10-23 to 2026-12-24 · repository facts checked 2026-12-24
 
-The first star snapshot was taken on 2026-12-24. Star changes and new entries appear here after the next Monday refresh.
+The first star snapshot was taken on 2026-12-24. Star changes and new entries appear here once a week of snapshots has built up.
 
 ### 🔥 Most recommended right now
 
@@ -171,6 +173,8 @@ Runs Qwen3.8 Flash-Next NVFP4 on one RTX PRO 6000 Blackwell using SGLang, with p
 <sub><b>Get the code</b>: <code>git clone https://github.com/jpezzulli/pennyroyal</code></sub></td>
 </tr>
 </table>
+
+Found a tool you had not seen before? Leave a ⭐ Star so others find it too, and follow [@yanqingbuilds](https://www.veilo.dev/go/x?from=repo_tools_mid) on X for the next ones.
 
 ## 📚 Contents
 
@@ -1900,6 +1904,20 @@ A static browser chat front end that connects directly to the DeepSeek API using
 “Custom licence”, “No licence stated” and “Not open source” mean you should read the project's terms before commercial use. Licence notes are a quick orientation, not legal advice.
 
 Preview images come from each project's own README and belong to their authors. Projects without a usable screenshot get a spec card generated from their facts.
+
+## 🔗 Sister Open-Source Directories
+
+Built by the same maintainers with the same evidence-first method:
+
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/veilo-dev/awesome-agent-rules"><b>Awesome CLAUDE.md &amp; AGENTS.md</b></a><br>
+160+ real CLAUDE.md and AGENTS.md instruction files from active open-source repositories, structured by verification commands, architecture maps, safety rails and Git workflows.<br>
+<sub><a href="https://github.com/veilo-dev/awesome-agent-rules">⭐ Star on GitHub</a> · <a href="https://www.veilo.dev/resources/agent-rules">browse and filter</a></sub></td>
+</tr>
+</table>
+
+New finds every week on X: follow [@yanqingbuilds](https://www.veilo.dev/go/x?from=repo_tools_foot).
 
 ## ✉️ Suggest or remove a tool
 

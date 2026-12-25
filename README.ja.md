@@ -9,10 +9,10 @@
 <p align="center">
 <img src="https://img.shields.io/badge/%E5%8F%8E%E9%8C%B2%E3%83%84%E3%83%BC%E3%83%AB-162-2dd4bf?style=flat-square&amp;labelColor=161b29" alt="収録ツール: 162">
 <img src="https://img.shields.io/badge/1%2C000%E2%98%85%20%E6%9C%AA%E6%BA%80-50-fbbf24?style=flat-square&amp;labelColor=161b29" alt="1,000★ 未満: 50">
-<img src="https://img.shields.io/badge/%E8%87%AA%E5%8B%95%E6%9B%B4%E6%96%B0-%E6%AF%8E%E9%80%B1%E6%9C%88%E6%9B%9C-38bdf8?style=flat-square&amp;labelColor=161b29" alt="自動更新: 毎週月曜">
+<img src="https://img.shields.io/badge/%E8%87%AA%E5%8B%95%E6%9B%B4%E6%96%B0-%E6%AF%8E%E6%97%A5-38bdf8?style=flat-square&amp;labelColor=161b29" alt="自動更新: 毎日">
 <img src="https://img.shields.io/badge/%E6%9C%80%E7%B5%82%E7%A2%BA%E8%AA%8D-2026--12--24-64748b?style=flat-square&amp;labelColor=161b29" alt="最終確認: 2026-12-24"><br>
 <a href="https://www.veilo.dev/resources/open-source-ai-tools"><img src="https://img.shields.io/badge/%E3%82%A6%E3%82%A7%E3%83%96%E3%82%B5%E3%82%A4%E3%83%88-%E7%B5%9E%E3%82%8A%E8%BE%BC%E3%81%BF%E6%A4%9C%E7%B4%A2-a78bfa?style=flat-square&amp;labelColor=161b29" alt="ウェブサイト: 絞り込み検索"></a>
-<a href="https://www.veilo.dev/go/x?from=repo"><img src="https://img.shields.io/badge/%E3%83%95%E3%82%A9%E3%83%AD%E3%83%BC-%40yanqingbuilds-0f1419?style=flat-square&amp;labelColor=161b29&amp;logo=x" alt="フォロー: @yanqingbuilds"></a>
+<a href="https://www.veilo.dev/go/x?from=repo_tools_top"><img src="https://img.shields.io/badge/%E3%83%95%E3%82%A9%E3%83%AD%E3%83%BC-%40yanqingbuilds-0f1419?style=flat-square&amp;labelColor=161b29&amp;logo=x" alt="フォロー: @yanqingbuilds"></a>
 </p>
 
 <div align="center">
@@ -29,14 +29,16 @@
 npx skills add veilo-dev/awesome-open-source-ai-tools
 ```
 
+> 右上の **⭐ Star** と **Watch → Custom → Releases** を押しておくと、新しい隠れた良作が公開されるたびに GitHub から通知が届きます。毎週の注目項目の解説は X の **[@yanqingbuilds](https://www.veilo.dev/go/x?from=repo_tools_cta)** で（プロジェクトのお知らせは **[@veilodev](https://x.com/veilodev)**）。
+
 ## 🔄 自動更新の状況と今週の動き
 
-- **更新日時：** 毎週月曜 03:20 UTC
+- **更新日時：** 毎日 03:20 UTC
 - **毎回の確認内容：** リポジトリの存続、スター数とプッシュ状況、ライセンス状態
 - **自動で除外：** アーカイブ済みのリポジトリと、180 日間プッシュのないプロジェクト
 - **現在のデータ：** 推薦の集計期間 2026-10-23 ～ 2026-12-24 · リポジトリ情報の確認日 2026-12-24
 
-最初のスター数の記録は 2026-12-24 です。次の月曜の更新後、スター数の変化と新規収録がここに表示されます。
+最初のスター数の記録は 2026-12-24 です。1 週間分の記録がたまると、スター数の変化と新規収録がここに表示されます。
 
 ### 🔥 現在もっとも推薦されているツール
 
@@ -171,6 +173,8 @@ SGLang を使い、1 基の RTX PRO 6000 Blackwell で Qwen3.8 Flash-Next NVFP4 
 <sub><b>コードを取得</b>：<code>git clone https://github.com/jpezzulli/pennyroyal</code></sub></td>
 </tr>
 </table>
+
+初めて知るツールはありましたか。⭐ Star を付けると、ほかの人にも届きやすくなります。新着は X の [@yanqingbuilds](https://www.veilo.dev/go/x?from=repo_tools_mid) で紹介しています。
 
 ## 📚 目次
 
@@ -1900,6 +1904,20 @@ PDF、Office ファイル、画像、音声などの形式を LLM パイプラ�
 「独自ライセンス」「ライセンス表記なし」「オープンソースではない」と記載されたものは、商用利用の前に各プロジェクトの条項を確認してください。ライセンスの注記は目安であり、法的助言ではありません。
 
 プレビュー画像は各プロジェクトの README から引用したもので、権利は作者に帰属します。適切なスクリーンショットがない場合は、プロジェクト情報から生成したスペックカードを使っています。
+
+## 🔗 姉妹オープンソースディレクトリ
+
+同じメンテナーが、同じく根拠を重視する方法でまとめています。
+
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/veilo-dev/awesome-agent-rules"><b>CLAUDE.md・AGENTS.md 実例集</b></a><br>
+実際に使われている CLAUDE.md と AGENTS.md を 160+ 件収録。利用を認めるライセンスのオープンソースリポジトリから集め、検証コマンド、アーキテクチャ、安全ルール、Git ワークフローの観点で整理しています。<br>
+<sub><a href="https://github.com/veilo-dev/awesome-agent-rules">⭐ GitHub で Star を付ける</a> · <a href="https://www.veilo.dev/resources/agent-rules">絞り込み検索</a></sub></td>
+</tr>
+</table>
+
+毎週の新着は X で紹介しています：[@yanqingbuilds](https://www.veilo.dev/go/x?from=repo_tools_foot) をフォロー。
 
 ## ✉️ ツールの推薦・掲載取り下げ
 

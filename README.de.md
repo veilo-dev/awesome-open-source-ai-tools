@@ -9,10 +9,10 @@
 <p align="center">
 <img src="https://img.shields.io/badge/Tools-162-2dd4bf?style=flat-square&amp;labelColor=161b29" alt="Tools: 162">
 <img src="https://img.shields.io/badge/unter%201.000%E2%98%85-50-fbbf24?style=flat-square&amp;labelColor=161b29" alt="unter 1.000★: 50">
-<img src="https://img.shields.io/badge/Auto--Update-jeden%20Montag-38bdf8?style=flat-square&amp;labelColor=161b29" alt="Auto-Update: jeden Montag">
+<img src="https://img.shields.io/badge/Auto--Update-t%C3%A4glich-38bdf8?style=flat-square&amp;labelColor=161b29" alt="Auto-Update: täglich">
 <img src="https://img.shields.io/badge/zuletzt%20gepr%C3%BCft-2026--12--24-64748b?style=flat-square&amp;labelColor=161b29" alt="zuletzt geprüft: 2026-12-24"><br>
 <a href="https://www.veilo.dev/resources/open-source-ai-tools"><img src="https://img.shields.io/badge/Website-suchen%20und%20filtern-a78bfa?style=flat-square&amp;labelColor=161b29" alt="Website: suchen und filtern"></a>
-<a href="https://www.veilo.dev/go/x?from=repo"><img src="https://img.shields.io/badge/folgen-%40yanqingbuilds-0f1419?style=flat-square&amp;labelColor=161b29&amp;logo=x" alt="folgen: @yanqingbuilds"></a>
+<a href="https://www.veilo.dev/go/x?from=repo_tools_top"><img src="https://img.shields.io/badge/folgen-%40yanqingbuilds-0f1419?style=flat-square&amp;labelColor=161b29&amp;logo=x" alt="folgen: @yanqingbuilds"></a>
 </p>
 
 <div align="center">
@@ -29,14 +29,16 @@ Installiere diese Liste als Skill in Claude Code, Cursor oder Codex und frag dei
 npx skills add veilo-dev/awesome-open-source-ai-tools
 ```
 
+> Klick oben rechts auf **⭐ Star** und **Watch → Custom → Releases**, dann benachrichtigt dich GitHub, sobald neue Geheimtipps veröffentlicht werden. Die wöchentliche Auswahl mit Einordnung gibt es auf X bei **[@yanqingbuilds](https://www.veilo.dev/go/x?from=repo_tools_cta)** (Projekt-News: **[@veilodev](https://x.com/veilodev)**).
+
 ## 🔄 Update-Status und Aufsteiger der Woche
 
-- **Zeitplan:** jeden Montag um 03:20 UTC
+- **Zeitplan:** täglich um 03:20 UTC
 - **Geprüft wird jedes Mal:** ob die Repositorys noch aktiv sind, wie sich Sterne und Pushes entwickeln und welcher Lizenzstatus gilt
 - **Automatisch entfernt:** archivierte Repositorys und Projekte ohne Push seit 180 Tagen
 - **Aktueller Stand:** Empfehlungen vom 2026-10-23 bis 2026-12-24 · Repository-Daten geprüft am 2026-12-24
 
-Der erste Sterne-Stand wurde am 2026-12-24 erfasst. Veränderungen und Neuzugänge erscheinen hier nach dem nächsten Montags-Update.
+Der erste Sterne-Stand wurde am 2026-12-24 erfasst. Veränderungen und Neuzugänge erscheinen hier, sobald Daten aus einer Woche vorliegen.
 
 ### 🔥 Aktuell am häufigsten empfohlen
 
@@ -171,6 +173,8 @@ Führt Qwen3.8 Flash-Next NVFP4 mit SGLang auf einer RTX PRO 6000 Blackwell aus,
 <sub><b>Code holen</b>: <code>git clone https://github.com/jpezzulli/pennyroyal</code></sub></td>
 </tr>
 </table>
+
+Ein Tool entdeckt, das du noch nicht kanntest? Ein ⭐ Star hilft anderen, die Liste zu finden; neue Funde gibt es auf X bei [@yanqingbuilds](https://www.veilo.dev/go/x?from=repo_tools_mid).
 
 ## 📚 Inhalt
 
@@ -1900,6 +1904,20 @@ Ein statisches Chat-Frontend für den Browser, das sich mit dem eigenen API-Key 
 Bei „Eigene Lizenz“, „Keine Lizenz angegeben“ und „Nicht Open Source“ solltest du vor einer kommerziellen Nutzung die Bedingungen des Projekts lesen. Die Lizenzhinweise dienen der schnellen Orientierung und sind keine Rechtsberatung.
 
 Die Vorschaubilder stammen aus der README des jeweiligen Projekts und gehören ihren Urhebern. Projekte ohne brauchbaren Screenshot erhalten eine Infokarte, die aus ihren Projektdaten erzeugt wird.
+
+## 🔗 Schwesterverzeichnisse für Open Source
+
+Von denselben Maintainern, nach derselben belegbasierten Methode:
+
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/veilo-dev/awesome-agent-rules"><b>CLAUDE.md und AGENTS.md aus der Praxis</b></a><br>
+160+ echte CLAUDE.md- und AGENTS.md-Dateien aus Open-Source-Repositorys, deren Lizenz die Nutzung erlaubt, geordnet nach Prüfbefehlen, Architektur, Sicherheitsregeln und Git-Workflows.<br>
+<sub><a href="https://github.com/veilo-dev/awesome-agent-rules">⭐ Auf GitHub mit Star markieren</a> · <a href="https://www.veilo.dev/resources/agent-rules">suchen und filtern</a></sub></td>
+</tr>
+</table>
+
+Neue Funde jede Woche auf X: [@yanqingbuilds](https://www.veilo.dev/go/x?from=repo_tools_foot) folgen.
 
 ## ✉️ Tool vorschlagen oder entfernen lassen
 
