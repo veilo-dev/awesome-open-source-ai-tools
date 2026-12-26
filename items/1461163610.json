@@ -13,11 +13,11 @@
   "Linux",
   "Windows"
  ],
- "pushed": "2026-12-25",
- "stars": 14636,
+ "pushed": "2026-12-26",
+ "stars": 14680,
  "subs": 2,
- "threads": 4,
+ "threads": 5,
  "url": "https://github.com/microsoft/FreeHand",
- "users": 4,
+ "users": 5,
  "what": "An agent harness giving a model one bash tool, a short runtime description, and control over its own context."
 }

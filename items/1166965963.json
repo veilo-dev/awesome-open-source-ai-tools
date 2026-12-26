@@ -9,7 +9,7 @@
  "limits": "Deprecated legacy Q2_0 files do not load; don't build from prism-v6 or mix its ggml libraries with stock llama.cpp.",
  "name": "PrismML-Eng/llama.cpp",
  "platforms": [],
- "pushed": "2026-12-24",
+ "pushed": "2026-12-26",
  "stars": 1165,
  "subs": 3,
  "threads": 3,
