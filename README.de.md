@@ -1912,7 +1912,7 @@ Von denselben Maintainern, nach derselben belegbasierten Methode:
 <table>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/veilo-dev/awesome-agent-rules"><b>CLAUDE.md und AGENTS.md aus der Praxis</b></a><br>
-330+ echte CLAUDE.md- und AGENTS.md-Dateien aus Open-Source-Repositorys, deren Lizenz die Nutzung erlaubt, geordnet nach Prüfbefehlen, Architektur, Sicherheitsregeln und Git-Workflows.<br>
+440+ echte CLAUDE.md- und AGENTS.md-Dateien aus Open-Source-Repositorys, deren Lizenz die Nutzung erlaubt, geordnet nach Prüfbefehlen, Architektur, Sicherheitsregeln und Git-Workflows.<br>
 <sub><a href="https://github.com/veilo-dev/awesome-agent-rules">⭐ Auf GitHub mit Star markieren</a> · <a href="https://www.veilo.dev/resources/agent-rules">suchen und filtern</a></sub></td>
 </tr>
 </table>

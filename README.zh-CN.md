@@ -1912,7 +1912,7 @@ ComfyUI 采样器节点，先以低分辨率开始去噪，再逐步提高分辨
 <table>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/veilo-dev/awesome-agent-rules"><b>CLAUDE.md 与 AGENTS.md 实战精选</b></a><br>
-330+ 份真实在用的 CLAUDE.md 与 AGENTS.md 规则，来自许可证允许使用的开源仓库，按验证命令、架构地图、安全红线和 Git 工作流整理。<br>
+440+ 份真实在用的 CLAUDE.md 与 AGENTS.md 规则，来自许可证允许使用的开源仓库，按验证命令、架构地图、安全红线和 Git 工作流整理。<br>
 <sub><a href="https://github.com/veilo-dev/awesome-agent-rules">⭐ 去 GitHub 点 Star</a> · <a href="https://www.veilo.dev/resources/agent-rules">在线筛选</a></sub></td>
 </tr>
 </table>
