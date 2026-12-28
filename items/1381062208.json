@@ -11,10 +11,10 @@
  "platforms": [
   "macOS"
  ],
- "pushed": "2026-12-26",
- "stars": 602,
+ "pushed": "2026-12-27",
+ "stars": 614,
  "subs": 3,
- "threads": 8,
+ "threads": 9,
  "url": "https://github.com/paperniuk/splash",
  "users": 6,
  "what": "Unofficial port of Inco's Splash inference engine that serves local models to agents and API clients on M1/M2 Macs."

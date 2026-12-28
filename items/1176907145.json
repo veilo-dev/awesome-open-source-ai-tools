@@ -9,7 +9,7 @@
  "limits": "Most measurements target RTX PRO 6000 Blackwell 96 GB cards, usually in 4, 8 or 16-GPU PCIe systems.",
  "name": "local-inference-lab/rtx6kpro",
  "platforms": [],
- "pushed": "2026-12-26",
+ "pushed": "2026-12-27",
  "stars": 1267,
  "subs": 2,
  "threads": 6,
