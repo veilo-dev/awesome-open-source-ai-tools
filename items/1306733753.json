@@ -10,10 +10,10 @@
  "name": "danyuchn/asd-ste100-skill",
  "platforms": [],
  "pushed": "2026-12-20",
- "stars": 7704,
+ "stars": 7726,
  "subs": 5,
- "threads": 9,
+ "threads": 11,
  "url": "https://github.com/danyuchn/asd-ste100-skill",
- "users": 7,
+ "users": 8,
  "what": "A Claude Code skill that rewrites dense or ambiguous English into ASD-STE100 Simplified Technical English."
 }

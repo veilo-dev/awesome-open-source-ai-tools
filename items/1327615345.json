@@ -9,7 +9,7 @@
  "limits": "Requires ComfyUI and downloaded model weights; continued shots drift brighter and harder across seams.",
  "name": "roadmaus/ComfyUI-Continuity",
  "platforms": [],
- "pushed": "2026-12-27",
+ "pushed": "2026-12-28",
  "stars": 174,
  "subs": 2,
  "threads": 6,
