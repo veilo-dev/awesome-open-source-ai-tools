@@ -1,13 +1,13 @@
 <a name="top"></a>
 
-<p align="center"><img src="assets/hero-banner.svg" alt="Awesome Open-Source AI Tools: 162 vetted tools, 50 hidden gems" width="100%"></p>
+<p align="center"><img src="assets/hero-banner.svg" alt="Awesome Open-Source AI Tools: 164 vetted tools, 50 hidden gems" width="100%"></p>
 
 <h1 align="center">Awesome Open-Source AI Tools</h1>
 
-<p align="center">162 AI tools that at least three different people on Reddit or Hacker News recommended to someone else, in at least three separate threads. Launch posts and self-promotion are not counted.</p>
+<p align="center">164 AI tools that at least three different people on Reddit or Hacker News recommended to someone else, in at least three separate threads. Launch posts and self-promotion are not counted.</p>
 
 <p align="center">
-<img src="https://img.shields.io/badge/tools-162-2dd4bf?style=flat-square&amp;labelColor=161b29" alt="tools: 162">
+<img src="https://img.shields.io/badge/tools-164-2dd4bf?style=flat-square&amp;labelColor=161b29" alt="tools: 164">
 <img src="https://img.shields.io/badge/under%201%2C000%E2%98%85-50-fbbf24?style=flat-square&amp;labelColor=161b29" alt="under 1,000★: 50">
 <img src="https://img.shields.io/badge/auto--refresh-every%20day-38bdf8?style=flat-square&amp;labelColor=161b29" alt="auto-refresh: every day">
 <img src="https://img.shields.io/badge/last%20checked-2026--12--29-64748b?style=flat-square&amp;labelColor=161b29" alt="last checked: 2026-12-29"><br>
@@ -81,25 +81,25 @@ npx skills add veilo-dev/awesome-open-source-ai-tools
 <td width="25%" valign="top"><a href="https://github.com/microsoft/FreeHand"><img src="assets/previews/1461163610.png" width="190" alt="microsoft/FreeHand preview"></a><br>
 <a href="https://github.com/microsoft/FreeHand"><b>microsoft/FreeHand</b></a><br>
 <sub>🔥 Recommended by 5 people across 2 communities</sub></td>
+<td width="25%" valign="top"><a href="https://github.com/Dodaios/ste80-humanizer"><img src="assets/previews/1451662178.png" width="190" alt="Dodaios/ste80-humanizer preview"></a><br>
+<a href="https://github.com/Dodaios/ste80-humanizer"><b>Dodaios/ste80-humanizer</b></a><br>
+<sub>🔥 Recommended by 4 people across 2 communities</sub></td>
 <td width="25%" valign="top"><a href="https://github.com/1fc0nfig/ste-writing"><img src="assets/previews/1316384766.png" width="190" alt="1fc0nfig/ste-writing preview"></a><br>
 <a href="https://github.com/1fc0nfig/ste-writing"><b>1fc0nfig/ste-writing</b></a><br>
 <sub>🔥 Recommended by 4 people across 1 community</sub></td>
+</tr>
+<tr>
+<td width="25%" valign="top"><a href="https://github.com/anomalyco/opencode"><img src="assets/previews/975734319.png" width="190" alt="anomalyco/opencode preview"></a><br>
+<a href="https://github.com/anomalyco/opencode"><b>anomalyco/opencode</b></a><br>
+<sub>🔥 Recommended by 4 people across 3 communities</sub></td>
 <td width="25%" valign="top"><a href="https://github.com/vercel-labs/agent-browser"><img src="assets/previews/1132001614.png" width="190" alt="vercel-labs/agent-browser preview"></a><br>
 <a href="https://github.com/vercel-labs/agent-browser"><b>vercel-labs/agent-browser</b></a><br>
 <sub>🔥 Recommended by 3 people across 3 communities</sub></td>
-</tr>
-<tr>
 <td width="25%" valign="top"><a href="https://github.com/tobi/qmd"><img src="assets/previews/1112365301.png" width="190" alt="tobi/qmd preview"></a><br>
 <a href="https://github.com/tobi/qmd"><b>tobi/qmd</b></a><br>
 <sub>🔥 Recommended by 3 people across 3 communities</sub></td>
 <td width="25%" valign="top"><a href="https://github.com/PrismML-Eng/llama.cpp"><img src="assets/previews/1166965963.png" width="190" alt="PrismML-Eng/llama.cpp preview"></a><br>
 <a href="https://github.com/PrismML-Eng/llama.cpp"><b>PrismML-Eng/llama.cpp</b></a><br>
-<sub>🔥 Recommended by 3 people across 3 communities</sub></td>
-<td width="25%" valign="top"><a href="https://github.com/wrr/drop"><img src="assets/previews/1026136236.png" width="190" alt="wrr/drop preview"></a><br>
-<a href="https://github.com/wrr/drop"><b>wrr/drop</b></a><br>
-<sub>🔥 Recommended by 3 people across 3 communities</sub></td>
-<td width="25%" valign="top"><a href="https://github.com/L-Forster/open-jet"><img src="assets/previews/1158840727.png" width="190" alt="L-Forster/open-jet preview"></a><br>
-<a href="https://github.com/L-Forster/open-jet"><b>L-Forster/open-jet</b></a><br>
 <sub>🔥 Recommended by 3 people across 3 communities</sub></td>
 </tr>
 </table>
@@ -211,7 +211,7 @@ Found a tool you had not seen before? Leave a ⭐ Star so others find it too, an
 
 - [💎 Featured Hidden Gems](#gems)
 - [Local inference and GPU acceleration](#c-local_inference) (59)
-- [Coding agents, skills and plugins](#c-coding_agents) (61)
+- [Coding agents, skills and plugins](#c-coding_agents) (63)
 - [Image, video and audio generation](#c-media_generation) (35)
 - [Evaluation, prompts and utilities](#c-eval_utilities) (7)
 - [🔍 How a tool gets listed](#method)
@@ -874,9 +874,9 @@ Desktop app, web UI and code library for running and fine-tuning LLMs, diffusion
 Agents that write code, and the skills, plugins and memory that extend them.
 
 <details>
-<summary>Quick index: 61 tools</summary>
+<summary>Quick index: 63 tools</summary>
 
-[mattpocock/skills](#t-1148788086) · [DietrichGebert/ponytail](#t-1266797999) · [obra/superpowers](#t-1073224795) · [ayghri/i-have-adhd](#t-1238120057) · [cursor/plugins](#t-1140229822) · [cloudflare/security-audit-skill](#t-1273427276) · [gastownhall/beads](#t-1074561042) · [JuliusBrussee/caveman](#t-1201173969) · [janestreet/agent_skills](#t-1444573070) · [pbakaus/impeccable](#t-1097346685) · [pingdotgg/t3code](#t-1153130349) · [openai/codex-plugin-cc](#t-1196321162) · [AminBlg/SimpleEnglish](#t-1307568662) · [danyuchn/asd-ste100-skill](#t-1306733753) · [blader/humanizer](#t-1136666433) · [addyosmani/agent-skills](#t-1158722119) · [earendil-works/pi](#t-1035029907) · [can1357/oh-my-pi](#t-1125856365) · [kunchenguid/firstmate](#t-1266884317) · [anthropics/skills](#t-1061953414) · [rtk-ai/rtk](#t-1139971460) · [Graphify-Labs/graphify](#t-1200597263) · [heydamir/unslop](#t-1438623288) · [NousResearch/hermes-agent](#t-1024554267) · [stablyai/orca](#t-1183888342) · [elie222/rakazo](#t-1332781509) · [nolabs-ai/nono](#t-1146550474) · [microsoft/FreeHand](#t-1461163610) · [agegr/pi-web](#t-1188718672) · [homeassistant-ai/ha-mcp](#t-1056618941) · [Dicklesworthstone/destructive_command_guard](#t-1130004860) · [lastreload/mnemonic-proxy](#t-1406280915) · [ranxianglei/billion-context](#t-1324949198) · [Fission-AI/OpenSpec](#t-1032459340) · [turnstonelabs/turnstone](#t-1170417816) · [openai/codex](#t-965415649) · [trycua/cua](#t-925270205) · [google/elephant-goldfish-model](#t-1368596582) · [akitaonrails/ai-memory](#t-1246148135) · [tontinton/maki](#t-1157304112) · [1fc0nfig/ste-writing](#t-1316384766) · [GoogleCloudPlatform/open-knowledge-format](#t-1331237925) · [samuelgursky/davinci-resolve-mcp](#t-950355259) · [milind-soni/OpenMausBot](#t-1331261687) · [bmad-code-org/BMAD-METHOD](#t-965615190) · [affaan-m/ECC](#t-1136590548) · [Alishahryar1/free-claude-code](#t-1144520675) · [vercel-labs/agent-browser](#t-1132001614) · [walidboulanouar/freefall](#t-1497050842) · [tobi/qmd](#t-1112365301) · [alvinunreal/oh-my-opencode-slim](#t-1135179558) · [wrr/drop](#t-1026136236) · [hindsightai/hindsight](#t-1086419061) · [aaif-goose/goose](#t-846698999) · [getpaseo/paseo](#t-1075381375) · [EveryInc/compound-engineering-plugin](#t-1073224021) · [anthropics/sandbox-runtime](#t-1079560616) · [DeusData/codebase-memory-mcp](#t-1166102148) · [smol-machines/smolvm](#t-1119210021) · [vadympetryshyn/effort-pilot](#t-1443262471) · [superradcompany/microsandbox](#t-867192625)
+[mattpocock/skills](#t-1148788086) · [DietrichGebert/ponytail](#t-1266797999) · [obra/superpowers](#t-1073224795) · [ayghri/i-have-adhd](#t-1238120057) · [cursor/plugins](#t-1140229822) · [cloudflare/security-audit-skill](#t-1273427276) · [gastownhall/beads](#t-1074561042) · [JuliusBrussee/caveman](#t-1201173969) · [janestreet/agent_skills](#t-1444573070) · [pbakaus/impeccable](#t-1097346685) · [pingdotgg/t3code](#t-1153130349) · [openai/codex-plugin-cc](#t-1196321162) · [AminBlg/SimpleEnglish](#t-1307568662) · [danyuchn/asd-ste100-skill](#t-1306733753) · [blader/humanizer](#t-1136666433) · [addyosmani/agent-skills](#t-1158722119) · [earendil-works/pi](#t-1035029907) · [can1357/oh-my-pi](#t-1125856365) · [kunchenguid/firstmate](#t-1266884317) · [anthropics/skills](#t-1061953414) · [rtk-ai/rtk](#t-1139971460) · [Graphify-Labs/graphify](#t-1200597263) · [heydamir/unslop](#t-1438623288) · [NousResearch/hermes-agent](#t-1024554267) · [stablyai/orca](#t-1183888342) · [elie222/rakazo](#t-1332781509) · [nolabs-ai/nono](#t-1146550474) · [microsoft/FreeHand](#t-1461163610) · [agegr/pi-web](#t-1188718672) · [homeassistant-ai/ha-mcp](#t-1056618941) · [Dicklesworthstone/destructive_command_guard](#t-1130004860) · [lastreload/mnemonic-proxy](#t-1406280915) · [ranxianglei/billion-context](#t-1324949198) · [Fission-AI/OpenSpec](#t-1032459340) · [turnstonelabs/turnstone](#t-1170417816) · [openai/codex](#t-965415649) · [trycua/cua](#t-925270205) · [google/elephant-goldfish-model](#t-1368596582) · [akitaonrails/ai-memory](#t-1246148135) · [tontinton/maki](#t-1157304112) · [Dodaios/ste80-humanizer](#t-1451662178) · [1fc0nfig/ste-writing](#t-1316384766) · [anomalyco/opencode](#t-975734319) · [GoogleCloudPlatform/open-knowledge-format](#t-1331237925) · [samuelgursky/davinci-resolve-mcp](#t-950355259) · [milind-soni/OpenMausBot](#t-1331261687) · [bmad-code-org/BMAD-METHOD](#t-965615190) · [affaan-m/ECC](#t-1136590548) · [Alishahryar1/free-claude-code](#t-1144520675) · [vercel-labs/agent-browser](#t-1132001614) · [walidboulanouar/freefall](#t-1497050842) · [tobi/qmd](#t-1112365301) · [alvinunreal/oh-my-opencode-slim](#t-1135179558) · [wrr/drop](#t-1026136236) · [hindsightai/hindsight](#t-1086419061) · [aaif-goose/goose](#t-846698999) · [getpaseo/paseo](#t-1075381375) · [EveryInc/compound-engineering-plugin](#t-1073224021) · [anthropics/sandbox-runtime](#t-1079560616) · [DeusData/codebase-memory-mcp](#t-1166102148) · [smol-machines/smolvm](#t-1119210021) · [vadympetryshyn/effort-pilot](#t-1443262471) · [superradcompany/microsandbox](#t-867192625)
 
 </details>
 
@@ -1265,6 +1265,15 @@ A terminal AI coding agent in Rust that limits context token use and is extendab
 <sub><b>Get the code</b>: <code>git clone https://github.com/tontinton/maki</code></sub></td>
 </tr>
 <tr>
+<td width="240" valign="top"><a href="https://github.com/Dodaios/ste80-humanizer"><img src="assets/previews/1451662178.png" width="220" alt="Dodaios/ste80-humanizer preview"></a></td>
+<td valign="top"><a name="t-1451662178"></a><a href="https://github.com/Dodaios/ste80-humanizer"><b>Dodaios/ste80-humanizer</b></a><br>
+<sub>🔥 Recommended by 4 people across 2 communities · ⭐ 1,470 · 🕒 Last push 2026-12-21 · ⚖️ MIT (commercial use generally allowed)</sub><br>
+An agent skill that removes AI writing tells and rewrites text toward ASD-STE100 Simplified Technical English.<br>
+<sub><b>For</b>: People who want AI-written docs and explanations to read clearly</sub><br>
+<sub><b>Limits</b>: Getting past AI detectors is not a goal.</sub><br>
+<sub><b>Install</b>: <code>npx skills add Dodaios/ste80-humanizer</code></sub></td>
+</tr>
+<tr>
 <td width="240" valign="top"><a href="https://github.com/1fc0nfig/ste-writing"><img src="assets/previews/1316384766.png" width="220" alt="1fc0nfig/ste-writing preview"></a></td>
 <td valign="top"><a name="t-1316384766"></a><a href="https://github.com/1fc0nfig/ste-writing"><b>1fc0nfig/ste-writing</b></a><br>
 <sub>🔥 Recommended by 4 people across 1 community · ⭐ 98 · 🕒 Last push 2026-07-29 · ⚖️ Custom licence (read the terms before commercial use)</sub><br>
@@ -1272,6 +1281,16 @@ A Claude Code skill that rewrites prose into ASD-STE100 Simplified Technical Eng
 <sub><b>For</b>: Claude Code users writing documentation, pull-request text, and comments</sub><br>
 <sub><b>Limits</b>: Linter needs Python 3. Not for code, marketing copy or essays. Not a certified ASD-STE100 checker.</sub><br>
 <sub><b>Install</b>: <code>git clone https://github.com/1fc0nfig/ste-writing.git ~/.claude/skills/ste-writing</code></sub></td>
+</tr>
+<tr>
+<td width="240" valign="top"><a href="https://github.com/anomalyco/opencode"><img src="assets/previews/975734319.png" width="220" alt="anomalyco/opencode preview"></a></td>
+<td valign="top"><a name="t-975734319"></a><a href="https://github.com/anomalyco/opencode"><b>anomalyco/opencode</b></a><br>
+<sub>🔥 Recommended by 4 people across 3 communities · ⭐ 237,306 · 🕒 Last push 2026-12-29 · ⚖️ MIT (commercial use generally allowed)</sub><br>
+An open source AI coding agent with a terminal interface and a beta desktop app.<br>
+<sub><b>For</b>: Developers who want an AI agent for coding work</sub><br>
+<sub><b>Runs on</b>: macOS, Windows, Linux</sub><br>
+<sub><b>Limits</b>: Desktop app is in beta; versions older than 0.1.x should be removed before installing.</sub><br>
+<sub><b>Install</b>: <code>npm i -g @opencode/cli@latest</code></sub></td>
 </tr>
 <tr>
 <td width="240" valign="top"><a href="https://github.com/GoogleCloudPlatform/open-knowledge-format"><img src="assets/previews/1331237925.png" width="220" alt="GoogleCloudPlatform/open-knowledge-format preview"></a></td>

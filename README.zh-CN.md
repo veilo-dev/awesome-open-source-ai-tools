@@ -1,13 +1,13 @@
 <a name="top"></a>
 
-<p align="center"><img src="assets/hero-banner.svg" alt="开源 AI 工具精选：收录 162 个工具，其中 50 个黑马项目" width="100%"></p>
+<p align="center"><img src="assets/hero-banner.svg" alt="开源 AI 工具精选：收录 164 个工具，其中 50 个黑马项目" width="100%"></p>
 
 <h1 align="center">开源 AI 工具精选</h1>
 
-<p align="center">162 个 AI 工具，每个都有至少 3 位不同的 Reddit 或 Hacker News 用户在至少 3 个不同的讨论串里推荐给别人。发布帖和自我推广不计。</p>
+<p align="center">164 个 AI 工具，每个都有至少 3 位不同的 Reddit 或 Hacker News 用户在至少 3 个不同的讨论串里推荐给别人。发布帖和自我推广不计。</p>
 
 <p align="center">
-<img src="https://img.shields.io/badge/%E6%94%B6%E5%BD%95%E5%B7%A5%E5%85%B7-162-2dd4bf?style=flat-square&amp;labelColor=161b29" alt="收录工具: 162">
+<img src="https://img.shields.io/badge/%E6%94%B6%E5%BD%95%E5%B7%A5%E5%85%B7-164-2dd4bf?style=flat-square&amp;labelColor=161b29" alt="收录工具: 164">
 <img src="https://img.shields.io/badge/%E4%B8%8D%E8%B6%B3%201%2C000%E2%98%85%20%E7%9A%84%E9%BB%91%E9%A9%AC-50-fbbf24?style=flat-square&amp;labelColor=161b29" alt="不足 1,000★ 的黑马: 50">
 <img src="https://img.shields.io/badge/%E8%87%AA%E5%8A%A8%E5%88%B7%E6%96%B0-%E6%AF%8F%E5%A4%A9-38bdf8?style=flat-square&amp;labelColor=161b29" alt="自动刷新: 每天">
 <img src="https://img.shields.io/badge/%E6%9C%80%E8%BF%91%E6%A3%80%E6%9F%A5-2026--12--29-64748b?style=flat-square&amp;labelColor=161b29" alt="最近检查: 2026-12-29"><br>
@@ -81,25 +81,25 @@ npx skills add veilo-dev/awesome-open-source-ai-tools
 <td width="25%" valign="top"><a href="https://github.com/microsoft/FreeHand"><img src="assets/previews/1461163610.png" width="190" alt="microsoft/FreeHand 效果预览"></a><br>
 <a href="https://github.com/microsoft/FreeHand"><b>microsoft/FreeHand</b></a><br>
 <sub>🔥 2 个社区的 5 人推荐</sub></td>
+<td width="25%" valign="top"><a href="https://github.com/Dodaios/ste80-humanizer"><img src="assets/previews/1451662178.png" width="190" alt="Dodaios/ste80-humanizer 效果预览"></a><br>
+<a href="https://github.com/Dodaios/ste80-humanizer"><b>Dodaios/ste80-humanizer</b></a><br>
+<sub>🔥 2 个社区的 4 人推荐</sub></td>
 <td width="25%" valign="top"><a href="https://github.com/1fc0nfig/ste-writing"><img src="assets/previews/1316384766.png" width="190" alt="1fc0nfig/ste-writing 效果预览"></a><br>
 <a href="https://github.com/1fc0nfig/ste-writing"><b>1fc0nfig/ste-writing</b></a><br>
 <sub>🔥 1 个社区的 4 人推荐</sub></td>
+</tr>
+<tr>
+<td width="25%" valign="top"><a href="https://github.com/anomalyco/opencode"><img src="assets/previews/975734319.png" width="190" alt="anomalyco/opencode 效果预览"></a><br>
+<a href="https://github.com/anomalyco/opencode"><b>anomalyco/opencode</b></a><br>
+<sub>🔥 3 个社区的 4 人推荐</sub></td>
 <td width="25%" valign="top"><a href="https://github.com/vercel-labs/agent-browser"><img src="assets/previews/1132001614.png" width="190" alt="vercel-labs/agent-browser 效果预览"></a><br>
 <a href="https://github.com/vercel-labs/agent-browser"><b>vercel-labs/agent-browser</b></a><br>
 <sub>🔥 3 个社区的 3 人推荐</sub></td>
-</tr>
-<tr>
 <td width="25%" valign="top"><a href="https://github.com/tobi/qmd"><img src="assets/previews/1112365301.png" width="190" alt="tobi/qmd 效果预览"></a><br>
 <a href="https://github.com/tobi/qmd"><b>tobi/qmd</b></a><br>
 <sub>🔥 3 个社区的 3 人推荐</sub></td>
 <td width="25%" valign="top"><a href="https://github.com/PrismML-Eng/llama.cpp"><img src="assets/previews/1166965963.png" width="190" alt="PrismML-Eng/llama.cpp 效果预览"></a><br>
 <a href="https://github.com/PrismML-Eng/llama.cpp"><b>PrismML-Eng/llama.cpp</b></a><br>
-<sub>🔥 3 个社区的 3 人推荐</sub></td>
-<td width="25%" valign="top"><a href="https://github.com/wrr/drop"><img src="assets/previews/1026136236.png" width="190" alt="wrr/drop 效果预览"></a><br>
-<a href="https://github.com/wrr/drop"><b>wrr/drop</b></a><br>
-<sub>🔥 3 个社区的 3 人推荐</sub></td>
-<td width="25%" valign="top"><a href="https://github.com/L-Forster/open-jet"><img src="assets/previews/1158840727.png" width="190" alt="L-Forster/open-jet 效果预览"></a><br>
-<a href="https://github.com/L-Forster/open-jet"><b>L-Forster/open-jet</b></a><br>
 <sub>🔥 3 个社区的 3 人推荐</sub></td>
 </tr>
 </table>
@@ -211,7 +211,7 @@ Strata 推理引擎的 fork，针对在一块或两块 AMD RDNA3 GPU 上运行 Q
 
 - [💎 黑马项目精选](#gems)
 - [本地推理与 GPU 加速](#c-local_inference) (59)
-- [编程智能体、技能与插件](#c-coding_agents) (61)
+- [编程智能体、技能与插件](#c-coding_agents) (63)
 - [图像、视频与音频生成](#c-media_generation) (35)
 - [评测、提示词与实用工具](#c-eval_utilities) (7)
 - [🔍 入选方法](#method)
@@ -874,9 +874,9 @@ Strata 的 fork，在本地运行 Qwen3.8-Flash-Next，并保持对 NVIDIA Tesla
 会写代码的智能体，以及扩展它们的技能、插件和记忆工具。
 
 <details>
-<summary>快速索引：61 个工具</summary>
+<summary>快速索引：63 个工具</summary>
 
-[mattpocock/skills](#t-1148788086) · [DietrichGebert/ponytail](#t-1266797999) · [obra/superpowers](#t-1073224795) · [ayghri/i-have-adhd](#t-1238120057) · [cursor/plugins](#t-1140229822) · [cloudflare/security-audit-skill](#t-1273427276) · [gastownhall/beads](#t-1074561042) · [JuliusBrussee/caveman](#t-1201173969) · [janestreet/agent_skills](#t-1444573070) · [pbakaus/impeccable](#t-1097346685) · [pingdotgg/t3code](#t-1153130349) · [openai/codex-plugin-cc](#t-1196321162) · [AminBlg/SimpleEnglish](#t-1307568662) · [danyuchn/asd-ste100-skill](#t-1306733753) · [blader/humanizer](#t-1136666433) · [addyosmani/agent-skills](#t-1158722119) · [earendil-works/pi](#t-1035029907) · [can1357/oh-my-pi](#t-1125856365) · [kunchenguid/firstmate](#t-1266884317) · [anthropics/skills](#t-1061953414) · [rtk-ai/rtk](#t-1139971460) · [Graphify-Labs/graphify](#t-1200597263) · [heydamir/unslop](#t-1438623288) · [NousResearch/hermes-agent](#t-1024554267) · [stablyai/orca](#t-1183888342) · [elie222/rakazo](#t-1332781509) · [nolabs-ai/nono](#t-1146550474) · [microsoft/FreeHand](#t-1461163610) · [agegr/pi-web](#t-1188718672) · [homeassistant-ai/ha-mcp](#t-1056618941) · [Dicklesworthstone/destructive_command_guard](#t-1130004860) · [lastreload/mnemonic-proxy](#t-1406280915) · [ranxianglei/billion-context](#t-1324949198) · [Fission-AI/OpenSpec](#t-1032459340) · [turnstonelabs/turnstone](#t-1170417816) · [openai/codex](#t-965415649) · [trycua/cua](#t-925270205) · [google/elephant-goldfish-model](#t-1368596582) · [akitaonrails/ai-memory](#t-1246148135) · [tontinton/maki](#t-1157304112) · [1fc0nfig/ste-writing](#t-1316384766) · [GoogleCloudPlatform/open-knowledge-format](#t-1331237925) · [samuelgursky/davinci-resolve-mcp](#t-950355259) · [milind-soni/OpenMausBot](#t-1331261687) · [bmad-code-org/BMAD-METHOD](#t-965615190) · [affaan-m/ECC](#t-1136590548) · [Alishahryar1/free-claude-code](#t-1144520675) · [vercel-labs/agent-browser](#t-1132001614) · [walidboulanouar/freefall](#t-1497050842) · [tobi/qmd](#t-1112365301) · [alvinunreal/oh-my-opencode-slim](#t-1135179558) · [wrr/drop](#t-1026136236) · [hindsightai/hindsight](#t-1086419061) · [aaif-goose/goose](#t-846698999) · [getpaseo/paseo](#t-1075381375) · [EveryInc/compound-engineering-plugin](#t-1073224021) · [anthropics/sandbox-runtime](#t-1079560616) · [DeusData/codebase-memory-mcp](#t-1166102148) · [smol-machines/smolvm](#t-1119210021) · [vadympetryshyn/effort-pilot](#t-1443262471) · [superradcompany/microsandbox](#t-867192625)
+[mattpocock/skills](#t-1148788086) · [DietrichGebert/ponytail](#t-1266797999) · [obra/superpowers](#t-1073224795) · [ayghri/i-have-adhd](#t-1238120057) · [cursor/plugins](#t-1140229822) · [cloudflare/security-audit-skill](#t-1273427276) · [gastownhall/beads](#t-1074561042) · [JuliusBrussee/caveman](#t-1201173969) · [janestreet/agent_skills](#t-1444573070) · [pbakaus/impeccable](#t-1097346685) · [pingdotgg/t3code](#t-1153130349) · [openai/codex-plugin-cc](#t-1196321162) · [AminBlg/SimpleEnglish](#t-1307568662) · [danyuchn/asd-ste100-skill](#t-1306733753) · [blader/humanizer](#t-1136666433) · [addyosmani/agent-skills](#t-1158722119) · [earendil-works/pi](#t-1035029907) · [can1357/oh-my-pi](#t-1125856365) · [kunchenguid/firstmate](#t-1266884317) · [anthropics/skills](#t-1061953414) · [rtk-ai/rtk](#t-1139971460) · [Graphify-Labs/graphify](#t-1200597263) · [heydamir/unslop](#t-1438623288) · [NousResearch/hermes-agent](#t-1024554267) · [stablyai/orca](#t-1183888342) · [elie222/rakazo](#t-1332781509) · [nolabs-ai/nono](#t-1146550474) · [microsoft/FreeHand](#t-1461163610) · [agegr/pi-web](#t-1188718672) · [homeassistant-ai/ha-mcp](#t-1056618941) · [Dicklesworthstone/destructive_command_guard](#t-1130004860) · [lastreload/mnemonic-proxy](#t-1406280915) · [ranxianglei/billion-context](#t-1324949198) · [Fission-AI/OpenSpec](#t-1032459340) · [turnstonelabs/turnstone](#t-1170417816) · [openai/codex](#t-965415649) · [trycua/cua](#t-925270205) · [google/elephant-goldfish-model](#t-1368596582) · [akitaonrails/ai-memory](#t-1246148135) · [tontinton/maki](#t-1157304112) · [Dodaios/ste80-humanizer](#t-1451662178) · [1fc0nfig/ste-writing](#t-1316384766) · [anomalyco/opencode](#t-975734319) · [GoogleCloudPlatform/open-knowledge-format](#t-1331237925) · [samuelgursky/davinci-resolve-mcp](#t-950355259) · [milind-soni/OpenMausBot](#t-1331261687) · [bmad-code-org/BMAD-METHOD](#t-965615190) · [affaan-m/ECC](#t-1136590548) · [Alishahryar1/free-claude-code](#t-1144520675) · [vercel-labs/agent-browser](#t-1132001614) · [walidboulanouar/freefall](#t-1497050842) · [tobi/qmd](#t-1112365301) · [alvinunreal/oh-my-opencode-slim](#t-1135179558) · [wrr/drop](#t-1026136236) · [hindsightai/hindsight](#t-1086419061) · [aaif-goose/goose](#t-846698999) · [getpaseo/paseo](#t-1075381375) · [EveryInc/compound-engineering-plugin](#t-1073224021) · [anthropics/sandbox-runtime](#t-1079560616) · [DeusData/codebase-memory-mcp](#t-1166102148) · [smol-machines/smolvm](#t-1119210021) · [vadympetryshyn/effort-pilot](#t-1443262471) · [superradcompany/microsandbox](#t-867192625)
 
 </details>
 
@@ -1265,6 +1265,15 @@ OpenAI 推出的编程智能体，在你自己电脑的终端中运行。<br>
 <sub><b>获取代码</b>：<code>git clone https://github.com/tontinton/maki</code></sub></td>
 </tr>
 <tr>
+<td width="240" valign="top"><a href="https://github.com/Dodaios/ste80-humanizer"><img src="assets/previews/1451662178.png" width="220" alt="Dodaios/ste80-humanizer 效果预览"></a></td>
+<td valign="top"><a name="t-1451662178"></a><a href="https://github.com/Dodaios/ste80-humanizer"><b>Dodaios/ste80-humanizer</b></a><br>
+<sub>🔥 2 个社区的 4 人推荐 · ⭐ 1,470 · 🕒 最近推送 2026-12-21 · ⚖️ MIT (一般可商用)</sub><br>
+智能体技能，可去除 AI 写作痕迹，并将文本改写得更贴近 ASD-STE100 Simplified Technical English。<br>
+<sub><b>适合</b>：希望 AI 撰写的文档和说明清晰易读的人</sub><br>
+<sub><b>限制</b>：不以通过 AI 检测器为目标。</sub><br>
+<sub><b>安装</b>：<code>npx skills add Dodaios/ste80-humanizer</code></sub></td>
+</tr>
+<tr>
 <td width="240" valign="top"><a href="https://github.com/1fc0nfig/ste-writing"><img src="assets/previews/1316384766.png" width="220" alt="1fc0nfig/ste-writing 效果预览"></a></td>
 <td valign="top"><a name="t-1316384766"></a><a href="https://github.com/1fc0nfig/ste-writing"><b>1fc0nfig/ste-writing</b></a><br>
 <sub>🔥 1 个社区的 4 人推荐 · ⭐ 98 · 🕒 最近推送 2026-07-29 · ⚖️ 自定义许可证 (商用前请先阅读条款)</sub><br>
@@ -1272,6 +1281,16 @@ Claude Code skill，将文章改写为 ASD-STE100 Simplified Technical English�
 <sub><b>适合</b>：编写文档、pull request 文本和注释的 Claude Code 用户</sub><br>
 <sub><b>限制</b>：Linter 需要 Python 3。不适用于代码、营销文案或随笔类文章。并非经过认证的 ASD-STE100 检查工具。</sub><br>
 <sub><b>安装</b>：<code>git clone https://github.com/1fc0nfig/ste-writing.git ~/.claude/skills/ste-writing</code></sub></td>
+</tr>
+<tr>
+<td width="240" valign="top"><a href="https://github.com/anomalyco/opencode"><img src="assets/previews/975734319.png" width="220" alt="anomalyco/opencode 效果预览"></a></td>
+<td valign="top"><a name="t-975734319"></a><a href="https://github.com/anomalyco/opencode"><b>anomalyco/opencode</b></a><br>
+<sub>🔥 3 个社区的 4 人推荐 · ⭐ 237,306 · 🕒 最近推送 2026-12-29 · ⚖️ MIT (一般可商用)</sub><br>
+开源 AI 编程智能体，提供终端界面和桌面应用 Beta 版。<br>
+<sub><b>适合</b>：希望用 AI 智能体处理编程工作的开发者</sub><br>
+<sub><b>平台</b>：macOS、Windows、Linux</sub><br>
+<sub><b>限制</b>：桌面应用处于 Beta 阶段；安装前应先移除 0.1.x 之前的旧版本。</sub><br>
+<sub><b>安装</b>：<code>npm i -g @opencode/cli@latest</code></sub></td>
 </tr>
 <tr>
 <td width="240" valign="top"><a href="https://github.com/GoogleCloudPlatform/open-knowledge-format"><img src="assets/previews/1331237925.png" width="220" alt="GoogleCloudPlatform/open-knowledge-format 效果预览"></a></td>

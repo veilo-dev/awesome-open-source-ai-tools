@@ -1,0 +1,23 @@
+{
+ "cat": "coding_agents",
+ "for_who": "Developers who want an AI agent for coding work",
+ "hardware": "",
+ "id": "975734319",
+ "install": "npm i -g @opencode/cli@latest",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Desktop app is in beta; versions older than 0.1.x should be removed before installing.",
+ "name": "anomalyco/opencode",
+ "platforms": [
+  "macOS",
+  "Windows",
+  "Linux"
+ ],
+ "pushed": "2026-12-29",
+ "stars": 237306,
+ "subs": 3,
+ "threads": 3,
+ "url": "https://github.com/anomalyco/opencode",
+ "users": 4,
+ "what": "An open source AI coding agent with a terminal interface and a beta desktop app."
+}

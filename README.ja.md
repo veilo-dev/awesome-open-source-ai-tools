@@ -1,13 +1,13 @@
 <a name="top"></a>
 
-<p align="center"><img src="assets/hero-banner.svg" alt="オープンソース AI ツール厳選集：収録 162 件、うち隠れた良作 50 件" width="100%"></p>
+<p align="center"><img src="assets/hero-banner.svg" alt="オープンソース AI ツール厳選集：収録 164 件、うち隠れた良作 50 件" width="100%"></p>
 
 <h1 align="center">オープンソース AI ツール厳選集</h1>
 
-<p align="center">162 件の AI ツールを収録。いずれも、Reddit または Hacker News の 3 人以上のユーザーが 3 つ以上の別々のスレッドで他の人に薦めたものです。公開告知の投稿と自己宣伝は数えていません。</p>
+<p align="center">164 件の AI ツールを収録。いずれも、Reddit または Hacker News の 3 人以上のユーザーが 3 つ以上の別々のスレッドで他の人に薦めたものです。公開告知の投稿と自己宣伝は数えていません。</p>
 
 <p align="center">
-<img src="https://img.shields.io/badge/%E5%8F%8E%E9%8C%B2%E3%83%84%E3%83%BC%E3%83%AB-162-2dd4bf?style=flat-square&amp;labelColor=161b29" alt="収録ツール: 162">
+<img src="https://img.shields.io/badge/%E5%8F%8E%E9%8C%B2%E3%83%84%E3%83%BC%E3%83%AB-164-2dd4bf?style=flat-square&amp;labelColor=161b29" alt="収録ツール: 164">
 <img src="https://img.shields.io/badge/1%2C000%E2%98%85%20%E6%9C%AA%E6%BA%80-50-fbbf24?style=flat-square&amp;labelColor=161b29" alt="1,000★ 未満: 50">
 <img src="https://img.shields.io/badge/%E8%87%AA%E5%8B%95%E6%9B%B4%E6%96%B0-%E6%AF%8E%E6%97%A5-38bdf8?style=flat-square&amp;labelColor=161b29" alt="自動更新: 毎日">
 <img src="https://img.shields.io/badge/%E6%9C%80%E7%B5%82%E7%A2%BA%E8%AA%8D-2026--12--29-64748b?style=flat-square&amp;labelColor=161b29" alt="最終確認: 2026-12-29"><br>
@@ -81,25 +81,25 @@ npx skills add veilo-dev/awesome-open-source-ai-tools
 <td width="25%" valign="top"><a href="https://github.com/microsoft/FreeHand"><img src="assets/previews/1461163610.png" width="190" alt="microsoft/FreeHand のプレビュー"></a><br>
 <a href="https://github.com/microsoft/FreeHand"><b>microsoft/FreeHand</b></a><br>
 <sub>🔥 2 のコミュニティで 5 人が推薦</sub></td>
+<td width="25%" valign="top"><a href="https://github.com/Dodaios/ste80-humanizer"><img src="assets/previews/1451662178.png" width="190" alt="Dodaios/ste80-humanizer のプレビュー"></a><br>
+<a href="https://github.com/Dodaios/ste80-humanizer"><b>Dodaios/ste80-humanizer</b></a><br>
+<sub>🔥 2 のコミュニティで 4 人が推薦</sub></td>
 <td width="25%" valign="top"><a href="https://github.com/1fc0nfig/ste-writing"><img src="assets/previews/1316384766.png" width="190" alt="1fc0nfig/ste-writing のプレビュー"></a><br>
 <a href="https://github.com/1fc0nfig/ste-writing"><b>1fc0nfig/ste-writing</b></a><br>
 <sub>🔥 1 のコミュニティで 4 人が推薦</sub></td>
+</tr>
+<tr>
+<td width="25%" valign="top"><a href="https://github.com/anomalyco/opencode"><img src="assets/previews/975734319.png" width="190" alt="anomalyco/opencode のプレビュー"></a><br>
+<a href="https://github.com/anomalyco/opencode"><b>anomalyco/opencode</b></a><br>
+<sub>🔥 3 のコミュニティで 4 人が推薦</sub></td>
 <td width="25%" valign="top"><a href="https://github.com/vercel-labs/agent-browser"><img src="assets/previews/1132001614.png" width="190" alt="vercel-labs/agent-browser のプレビュー"></a><br>
 <a href="https://github.com/vercel-labs/agent-browser"><b>vercel-labs/agent-browser</b></a><br>
 <sub>🔥 3 のコミュニティで 3 人が推薦</sub></td>
-</tr>
-<tr>
 <td width="25%" valign="top"><a href="https://github.com/tobi/qmd"><img src="assets/previews/1112365301.png" width="190" alt="tobi/qmd のプレビュー"></a><br>
 <a href="https://github.com/tobi/qmd"><b>tobi/qmd</b></a><br>
 <sub>🔥 3 のコミュニティで 3 人が推薦</sub></td>
 <td width="25%" valign="top"><a href="https://github.com/PrismML-Eng/llama.cpp"><img src="assets/previews/1166965963.png" width="190" alt="PrismML-Eng/llama.cpp のプレビュー"></a><br>
 <a href="https://github.com/PrismML-Eng/llama.cpp"><b>PrismML-Eng/llama.cpp</b></a><br>
-<sub>🔥 3 のコミュニティで 3 人が推薦</sub></td>
-<td width="25%" valign="top"><a href="https://github.com/wrr/drop"><img src="assets/previews/1026136236.png" width="190" alt="wrr/drop のプレビュー"></a><br>
-<a href="https://github.com/wrr/drop"><b>wrr/drop</b></a><br>
-<sub>🔥 3 のコミュニティで 3 人が推薦</sub></td>
-<td width="25%" valign="top"><a href="https://github.com/L-Forster/open-jet"><img src="assets/previews/1158840727.png" width="190" alt="L-Forster/open-jet のプレビュー"></a><br>
-<a href="https://github.com/L-Forster/open-jet"><b>L-Forster/open-jet</b></a><br>
 <sub>🔥 3 のコミュニティで 3 人が推薦</sub></td>
 </tr>
 </table>
@@ -211,7 +211,7 @@ SGLang を使い、1 基の RTX PRO 6000 Blackwell で Qwen3.8 Flash-Next NVFP4 
 
 - [💎 注目の隠れた良作](#gems)
 - [ローカル推論と GPU 高速化](#c-local_inference) (59)
-- [コーディングエージェント、スキル、プラグイン](#c-coding_agents) (61)
+- [コーディングエージェント、スキル、プラグイン](#c-coding_agents) (63)
 - [画像・動画・音声の生成](#c-media_generation) (35)
 - [評価、プロンプト、ユーティリティ](#c-eval_utilities) (7)
 - [🔍 掲載基準](#method)
@@ -874,9 +874,9 @@ LLM、拡散モデル、音声モデルをローカルで実行・ファイン�
 コードを書くエージェントと、それを拡張するスキル、プラグイン、メモリ。
 
 <details>
-<summary>クイック索引：61 件</summary>
+<summary>クイック索引：63 件</summary>
 
-[mattpocock/skills](#t-1148788086) · [DietrichGebert/ponytail](#t-1266797999) · [obra/superpowers](#t-1073224795) · [ayghri/i-have-adhd](#t-1238120057) · [cursor/plugins](#t-1140229822) · [cloudflare/security-audit-skill](#t-1273427276) · [gastownhall/beads](#t-1074561042) · [JuliusBrussee/caveman](#t-1201173969) · [janestreet/agent_skills](#t-1444573070) · [pbakaus/impeccable](#t-1097346685) · [pingdotgg/t3code](#t-1153130349) · [openai/codex-plugin-cc](#t-1196321162) · [AminBlg/SimpleEnglish](#t-1307568662) · [danyuchn/asd-ste100-skill](#t-1306733753) · [blader/humanizer](#t-1136666433) · [addyosmani/agent-skills](#t-1158722119) · [earendil-works/pi](#t-1035029907) · [can1357/oh-my-pi](#t-1125856365) · [kunchenguid/firstmate](#t-1266884317) · [anthropics/skills](#t-1061953414) · [rtk-ai/rtk](#t-1139971460) · [Graphify-Labs/graphify](#t-1200597263) · [heydamir/unslop](#t-1438623288) · [NousResearch/hermes-agent](#t-1024554267) · [stablyai/orca](#t-1183888342) · [elie222/rakazo](#t-1332781509) · [nolabs-ai/nono](#t-1146550474) · [microsoft/FreeHand](#t-1461163610) · [agegr/pi-web](#t-1188718672) · [homeassistant-ai/ha-mcp](#t-1056618941) · [Dicklesworthstone/destructive_command_guard](#t-1130004860) · [lastreload/mnemonic-proxy](#t-1406280915) · [ranxianglei/billion-context](#t-1324949198) · [Fission-AI/OpenSpec](#t-1032459340) · [turnstonelabs/turnstone](#t-1170417816) · [openai/codex](#t-965415649) · [trycua/cua](#t-925270205) · [google/elephant-goldfish-model](#t-1368596582) · [akitaonrails/ai-memory](#t-1246148135) · [tontinton/maki](#t-1157304112) · [1fc0nfig/ste-writing](#t-1316384766) · [GoogleCloudPlatform/open-knowledge-format](#t-1331237925) · [samuelgursky/davinci-resolve-mcp](#t-950355259) · [milind-soni/OpenMausBot](#t-1331261687) · [bmad-code-org/BMAD-METHOD](#t-965615190) · [affaan-m/ECC](#t-1136590548) · [Alishahryar1/free-claude-code](#t-1144520675) · [vercel-labs/agent-browser](#t-1132001614) · [walidboulanouar/freefall](#t-1497050842) · [tobi/qmd](#t-1112365301) · [alvinunreal/oh-my-opencode-slim](#t-1135179558) · [wrr/drop](#t-1026136236) · [hindsightai/hindsight](#t-1086419061) · [aaif-goose/goose](#t-846698999) · [getpaseo/paseo](#t-1075381375) · [EveryInc/compound-engineering-plugin](#t-1073224021) · [anthropics/sandbox-runtime](#t-1079560616) · [DeusData/codebase-memory-mcp](#t-1166102148) · [smol-machines/smolvm](#t-1119210021) · [vadympetryshyn/effort-pilot](#t-1443262471) · [superradcompany/microsandbox](#t-867192625)
+[mattpocock/skills](#t-1148788086) · [DietrichGebert/ponytail](#t-1266797999) · [obra/superpowers](#t-1073224795) · [ayghri/i-have-adhd](#t-1238120057) · [cursor/plugins](#t-1140229822) · [cloudflare/security-audit-skill](#t-1273427276) · [gastownhall/beads](#t-1074561042) · [JuliusBrussee/caveman](#t-1201173969) · [janestreet/agent_skills](#t-1444573070) · [pbakaus/impeccable](#t-1097346685) · [pingdotgg/t3code](#t-1153130349) · [openai/codex-plugin-cc](#t-1196321162) · [AminBlg/SimpleEnglish](#t-1307568662) · [danyuchn/asd-ste100-skill](#t-1306733753) · [blader/humanizer](#t-1136666433) · [addyosmani/agent-skills](#t-1158722119) · [earendil-works/pi](#t-1035029907) · [can1357/oh-my-pi](#t-1125856365) · [kunchenguid/firstmate](#t-1266884317) · [anthropics/skills](#t-1061953414) · [rtk-ai/rtk](#t-1139971460) · [Graphify-Labs/graphify](#t-1200597263) · [heydamir/unslop](#t-1438623288) · [NousResearch/hermes-agent](#t-1024554267) · [stablyai/orca](#t-1183888342) · [elie222/rakazo](#t-1332781509) · [nolabs-ai/nono](#t-1146550474) · [microsoft/FreeHand](#t-1461163610) · [agegr/pi-web](#t-1188718672) · [homeassistant-ai/ha-mcp](#t-1056618941) · [Dicklesworthstone/destructive_command_guard](#t-1130004860) · [lastreload/mnemonic-proxy](#t-1406280915) · [ranxianglei/billion-context](#t-1324949198) · [Fission-AI/OpenSpec](#t-1032459340) · [turnstonelabs/turnstone](#t-1170417816) · [openai/codex](#t-965415649) · [trycua/cua](#t-925270205) · [google/elephant-goldfish-model](#t-1368596582) · [akitaonrails/ai-memory](#t-1246148135) · [tontinton/maki](#t-1157304112) · [Dodaios/ste80-humanizer](#t-1451662178) · [1fc0nfig/ste-writing](#t-1316384766) · [anomalyco/opencode](#t-975734319) · [GoogleCloudPlatform/open-knowledge-format](#t-1331237925) · [samuelgursky/davinci-resolve-mcp](#t-950355259) · [milind-soni/OpenMausBot](#t-1331261687) · [bmad-code-org/BMAD-METHOD](#t-965615190) · [affaan-m/ECC](#t-1136590548) · [Alishahryar1/free-claude-code](#t-1144520675) · [vercel-labs/agent-browser](#t-1132001614) · [walidboulanouar/freefall](#t-1497050842) · [tobi/qmd](#t-1112365301) · [alvinunreal/oh-my-opencode-slim](#t-1135179558) · [wrr/drop](#t-1026136236) · [hindsightai/hindsight](#t-1086419061) · [aaif-goose/goose](#t-846698999) · [getpaseo/paseo](#t-1075381375) · [EveryInc/compound-engineering-plugin](#t-1073224021) · [anthropics/sandbox-runtime](#t-1079560616) · [DeusData/codebase-memory-mcp](#t-1166102148) · [smol-machines/smolvm](#t-1119210021) · [vadympetryshyn/effort-pilot](#t-1443262471) · [superradcompany/microsandbox](#t-867192625)
 
 </details>
 
@@ -1265,6 +1265,15 @@ Rust 製のターミナル向け AI コーディングエージェント。コ�
 <sub><b>コードを取得</b>：<code>git clone https://github.com/tontinton/maki</code></sub></td>
 </tr>
 <tr>
+<td width="240" valign="top"><a href="https://github.com/Dodaios/ste80-humanizer"><img src="assets/previews/1451662178.png" width="220" alt="Dodaios/ste80-humanizer のプレビュー"></a></td>
+<td valign="top"><a name="t-1451662178"></a><a href="https://github.com/Dodaios/ste80-humanizer"><b>Dodaios/ste80-humanizer</b></a><br>
+<sub>🔥 2 のコミュニティで 4 人が推薦 · ⭐ 1,470 · 🕒 最終プッシュ 2026-12-21 · ⚖️ MIT (商用利用は原則可)</sub><br>
+AI 特有の文章の癖を取り除き、テキストを ASD-STE100 Simplified Technical English に近づけて書き直すエージェントスキル。<br>
+<sub><b>対象</b>：AI が書いたドキュメントや説明文を読みやすくしたい人</sub><br>
+<sub><b>制限</b>：AI 検出ツールをすり抜けることは目的ではない。</sub><br>
+<sub><b>インストール</b>：<code>npx skills add Dodaios/ste80-humanizer</code></sub></td>
+</tr>
+<tr>
 <td width="240" valign="top"><a href="https://github.com/1fc0nfig/ste-writing"><img src="assets/previews/1316384766.png" width="220" alt="1fc0nfig/ste-writing のプレビュー"></a></td>
 <td valign="top"><a name="t-1316384766"></a><a href="https://github.com/1fc0nfig/ste-writing"><b>1fc0nfig/ste-writing</b></a><br>
 <sub>🔥 1 のコミュニティで 4 人が推薦 · ⭐ 98 · 🕒 最終プッシュ 2026-07-29 · ⚖️ 独自ライセンス (商用利用の前に条項を要確認)</sub><br>
@@ -1272,6 +1281,16 @@ Rust 製のターミナル向け AI コーディングエージェント。コ�
 <sub><b>対象</b>：ドキュメント、pull request の本文、コメントを書く Claude Code ユーザー</sub><br>
 <sub><b>制限</b>：Linter には Python 3 が必要。コード、マーケティングコピー、エッセイは対象外。認定された ASD-STE100 チェッカーではない。</sub><br>
 <sub><b>インストール</b>：<code>git clone https://github.com/1fc0nfig/ste-writing.git ~/.claude/skills/ste-writing</code></sub></td>
+</tr>
+<tr>
+<td width="240" valign="top"><a href="https://github.com/anomalyco/opencode"><img src="assets/previews/975734319.png" width="220" alt="anomalyco/opencode のプレビュー"></a></td>
+<td valign="top"><a name="t-975734319"></a><a href="https://github.com/anomalyco/opencode"><b>anomalyco/opencode</b></a><br>
+<sub>🔥 3 のコミュニティで 4 人が推薦 · ⭐ 237,306 · 🕒 最終プッシュ 2026-12-29 · ⚖️ MIT (商用利用は原則可)</sub><br>
+ターミナルインターフェースとベータ版デスクトップアプリを備えた、オープンソースの AI コーディングエージェント。<br>
+<sub><b>対象</b>：コーディング作業に AI エージェントを使いたい開発者</sub><br>
+<sub><b>対応環境</b>：macOS、Windows、Linux</sub><br>
+<sub><b>制限</b>：デスクトップアプリはベータ版。インストール前に 0.1.x より古いバージョンは削除すること。</sub><br>
+<sub><b>インストール</b>：<code>npm i -g @opencode/cli@latest</code></sub></td>
 </tr>
 <tr>
 <td width="240" valign="top"><a href="https://github.com/GoogleCloudPlatform/open-knowledge-format"><img src="assets/previews/1331237925.png" width="220" alt="GoogleCloudPlatform/open-knowledge-format のプレビュー"></a></td>

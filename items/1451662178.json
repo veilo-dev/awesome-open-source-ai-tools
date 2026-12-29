@@ -1,0 +1,19 @@
+{
+ "cat": "coding_agents",
+ "for_who": "People who want AI-written docs and explanations to read clearly",
+ "hardware": "",
+ "id": "1451662178",
+ "install": "npx skills add Dodaios/ste80-humanizer",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Getting past AI detectors is not a goal.",
+ "name": "Dodaios/ste80-humanizer",
+ "platforms": [],
+ "pushed": "2026-12-21",
+ "stars": 1470,
+ "subs": 2,
+ "threads": 4,
+ "url": "https://github.com/Dodaios/ste80-humanizer",
+ "users": 4,
+ "what": "An agent skill that removes AI writing tells and rewrites text toward ASD-STE100 Simplified Technical English."
+}
