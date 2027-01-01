@@ -1,6 +1,6 @@
 <a name="top"></a>
 
-<p align="center"><img src="assets/hero-banner.svg" alt="Ausgewählte Open-Source-KI-Tools: 164 geprüfte Tools, darunter 50 Geheimtipps" width="100%"></p>
+<p align="center"><img src="assets/hero-banner.svg" alt="Ausgewählte Open-Source-KI-Tools: 164 geprüfte Tools, darunter 49 Geheimtipps" width="100%"></p>
 
 <h1 align="center">Ausgewählte Open-Source-KI-Tools</h1>
 
@@ -8,9 +8,9 @@
 
 <p align="center">
 <img src="https://img.shields.io/badge/Tools-164-2dd4bf?style=flat-square&amp;labelColor=161b29" alt="Tools: 164">
-<img src="https://img.shields.io/badge/unter%201.000%E2%98%85-50-fbbf24?style=flat-square&amp;labelColor=161b29" alt="unter 1.000★: 50">
+<img src="https://img.shields.io/badge/unter%201.000%E2%98%85-49-fbbf24?style=flat-square&amp;labelColor=161b29" alt="unter 1.000★: 49">
 <img src="https://img.shields.io/badge/Auto--Update-t%C3%A4glich-38bdf8?style=flat-square&amp;labelColor=161b29" alt="Auto-Update: täglich">
-<img src="https://img.shields.io/badge/zuletzt%20gepr%C3%BCft-2026--12--31-64748b?style=flat-square&amp;labelColor=161b29" alt="zuletzt geprüft: 2026-12-31"><br>
+<img src="https://img.shields.io/badge/zuletzt%20gepr%C3%BCft-2027--01--01-64748b?style=flat-square&amp;labelColor=161b29" alt="zuletzt geprüft: 2027-01-01"><br>
 <a href="https://www.veilo.dev/resources/open-source-ai-tools"><img src="https://img.shields.io/badge/Website-suchen%20und%20filtern-a78bfa?style=flat-square&amp;labelColor=161b29" alt="Website: suchen und filtern"></a>
 <a href="https://www.veilo.dev/go/x?from=repo_tools_top"><img src="https://img.shields.io/badge/folgen-%40yanqingbuilds-0f1419?style=flat-square&amp;labelColor=161b29&amp;logo=x" alt="folgen: @yanqingbuilds"></a>
 </p>
@@ -36,42 +36,42 @@ npx skills add veilo-dev/awesome-open-source-ai-tools
 - **Zeitplan:** täglich um 03:20 UTC
 - **Geprüft wird jedes Mal:** ob die Repositorys noch aktiv sind, wie sich Sterne und Pushes entwickeln und welcher Lizenzstatus gilt
 - **Automatisch entfernt:** archivierte Repositorys und Projekte ohne Push seit 180 Tagen
-- **Aktueller Stand:** Empfehlungen vom 2026-10-23 bis 2026-12-31 · Repository-Daten geprüft am 2026-12-31
+- **Aktueller Stand:** Empfehlungen vom 2026-10-23 bis 2027-01-01 · Repository-Daten geprüft am 2027-01-01
 
-### 🚀 Stärkster Sterne-Zuwachs, 2026-12-25 → 2026-12-31
+### 🚀 Stärkster Sterne-Zuwachs, 2026-12-26 → 2027-01-01
 
 <table>
 <tr>
 <td width="25%" valign="top"><a href="https://github.com/stablyai/orca"><img src="assets/previews/1183888342.png" width="190" alt="Vorschau von stablyai/orca"></a><br>
 <a href="https://github.com/stablyai/orca"><b>stablyai/orca</b></a><br>
-<sub>⭐ 226.368 (+13.223)</sub></td>
+<sub>⭐ 228.446 (+14.842)</sub></td>
 <td width="25%" valign="top"><a href="https://github.com/0x0funky/agent-sprite-forge"><img src="assets/previews/1219400421.png" width="190" alt="Vorschau von 0x0funky/agent-sprite-forge"></a><br>
 <a href="https://github.com/0x0funky/agent-sprite-forge"><b>0x0funky/agent-sprite-forge</b></a><br>
-<sub>⭐ 14.957 (+7.626)</sub></td>
+<sub>⭐ 16.037 (+8.568)</sub></td>
 <td width="25%" valign="top"><a href="https://github.com/pingdotgg/t3code"><img src="assets/previews/1153130349.png" width="190" alt="Vorschau von pingdotgg/t3code"></a><br>
 <a href="https://github.com/pingdotgg/t3code"><b>pingdotgg/t3code</b></a><br>
-<sub>⭐ 118.587 (+6.579)</sub></td>
+<sub>⭐ 119.629 (+7.248)</sub></td>
 <td width="25%" valign="top"><a href="https://github.com/cursor/plugins"><img src="assets/previews/1140229822.png" width="190" alt="Vorschau von cursor/plugins"></a><br>
 <a href="https://github.com/cursor/plugins"><b>cursor/plugins</b></a><br>
-<sub>⭐ 32.953 (+5.217)</sub></td>
+<sub>⭐ 33.975 (+6.188)</sub></td>
 </tr>
 <tr>
 <td width="25%" valign="top"><a href="https://github.com/mattpocock/skills"><img src="assets/previews/1148788086.png" width="190" alt="Vorschau von mattpocock/skills"></a><br>
 <a href="https://github.com/mattpocock/skills"><b>mattpocock/skills</b></a><br>
-<sub>⭐ 362.568 (+5.152)</sub></td>
+<sub>⭐ 363.680 (+6.117)</sub></td>
 <td width="25%" valign="top"><a href="https://github.com/walidboulanouar/freefall"><img src="assets/previews/1497050842.png" width="190" alt="Vorschau von walidboulanouar/freefall"></a><br>
 <a href="https://github.com/walidboulanouar/freefall"><b>walidboulanouar/freefall</b></a><br>
-<sub>⭐ 47.819 (+4.287)</sub></td>
-<td width="25%" valign="top"><a href="https://github.com/affaan-m/ECC"><img src="assets/previews/1136590548.png" width="190" alt="Vorschau von affaan-m/ECC"></a><br>
-<a href="https://github.com/affaan-m/ECC"><b>affaan-m/ECC</b></a><br>
-<sub>⭐ 332.308 (+3.581)</sub></td>
+<sub>⭐ 48.336 (+4.602)</sub></td>
 <td width="25%" valign="top"><a href="https://github.com/pbakaus/impeccable"><img src="assets/previews/1097346685.png" width="190" alt="Vorschau von pbakaus/impeccable"></a><br>
 <a href="https://github.com/pbakaus/impeccable"><b>pbakaus/impeccable</b></a><br>
-<sub>⭐ 134.125 (+3.253)</sub></td>
+<sub>⭐ 134.717 (+3.769)</sub></td>
+<td width="25%" valign="top"><a href="https://github.com/affaan-m/ECC"><img src="assets/previews/1136590548.png" width="190" alt="Vorschau von affaan-m/ECC"></a><br>
+<a href="https://github.com/affaan-m/ECC"><b>affaan-m/ECC</b></a><br>
+<sub>⭐ 332.749 (+3.742)</sub></td>
 </tr>
 </table>
 
-### 🆕 Neu aufgenommen seit 2026-12-25
+### 🆕 Neu aufgenommen seit 2026-12-26
 
 <table>
 <tr>
@@ -88,19 +88,19 @@ npx skills add veilo-dev/awesome-open-source-ai-tools
 
 ## 💎 Ausgewählte Geheimtipps
 
-Weniger als 1.000 Sterne und trotzdem jeweils von mindestens drei Personen empfohlen. Die 12 meistempfohlenen von 50:
+Weniger als 1.000 Sterne und trotzdem jeweils von mindestens drei Personen empfohlen. Die 12 meistempfohlenen von 49:
 
 <table>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/stew675/llama-cpp-rdna-boosts"><img src="assets/previews/1346702053.png" width="380" alt="Vorschau von stew675/llama-cpp-rdna-boosts"></a><br>
 <a href="https://github.com/stew675/llama-cpp-rdna-boosts"><b>stew675/llama-cpp-rdna-boosts</b></a><br>
-<kbd>🔥 Empfohlen von 18 Personen in 3 Communitys</kbd> <kbd>⭐ 647</kbd><br>
+<kbd>🔥 Empfohlen von 18 Personen in 3 Communitys</kbd> <kbd>⭐ 649</kbd><br>
 Eine Patch-Serie für llama.cpp, die die lokale Modellinferenz um AMD-RDNA-spezifische Performance-Optimierungen erweitert.<br>
 <sub><b>Hardware</b>: AMD RDNA3, RDNA3.5 oder RDNA4; RDNA2 nach Best Effort</sub><br>
 <sub><b>Code holen</b>: <code>git clone https://github.com/stew675/llama-cpp-rdna-boosts</code></sub></td>
 <td width="50%" valign="top"><a href="https://github.com/chanon/comfyui-obvpm-timeline"><img src="assets/previews/1355650613.png" width="380" alt="Vorschau von chanon/comfyui-obvpm-timeline"></a><br>
 <a href="https://github.com/chanon/comfyui-obvpm-timeline"><b>chanon/comfyui-obvpm-timeline</b></a><br>
-<kbd>🔥 Empfohlen von 14 Personen in 3 Communitys</kbd> <kbd>⭐ 357</kbd><br>
+<kbd>🔥 Empfohlen von 14 Personen in 3 Communitys</kbd> <kbd>⭐ 358</kbd><br>
 ComfyUI-Workflow und Timeline-Nodes zum Generieren, Verlängern, Voranstellen, Überbrücken, Bearbeiten und Loopen von MiniMax-H3-Videos.<br>
 <sub><b>Code holen</b>: <code>git clone https://github.com/chanon/comfyui-obvpm-timeline</code></sub></td>
 </tr>
@@ -114,7 +114,7 @@ Ein llama.cpp-Fork, der den vollständigen KV-Cache im System-RAM hält und ben�
 <sub><b>Code holen</b>: <code>git clone https://github.com/RaymondHuang210129/llama.cpp-adaptive-kv-streaming</code></sub></td>
 <td width="50%" valign="top"><a href="https://github.com/iamwavecut/ninfer-all"><img src="assets/previews/1340874555.png" width="380" alt="Vorschau von iamwavecut/ninfer-all"></a><br>
 <a href="https://github.com/iamwavecut/ninfer-all"><b>iamwavecut/ninfer-all</b></a><br>
-<kbd>🔥 Empfohlen von 11 Personen in 4 Communitys</kbd> <kbd>⭐ 751</kbd><br>
+<kbd>🔥 Empfohlen von 11 Personen in 4 Communitys</kbd> <kbd>⭐ 764</kbd><br>
 Eine Inferenz-Engine in C++/CUDA, die Sprachmodelle auf NVIDIA-GPUs ausführt und APIs von OpenAI, Anthropic und llama.cpp bereitstellt.<br>
 <sub><b>Läuft auf</b>: Linux, Windows</sub><br>
 <sub><b>Hardware</b>: NVIDIA-GPU, Pascal oder neuer; ab 8 GB</sub><br>
@@ -123,14 +123,14 @@ Eine Inferenz-Engine in C++/CUDA, die Sprachmodelle auf NVIDIA-GPUs ausführt un
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/freriadoc/Avalon"><img src="assets/previews/1412420752.png" width="380" alt="Vorschau von freriadoc/Avalon"></a><br>
 <a href="https://github.com/freriadoc/Avalon"><b>freriadoc/Avalon</b></a><br>
-<kbd>🔥 Empfohlen von 9 Personen in 4 Communitys</kbd> <kbd>⭐ 695</kbd><br>
+<kbd>🔥 Empfohlen von 9 Personen in 4 Communitys</kbd> <kbd>⭐ 696</kbd><br>
 Ein llama.cpp-Fork, der Qwen-MoE-Modelle auf einer einzelnen Consumer-GPU ausführt und die Experten im System-RAM hält.<br>
 <sub><b>Läuft auf</b>: Linux, Windows</sub><br>
 <sub><b>Hardware</b>: Consumer-GPU (AMD ROCm oder CUDA); 16 GB RAM genügen</sub><br>
 <sub><b>Code holen</b>: <code>git clone https://github.com/freriadoc/Avalon</code></sub></td>
 <td width="50%" valign="top"><a href="https://github.com/nixcat-dev/adamant"><img src="assets/previews/1442610998.png" width="380" alt="Vorschau von nixcat-dev/adamant"></a><br>
 <a href="https://github.com/nixcat-dev/adamant"><b>nixcat-dev/adamant</b></a><br>
-<kbd>🔥 Empfohlen von 9 Personen in 2 Communitys</kbd> <kbd>⭐ 197</kbd><br>
+<kbd>🔥 Empfohlen von 9 Personen in 2 Communitys</kbd> <kbd>⭐ 196</kbd><br>
 Führt das MoE-Modell Qwen3.8-Flash-Next auf GPUs der Serien RTX 40/30 aus, lagert Experten in den System-RAM aus und stellt OpenAI- und Anthropic-kompatible APIs bereit.<br>
 <sub><b>Läuft auf</b>: Linux, Windows</sub><br>
 <sub><b>Hardware</b>: NVIDIA-GPU der Serie RTX 40 oder 30, CUDA 13</sub><br>
@@ -139,49 +139,49 @@ Führt das MoE-Modell Qwen3.8-Flash-Next auf GPUs der Serien RTX 40/30 aus, lage
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/FahadAlAlawi/Basalt-RTX40"><img src="assets/previews/1472433629.png" width="380" alt="Vorschau von FahadAlAlawi/Basalt-RTX40"></a><br>
 <a href="https://github.com/FahadAlAlawi/Basalt-RTX40"><b>FahadAlAlawi/Basalt-RTX40</b></a><br>
-<kbd>🔥 Empfohlen von 8 Personen in 3 Communitys</kbd> <kbd>⭐ 292</kbd><br>
+<kbd>🔥 Empfohlen von 8 Personen in 3 Communitys</kbd> <kbd>⭐ 309</kbd><br>
 Führt lokale LLMs auf NVIDIA-GPUs der RTX 40-Series aus und stellt OpenAI-kompatible und Anthropic-kompatible APIs bereit.<br>
 <sub><b>Läuft auf</b>: Windows, Linux</sub><br>
 <sub><b>Hardware</b>: NVIDIA RTX 40-Series oder unterstützte Ada-GPU</sub><br>
 <sub><b>Code holen</b>: <code>git clone https://github.com/FahadAlAlawi/Basalt-RTX40</code></sub></td>
 <td width="50%" valign="top"><a href="https://github.com/Indras-Mirror/Xolotl"><img src="assets/previews/1407738188.png" width="380" alt="Vorschau von Indras-Mirror/Xolotl"></a><br>
 <a href="https://github.com/Indras-Mirror/Xolotl"><b>Indras-Mirror/Xolotl</b></a><br>
-<kbd>🔥 Empfohlen von 8 Personen in 4 Communitys</kbd> <kbd>⭐ 648</kbd><br>
+<kbd>🔥 Empfohlen von 8 Personen in 4 Communitys</kbd> <kbd>⭐ 650</kbd><br>
 Führt große Mixture-of-Experts-Modelle auf einem PC aus, verteilt die Experten gestuft auf VRAM, RAM und NVMe und bietet OpenAI- und Anthropic-kompatible APIs.<br>
 <sub><b>Läuft auf</b>: Linux, Windows</sub><br>
 <sub><b>Hardware</b>: NVIDIA-GPU, x86_64; NVMe für Modelle empfohlen</sub><br>
 <sub><b>Code holen</b>: <code>git clone https://github.com/Indras-Mirror/Xolotl</code></sub></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="https://github.com/KurrynDev13/Basalt-Ada"><img src="assets/previews/1474406019.png" width="380" alt="Vorschau von KurrynDev13/Basalt-Ada"></a><br>
-<a href="https://github.com/KurrynDev13/Basalt-Ada"><b>KurrynDev13/Basalt-Ada</b></a><br>
-<kbd>🔥 Empfohlen von 7 Personen in 3 Communitys</kbd> <kbd>⭐ 975</kbd><br>
-Führt unterstützte Sprachmodelle lokal auf NVIDIA-GPUs der RTX 40-series aus und stellt OpenAI- und Anthropic-kompatible APIs bereit.<br>
-<sub><b>Läuft auf</b>: Linux, Windows</sub><br>
-<sub><b>Hardware</b>: NVIDIA-GPU der RTX 40-series (sm_89)</sub><br>
-<sub><b>Code holen</b>: <code>git clone https://github.com/KurrynDev13/Basalt-Ada</code></sub></td>
 <td width="50%" valign="top"><a href="https://github.com/nicejunjie/Strata-rdna3"><img src="assets/previews/1408268005.png" width="380" alt="Vorschau von nicejunjie/Strata-rdna3"></a><br>
 <a href="https://github.com/nicejunjie/Strata-rdna3"><b>nicejunjie/Strata-rdna3</b></a><br>
-<kbd>🔥 Empfohlen von 7 Personen in 2 Communitys</kbd> <kbd>⭐ 243</kbd><br>
+<kbd>🔥 Empfohlen von 7 Personen in 2 Communitys</kbd> <kbd>⭐ 244</kbd><br>
 Ein Fork der Inferenz-Engine Strata, optimiert für Qwen-Modelle auf einer oder zwei AMD-RDNA3-GPUs.<br>
 <sub><b>Läuft auf</b>: Linux</sub><br>
 <sub><b>Hardware</b>: AMD RX 7900 XTX (gfx1100), eine oder zwei Karten</sub><br>
 <sub><b>Code holen</b>: <code>git clone https://github.com/nicejunjie/Strata-rdna3</code></sub></td>
-</tr>
-<tr>
 <td width="50%" valign="top"><a href="https://github.com/beamivalice/sushi"><img src="assets/previews/1378426032.png" width="380" alt="Vorschau von beamivalice/sushi"></a><br>
 <a href="https://github.com/beamivalice/sushi"><b>beamivalice/sushi</b></a><br>
-<kbd>🔥 Empfohlen von 7 Personen in 5 Communitys</kbd> <kbd>⭐ 815</kbd><br>
+<kbd>🔥 Empfohlen von 7 Personen in 5 Communitys</kbd> <kbd>⭐ 827</kbd><br>
 Lokaler KI-Server, der niedrigbittig quantisierte STQ- und EXL3-Affine-Modelle mit einer Metal-Engine auf Apple Silicon ausführt.<br>
 <sub><b>Läuft auf</b>: macOS</sub><br>
 <sub><b>Hardware</b>: Apple Silicon M1+; Speicherbedarf je nach Modellpaket</sub><br>
 <sub><b>Installation</b>: <code>brew install beamivalice/tap/sushi</code></sub></td>
+</tr>
+<tr>
 <td width="50%" valign="top"><a href="https://github.com/jpezzulli/pennyroyal"><img src="assets/previews/1345516815.png" width="380" alt="Vorschau von jpezzulli/pennyroyal"></a><br>
 <a href="https://github.com/jpezzulli/pennyroyal"><b>jpezzulli/pennyroyal</b></a><br>
-<kbd>🔥 Empfohlen von 7 Personen in 3 Communitys</kbd> <kbd>⭐ 242</kbd><br>
+<kbd>🔥 Empfohlen von 7 Personen in 3 Communitys</kbd> <kbd>⭐ 241</kbd><br>
 Führt Qwen3.8 Flash-Next NVFP4 mit SGLang auf einer RTX PRO 6000 Blackwell aus, mit persistentem Caching von Konversationen.<br>
 <sub><b>Hardware</b>: NVIDIA RTX PRO 6000 Blackwell 96 GB (SM120)</sub><br>
 <sub><b>Code holen</b>: <code>git clone https://github.com/jpezzulli/pennyroyal</code></sub></td>
+<td width="50%" valign="top"><a href="https://github.com/achyudh/llama.cpp"><img src="assets/previews/1417816440.png" width="380" alt="Vorschau von achyudh/llama.cpp"></a><br>
+<a href="https://github.com/achyudh/llama.cpp"><b>achyudh/llama.cpp</b></a><br>
+<kbd>🔥 Empfohlen von 6 Personen in 2 Communitys</kbd> <kbd>⭐ 109</kbd><br>
+Ein llama.cpp-Fork mit KV-Cache-Streaming zwischen Host-RAM und GPU-VRAM sowie ROCm-Optimierungen für AMD RDNA 4.<br>
+<sub><b>Läuft auf</b>: Linux</sub><br>
+<sub><b>Hardware</b>: AMD-RDNA-4/ROCm-GPU, 16 GB+ VRAM, 32 GB+ RAM</sub><br>
+<sub><b>Code holen</b>: <code>git clone https://github.com/achyudh/llama.cpp</code></sub></td>
 </tr>
 </table>
 
@@ -205,7 +205,7 @@ Modelle auf eigener Hardware ausführen, quantisieren oder beschleunigen.
 <details>
 <summary>Schnellindex: 59 Tools</summary>
 
-[Niko1221/Strata](#t-1385946301) · [jesdga95/basalt](#t-1407972121) · [simplexai-labs/PolyStrata](#t-1407921380) · [incoai/splash](#t-1376380844) · [mw00/project-maya](#t-1407997858) · [ggml-org/llama.cpp](#t-612354784) · [stew675/llama-cpp-rdna-boosts](#t-1346702053) · [RaymondHuang210129/llama.cpp-adaptive-kv-streaming](#t-1345489063) · [iamwavecut/ninfer-all](#t-1340874555) · [Helldez/BigMoeOnEdge](#t-1296688895) · [freriadoc/Avalon](#t-1412420752) · [syv-ai/HyperQwen](#t-1334946608) · [nixcat-dev/adamant](#t-1442610998) · [noonghunna/club-3090](#t-1223428226) · [FahadAlAlawi/Basalt-RTX40](#t-1472433629) · [Indras-Mirror/Xolotl](#t-1407738188) · [gufo-org/gufo](#t-1331203700) · [KurrynDev13/Basalt-Ada](#t-1474406019) · [nicejunjie/Strata-rdna3](#t-1408268005) · [beamivalice/sushi](#t-1378426032) · [0xShug0/audio.cpp](#t-1278235302) · [jpezzulli/pennyroyal](#t-1345516815) · [achyudh/llama.cpp](#t-1417816440) · [peonist-ai/halogen-flash-server](#t-1347320778) · [paperniuk/splash](#t-1381062208) · [nace-ai/kapitsa](#t-1421473890) · [JakeATX/llamAmpere](#t-1360317755) · [MiaAI-Lab/DeepSeek-V4.1-Flash-1214-2x-DGX-Sparks](#t-1424672984) · [karpathy/nanochat](#t-1075431749) · [RustingStudio/RustingStrata](#t-1413067901) · [aikitoria/open-gpu-kernel-modules](#t-872549946) · [bpx03/QEngine](#t-1429373527) · [local-inference-lab/rtx6kpro](#t-1176907145) · [shootthesound/Fizgig](#t-1216463076) · [cjpais/Handy](#t-931888694) · [christopherowen/spark-ds41f](#t-1378140600) · [alesha-pro/maya-inkling-mini](#t-1466453544) · [Neroued/ninfer](#t-1281510950) · [ValerioDolci/capy-flash](#t-1385039515) · [dunkman/Basalt-Ampere](#t-1490575347) · [antirez/ds4](#t-1231148626) · [datalab-to/marker](#t-712111618) · [LostRuins/koboldcpp](#t-614637892) · [ikawrakow/ik_llama.cpp](#t-820758892) · [bsaleh03/ASCII-Condensed-prune-tools](#t-1357219967) · [DevDock-AI/Speedy](#t-1441928538) · [enwove/flyx](#t-1468507631) · [baidu/Unlimited-OCR](#t-1273138090) · [thewh1teagle/vibe](#t-740293013) · [PrismML-Eng/llama.cpp](#t-1166965963) · [davide-troiani/moeshift](#t-1428563923) · [L-Forster/open-jet](#t-1158840727) · [lyogavin/airllm](#t-652712035) · [NVIDIA/hyperflare-inference](#t-1427329124) · [gpillon/ignis](#t-1354134861) · [turboderp-org/exllamav3](#t-961394714) · [zellige-ai/basinkv](#t-1478613205) · [jmnargi/Strata-V100](#t-1392508725) · [unslothai/unsloth](#t-725205304)
+[Niko1221/Strata](#t-1385946301) · [jesdga95/basalt](#t-1407972121) · [simplexai-labs/PolyStrata](#t-1407921380) · [incoai/splash](#t-1376380844) · [mw00/MayaEngine](#t-1407997858) · [ggml-org/llama.cpp](#t-612354784) · [stew675/llama-cpp-rdna-boosts](#t-1346702053) · [RaymondHuang210129/llama.cpp-adaptive-kv-streaming](#t-1345489063) · [iamwavecut/ninfer-all](#t-1340874555) · [Helldez/BigMoeOnEdge](#t-1296688895) · [freriadoc/Avalon](#t-1412420752) · [syv-ai/HyperQwen](#t-1334946608) · [nixcat-dev/adamant](#t-1442610998) · [noonghunna/club-3090](#t-1223428226) · [FahadAlAlawi/Basalt-RTX40](#t-1472433629) · [Indras-Mirror/Xolotl](#t-1407738188) · [gufo-org/gufo](#t-1331203700) · [KurrynDev13/Basalt-Ada](#t-1474406019) · [nicejunjie/Strata-rdna3](#t-1408268005) · [beamivalice/sushi](#t-1378426032) · [0xShug0/audio.cpp](#t-1278235302) · [jpezzulli/pennyroyal](#t-1345516815) · [achyudh/llama.cpp](#t-1417816440) · [peonist-ai/halogen-flash-server](#t-1347320778) · [paperniuk/splash](#t-1381062208) · [nace-ai/kapitsa](#t-1421473890) · [JakeATX/llamAmpere](#t-1360317755) · [MiaAI-Lab/DeepSeek-V4.1-Flash-1214-2x-DGX-Sparks](#t-1424672984) · [karpathy/nanochat](#t-1075431749) · [RustingStudio/RustingStrata](#t-1413067901) · [aikitoria/open-gpu-kernel-modules](#t-872549946) · [bpx03/QEngine](#t-1429373527) · [local-inference-lab/rtx6kpro](#t-1176907145) · [shootthesound/Fizgig](#t-1216463076) · [cjpais/Handy](#t-931888694) · [christopherowen/spark-ds41f](#t-1378140600) · [alesha-pro/maya-inkling-mini](#t-1466453544) · [Neroued/ninfer](#t-1281510950) · [ValerioDolci/capy-flash](#t-1385039515) · [dunkman/Basalt-Ampere](#t-1490575347) · [antirez/ds4](#t-1231148626) · [datalab-to/marker](#t-712111618) · [LostRuins/koboldcpp](#t-614637892) · [ikawrakow/ik_llama.cpp](#t-820758892) · [bsaleh03/ASCII-Condensed-prune-tools](#t-1357219967) · [DevDock-AI/Speedy](#t-1441928538) · [enwove/flyx](#t-1468507631) · [baidu/Unlimited-OCR](#t-1273138090) · [thewh1teagle/vibe](#t-740293013) · [PrismML-Eng/llama.cpp](#t-1166965963) · [davide-troiani/moeshift](#t-1428563923) · [L-Forster/open-jet](#t-1158840727) · [lyogavin/airllm](#t-652712035) · [NVIDIA/hyperflare-inference](#t-1427329124) · [gpillon/ignis](#t-1354134861) · [turboderp-org/exllamav3](#t-961394714) · [zellige-ai/basinkv](#t-1478613205) · [jmnargi/Strata-V100](#t-1392508725) · [unslothai/unsloth](#t-725205304)
 
 </details>
 
@@ -213,7 +213,7 @@ Modelle auf eigener Hardware ausführen, quantisieren oder beschleunigen.
 <tr>
 <td width="240" valign="top"><a href="https://github.com/Niko1221/Strata"><img src="assets/previews/1385946301.png" width="220" alt="Vorschau von Niko1221/Strata"></a></td>
 <td valign="top"><a name="t-1385946301"></a><a href="https://github.com/Niko1221/Strata"><b>Niko1221/Strata</b></a><br>
-<sub>🔥 Empfohlen von 110 Personen in 15 Communitys · ⭐ 72.089 · 🕒 Letzter Push 2026-12-30 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+<sub>🔥 Empfohlen von 110 Personen in 15 Communitys · ⭐ 72.509 · 🕒 Letzter Push 2026-12-31 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
 Führt große KI-Modelle lokal über eine Desktop- oder Terminal-App aus, lagert Überlauf auf RAM oder SSD aus und bietet OpenAI- und Anthropic-kompatible APIs.<br>
 <sub><b>Für</b>: Alle, die große MoE-Modelle auf Consumer-GPUs oder Macs betreiben</sub><br>
 <sub><b>Läuft auf</b>: Windows, Linux, macOS</sub><br>
@@ -224,7 +224,7 @@ Führt große KI-Modelle lokal über eine Desktop- oder Terminal-App aus, lagert
 <tr>
 <td width="240" valign="top"><a href="https://github.com/jesdga95/basalt"><img src="assets/previews/1407972121.png" width="220" alt="Vorschau von jesdga95/basalt"></a></td>
 <td valign="top"><a name="t-1407972121"></a><a href="https://github.com/jesdga95/basalt"><b>jesdga95/basalt</b></a><br>
-<sub>🔥 Empfohlen von 35 Personen in 5 Communitys · ⭐ 11.264 · 🕒 Letzter Push 2026-12-31 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+<sub>🔥 Empfohlen von 35 Personen in 5 Communitys · ⭐ 11.464 · 🕒 Letzter Push 2027-01-01 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
 Lokale LLM-Inferenz-Engine für NVIDIA-Blackwell-GPUs, die überschüssige Mixture-of-Experts-Gewichte im System-RAM hält.<br>
 <sub><b>Für</b>: Alle, die große lokale Modelle auf NVIDIA-Blackwell-GPUs betreiben</sub><br>
 <sub><b>Läuft auf</b>: Linux, Windows</sub><br>
@@ -235,7 +235,7 @@ Lokale LLM-Inferenz-Engine für NVIDIA-Blackwell-GPUs, die überschüssige Mixtu
 <tr>
 <td width="240" valign="top"><a href="https://github.com/simplexai-labs/PolyStrata"><img src="assets/previews/1407921380.png" width="220" alt="Vorschau von simplexai-labs/PolyStrata"></a></td>
 <td valign="top"><a name="t-1407921380"></a><a href="https://github.com/simplexai-labs/PolyStrata"><b>simplexai-labs/PolyStrata</b></a><br>
-<sub>🔥 Empfohlen von 31 Personen in 9 Communitys · ⭐ 3.344 · 🕒 Letzter Push 2026-12-31 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+<sub>🔥 Empfohlen von 31 Personen in 9 Communitys · ⭐ 3.377 · 🕒 Letzter Push 2027-01-01 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
 Führt große Mixture-of-Experts-KI-Modelle lokal auf einem PC aus, für Chat, Programmierung, Apps und Coding-Agents.<br>
 <sub><b>Für</b>: Alle, die große MoE-Modelle auf Consumer-Grafikkarten betreiben</sub><br>
 <sub><b>Läuft auf</b>: Windows, Linux, macOS</sub><br>
@@ -246,7 +246,7 @@ Führt große Mixture-of-Experts-KI-Modelle lokal auf einem PC aus, für Chat, P
 <tr>
 <td width="240" valign="top"><a href="https://github.com/incoai/splash"><img src="assets/previews/1376380844.png" width="220" alt="Vorschau von incoai/splash"></a></td>
 <td valign="top"><a name="t-1376380844"></a><a href="https://github.com/incoai/splash"><b>incoai/splash</b></a><br>
-<sub>🔥 Empfohlen von 22 Personen in 11 Communitys · ⭐ 5.409 · 🕒 Letzter Push 2026-12-28 · ⚖️ Apache-2.0 (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+<sub>🔥 Empfohlen von 22 Personen in 11 Communitys · ⭐ 5.546 · 🕒 Letzter Push 2026-12-28 · ⚖️ Apache-2.0 (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
 Lokale Inferenz-Engine für Apple silicon, die auf einem einzelnen Mac Coding-Agents und OpenAI- oder Anthropic-kompatible Anwendungen bedient.<br>
 <sub><b>Für</b>: Mac-Nutzende, die lokale LLMs für Coding-Agents betreiben</sub><br>
 <sub><b>Läuft auf</b>: macOS</sub><br>
@@ -255,9 +255,9 @@ Lokale Inferenz-Engine für Apple silicon, die auf einem einzelnen Mac Coding-Ag
 <sub><b>Installation</b>: <code>brew install incoai/tap/splash</code></sub></td>
 </tr>
 <tr>
-<td width="240" valign="top"><a href="https://github.com/mw00/project-maya"><img src="assets/previews/1407997858.png" width="220" alt="Vorschau von mw00/project-maya"></a></td>
-<td valign="top"><a name="t-1407997858"></a><a href="https://github.com/mw00/project-maya"><b>mw00/project-maya</b></a><br>
-<sub>🔥 Empfohlen von 20 Personen in 3 Communitys · ⭐ 4.608 · 🕒 Letzter Push 2026-12-30 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+<td width="240" valign="top"><a href="https://github.com/mw00/MayaEngine"><img src="assets/previews/1407997858.png" width="220" alt="Vorschau von mw00/MayaEngine"></a></td>
+<td valign="top"><a name="t-1407997858"></a><a href="https://github.com/mw00/MayaEngine"><b>mw00/MayaEngine</b></a><br>
+<sub>🔥 Empfohlen von 20 Personen in 3 Communitys · ⭐ 4.624 · 🕒 Letzter Push 2026-12-31 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
 Führt große Mixture-of-Experts-Modelle lokal aus, indem es die Experten auf GPU, RAM und SSD verteilt, mit OpenAI- und Anthropic-kompatiblen APIs.<br>
 <sub><b>Für</b>: Alle, die große MoE-Modelle auf Consumer- oder Workstation-GPUs betreiben</sub><br>
 <sub><b>Läuft auf</b>: Windows, Linux</sub><br>
@@ -268,7 +268,7 @@ Führt große Mixture-of-Experts-Modelle lokal aus, indem es die Experten auf GP
 <tr>
 <td width="240" valign="top"><a href="https://github.com/ggml-org/llama.cpp"><img src="assets/previews/612354784.png" width="220" alt="Vorschau von ggml-org/llama.cpp"></a></td>
 <td valign="top"><a name="t-612354784"></a><a href="https://github.com/ggml-org/llama.cpp"><b>ggml-org/llama.cpp</b></a><br>
-<sub>🔥 Empfohlen von 20 Personen in 6 Communitys · ⭐ 141.351 · 🕒 Letzter Push 2026-12-31 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+<sub>🔥 Empfohlen von 20 Personen in 6 Communitys · ⭐ 141.458 · 🕒 Letzter Push 2027-01-01 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
 C/C++-Engine für die Inferenz von LLMs und multimodalen Modellen, lokal oder in der Cloud, mit OpenAI-kompatiblem Server.<br>
 <sub><b>Für</b>: Alle, die Sprachmodelle auf eigener Hardware oder eigenen Servern betreiben</sub><br>
 <sub><b>Läuft auf</b>: Windows, Android</sub><br>
@@ -277,7 +277,7 @@ C/C++-Engine für die Inferenz von LLMs und multimodalen Modellen, lokal oder in
 <tr>
 <td width="240" valign="top"><a href="https://github.com/stew675/llama-cpp-rdna-boosts"><img src="assets/previews/1346702053.png" width="220" alt="Vorschau von stew675/llama-cpp-rdna-boosts"></a></td>
 <td valign="top"><a name="t-1346702053"></a><a href="https://github.com/stew675/llama-cpp-rdna-boosts"><b>stew675/llama-cpp-rdna-boosts</b></a><br>
-<sub>🔥 Empfohlen von 18 Personen in 3 Communitys · ⭐ 647 · 🕒 Letzter Push 2026-12-31 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+<sub>🔥 Empfohlen von 18 Personen in 3 Communitys · ⭐ 649 · 🕒 Letzter Push 2027-01-01 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
 Eine Patch-Serie für llama.cpp, die die lokale Modellinferenz um AMD-RDNA-spezifische Performance-Optimierungen erweitert.<br>
 <sub><b>Für</b>: Alle, die llama.cpp auf AMD-RDNA-GPUs oder -APUs ausführen</sub><br>
 <sub><b>Hardware</b>: AMD RDNA3, RDNA3.5 oder RDNA4; RDNA2 nach Best Effort</sub><br>
@@ -298,7 +298,7 @@ Ein llama.cpp-Fork, der den vollständigen KV-Cache im System-RAM hält und ben�
 <tr>
 <td width="240" valign="top"><a href="https://github.com/iamwavecut/ninfer-all"><img src="assets/previews/1340874555.png" width="220" alt="Vorschau von iamwavecut/ninfer-all"></a></td>
 <td valign="top"><a name="t-1340874555"></a><a href="https://github.com/iamwavecut/ninfer-all"><b>iamwavecut/ninfer-all</b></a><br>
-<sub>🔥 Empfohlen von 11 Personen in 4 Communitys · ⭐ 751 · 🕒 Letzter Push 2026-12-31 · ⚖️ Apache-2.0 (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+<sub>🔥 Empfohlen von 11 Personen in 4 Communitys · ⭐ 764 · 🕒 Letzter Push 2027-01-01 · ⚖️ Apache-2.0 (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
 Eine Inferenz-Engine in C++/CUDA, die Sprachmodelle auf NVIDIA-GPUs ausführt und APIs von OpenAI, Anthropic und llama.cpp bereitstellt.<br>
 <sub><b>Für</b>: Alle, die lokale Sprachmodelle auf NVIDIA-GPUs betreiben</sub><br>
 <sub><b>Läuft auf</b>: Linux, Windows</sub><br>
@@ -309,7 +309,7 @@ Eine Inferenz-Engine in C++/CUDA, die Sprachmodelle auf NVIDIA-GPUs ausführt un
 <tr>
 <td width="240" valign="top"><a href="https://github.com/Helldez/BigMoeOnEdge"><img src="assets/previews/1296688895.png" width="220" alt="Vorschau von Helldez/BigMoeOnEdge"></a></td>
 <td valign="top"><a name="t-1296688895"></a><a href="https://github.com/Helldez/BigMoeOnEdge"><b>Helldez/BigMoeOnEdge</b></a><br>
-<sub>🔥 Empfohlen von 10 Personen in 4 Communitys · ⭐ 1.758 · 🕒 Letzter Push 2026-12-31 · ⚖️ Apache-2.0 (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+<sub>🔥 Empfohlen von 10 Personen in 4 Communitys · ⭐ 1.764 · 🕒 Letzter Push 2026-12-31 · ⚖️ Apache-2.0 (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
 Führt Mixture-of-Experts-Modelle aus, die größer als der Gerätespeicher sind, indem Experts aus dem Flash-Speicher gestreamt werden; baut auf llama.cpp auf.<br>
 <sub><b>Für</b>: Alle, die große MoE-Modelle auf Smartphones, Laptops oder GPUs mit wenig Speicher ausführen</sub><br>
 <sub><b>Läuft auf</b>: Android, iOS, macOS, Windows, Linux</sub><br>
@@ -320,7 +320,7 @@ Führt Mixture-of-Experts-Modelle aus, die größer als der Gerätespeicher sind
 <tr>
 <td width="240" valign="top"><a href="https://github.com/freriadoc/Avalon"><img src="assets/previews/1412420752.png" width="220" alt="Vorschau von freriadoc/Avalon"></a></td>
 <td valign="top"><a name="t-1412420752"></a><a href="https://github.com/freriadoc/Avalon"><b>freriadoc/Avalon</b></a><br>
-<sub>🔥 Empfohlen von 9 Personen in 4 Communitys · ⭐ 695 · 🕒 Letzter Push 2026-12-30 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+<sub>🔥 Empfohlen von 9 Personen in 4 Communitys · ⭐ 696 · 🕒 Letzter Push 2026-12-30 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
 Ein llama.cpp-Fork, der Qwen-MoE-Modelle auf einer einzelnen Consumer-GPU ausführt und die Experten im System-RAM hält.<br>
 <sub><b>Für</b>: Alle, die Qwen-MoE-Modelle auf einer einzelnen Consumer-GPU betreiben</sub><br>
 <sub><b>Läuft auf</b>: Linux, Windows</sub><br>
@@ -331,7 +331,7 @@ Ein llama.cpp-Fork, der Qwen-MoE-Modelle auf einer einzelnen Consumer-GPU ausfü
 <tr>
 <td width="240" valign="top"><a href="https://github.com/syv-ai/HyperQwen"><img src="assets/previews/1334946608.png" width="220" alt="Vorschau von syv-ai/HyperQwen"></a></td>
 <td valign="top"><a name="t-1334946608"></a><a href="https://github.com/syv-ai/HyperQwen"><b>syv-ai/HyperQwen</b></a><br>
-<sub>🔥 Empfohlen von 9 Personen in 4 Communitys · ⭐ 2.906 · 🕒 Letzter Push 2026-12-14 · ⚖️ Apache-2.0 (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+<sub>🔥 Empfohlen von 9 Personen in 4 Communitys · ⭐ 2.907 · 🕒 Letzter Push 2026-12-14 · ⚖️ Apache-2.0 (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
 Stellt Qwen-Modelle auf Consumer-GPUs von NVIDIA über ein gepatchtes vLLM und konvertierte Checkpoints hinter einer OpenAI-kompatiblen API bereit.<br>
 <sub><b>Für</b>: Alle, die Qwen-Modelle lokal auf NVIDIA-GPUs mit 24 GB betreiben</sub><br>
 <sub><b>Läuft auf</b>: Linux, Windows</sub><br>
@@ -342,7 +342,7 @@ Stellt Qwen-Modelle auf Consumer-GPUs von NVIDIA über ein gepatchtes vLLM und k
 <tr>
 <td width="240" valign="top"><a href="https://github.com/nixcat-dev/adamant"><img src="assets/previews/1442610998.png" width="220" alt="Vorschau von nixcat-dev/adamant"></a></td>
 <td valign="top"><a name="t-1442610998"></a><a href="https://github.com/nixcat-dev/adamant"><b>nixcat-dev/adamant</b></a><br>
-<sub>🔥 Empfohlen von 9 Personen in 2 Communitys · ⭐ 197 · 🕒 Letzter Push 2026-11-11 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+<sub>🔥 Empfohlen von 9 Personen in 2 Communitys · ⭐ 196 · 🕒 Letzter Push 2026-11-11 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
 Führt das MoE-Modell Qwen3.8-Flash-Next auf GPUs der Serien RTX 40/30 aus, lagert Experten in den System-RAM aus und stellt OpenAI- und Anthropic-kompatible APIs bereit.<br>
 <sub><b>Für</b>: Personen mit RTX-40/30-Karten, die Qwen3.8-Flash-Next lokal betreiben</sub><br>
 <sub><b>Läuft auf</b>: Linux, Windows</sub><br>
@@ -353,7 +353,7 @@ Führt das MoE-Modell Qwen3.8-Flash-Next auf GPUs der Serien RTX 40/30 aus, lage
 <tr>
 <td width="240" valign="top"><a href="https://github.com/noonghunna/club-3090"><img src="assets/previews/1223428226.png" width="220" alt="Vorschau von noonghunna/club-3090"></a></td>
 <td valign="top"><a name="t-1223428226"></a><a href="https://github.com/noonghunna/club-3090"><b>noonghunna/club-3090</b></a><br>
-<sub>🔥 Empfohlen von 9 Personen in 2 Communitys · ⭐ 2.578 · 🕒 Letzter Push 2026-12-30 · ⚖️ Apache-2.0 (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+<sub>🔥 Empfohlen von 9 Personen in 2 Communitys · ⭐ 2.582 · 🕒 Letzter Push 2026-12-31 · ⚖️ Apache-2.0 (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
 Stellt Docker Compose Konfigurationen, Patches und Messergebnisse bereit, um LLMs lokal auf RTX 3090 und anderen NVIDIA-GPUs bereitzustellen.<br>
 <sub><b>Für</b>: Alle, die lokale LLMs auf einer oder mehreren RTX 3090 betreiben</sub><br>
 <sub><b>Läuft auf</b>: Linux, Windows</sub><br>
@@ -364,7 +364,7 @@ Stellt Docker Compose Konfigurationen, Patches und Messergebnisse bereit, um LLM
 <tr>
 <td width="240" valign="top"><a href="https://github.com/FahadAlAlawi/Basalt-RTX40"><img src="assets/previews/1472433629.png" width="220" alt="Vorschau von FahadAlAlawi/Basalt-RTX40"></a></td>
 <td valign="top"><a name="t-1472433629"></a><a href="https://github.com/FahadAlAlawi/Basalt-RTX40"><b>FahadAlAlawi/Basalt-RTX40</b></a><br>
-<sub>🔥 Empfohlen von 8 Personen in 3 Communitys · ⭐ 292 · 🕒 Letzter Push 2026-12-31 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+<sub>🔥 Empfohlen von 8 Personen in 3 Communitys · ⭐ 309 · 🕒 Letzter Push 2026-12-31 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
 Führt lokale LLMs auf NVIDIA-GPUs der RTX 40-Series aus und stellt OpenAI-kompatible und Anthropic-kompatible APIs bereit.<br>
 <sub><b>Für</b>: Alle, die lokale LLMs auf RTX 40-Series oder anderen Ada-GPUs betreiben</sub><br>
 <sub><b>Läuft auf</b>: Windows, Linux</sub><br>
@@ -375,7 +375,7 @@ Führt lokale LLMs auf NVIDIA-GPUs der RTX 40-Series aus und stellt OpenAI-kompa
 <tr>
 <td width="240" valign="top"><a href="https://github.com/Indras-Mirror/Xolotl"><img src="assets/previews/1407738188.png" width="220" alt="Vorschau von Indras-Mirror/Xolotl"></a></td>
 <td valign="top"><a name="t-1407738188"></a><a href="https://github.com/Indras-Mirror/Xolotl"><b>Indras-Mirror/Xolotl</b></a><br>
-<sub>🔥 Empfohlen von 8 Personen in 4 Communitys · ⭐ 648 · 🕒 Letzter Push 2026-12-30 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+<sub>🔥 Empfohlen von 8 Personen in 4 Communitys · ⭐ 650 · 🕒 Letzter Push 2027-01-01 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
 Führt große Mixture-of-Experts-Modelle auf einem PC aus, verteilt die Experten gestuft auf VRAM, RAM und NVMe und bietet OpenAI- und Anthropic-kompatible APIs.<br>
 <sub><b>Für</b>: Alle, die große MoE-Modelle auf einem Gaming-PC mit NVIDIA-GPUs betreiben</sub><br>
 <sub><b>Läuft auf</b>: Linux, Windows</sub><br>
@@ -386,7 +386,7 @@ Führt große Mixture-of-Experts-Modelle auf einem PC aus, verteilt die Experten
 <tr>
 <td width="240" valign="top"><a href="https://github.com/gufo-org/gufo"><img src="assets/previews/1331203700.png" width="220" alt="Vorschau von gufo-org/gufo"></a></td>
 <td valign="top"><a name="t-1331203700"></a><a href="https://github.com/gufo-org/gufo"><b>gufo-org/gufo</b></a><br>
-<sub>🔥 Empfohlen von 7 Personen in 3 Communitys · ⭐ 1.902 · 🕒 Letzter Push 2026-12-31 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+<sub>🔥 Empfohlen von 7 Personen in 3 Communitys · ⭐ 1.924 · 🕒 Letzter Push 2026-12-31 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
 Inferenz-Engine für AMD Ryzen AI Rechner, die Sprach-, Speech-, Bild-, Video- und Musikmodelle über OpenAI-kompatible APIs bereitstellt.<br>
 <sub><b>Für</b>: Alle, die lokale Modelle auf AMD Ryzen AI Rechnern mit Unified Memory ausführen</sub><br>
 <sub><b>Läuft auf</b>: Linux, Windows</sub><br>
@@ -397,7 +397,7 @@ Inferenz-Engine für AMD Ryzen AI Rechner, die Sprach-, Speech-, Bild-, Video- u
 <tr>
 <td width="240" valign="top"><a href="https://github.com/KurrynDev13/Basalt-Ada"><img src="assets/previews/1474406019.png" width="220" alt="Vorschau von KurrynDev13/Basalt-Ada"></a></td>
 <td valign="top"><a name="t-1474406019"></a><a href="https://github.com/KurrynDev13/Basalt-Ada"><b>KurrynDev13/Basalt-Ada</b></a><br>
-<sub>🔥 Empfohlen von 7 Personen in 3 Communitys · ⭐ 975 · 🕒 Letzter Push 2026-12-30 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+<sub>🔥 Empfohlen von 7 Personen in 3 Communitys · ⭐ 1.018 · 🕒 Letzter Push 2026-12-31 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
 Führt unterstützte Sprachmodelle lokal auf NVIDIA-GPUs der RTX 40-series aus und stellt OpenAI- und Anthropic-kompatible APIs bereit.<br>
 <sub><b>Für</b>: Alle, die lokale MoE-Modelle auf GPUs der RTX 40-series betreiben</sub><br>
 <sub><b>Läuft auf</b>: Linux, Windows</sub><br>
@@ -408,7 +408,7 @@ Führt unterstützte Sprachmodelle lokal auf NVIDIA-GPUs der RTX 40-series aus u
 <tr>
 <td width="240" valign="top"><a href="https://github.com/nicejunjie/Strata-rdna3"><img src="assets/previews/1408268005.png" width="220" alt="Vorschau von nicejunjie/Strata-rdna3"></a></td>
 <td valign="top"><a name="t-1408268005"></a><a href="https://github.com/nicejunjie/Strata-rdna3"><b>nicejunjie/Strata-rdna3</b></a><br>
-<sub>🔥 Empfohlen von 7 Personen in 2 Communitys · ⭐ 243 · 🕒 Letzter Push 2026-12-29 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+<sub>🔥 Empfohlen von 7 Personen in 2 Communitys · ⭐ 244 · 🕒 Letzter Push 2027-01-01 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
 Ein Fork der Inferenz-Engine Strata, optimiert für Qwen-Modelle auf einer oder zwei AMD-RDNA3-GPUs.<br>
 <sub><b>Für</b>: Alle, die Qwen-Modelle lokal auf einer oder zwei RX 7900 XTX betreiben</sub><br>
 <sub><b>Läuft auf</b>: Linux</sub><br>
@@ -419,7 +419,7 @@ Ein Fork der Inferenz-Engine Strata, optimiert für Qwen-Modelle auf einer oder 
 <tr>
 <td width="240" valign="top"><a href="https://github.com/beamivalice/sushi"><img src="assets/previews/1378426032.png" width="220" alt="Vorschau von beamivalice/sushi"></a></td>
 <td valign="top"><a name="t-1378426032"></a><a href="https://github.com/beamivalice/sushi"><b>beamivalice/sushi</b></a><br>
-<sub>🔥 Empfohlen von 7 Personen in 5 Communitys · ⭐ 815 · 🕒 Letzter Push 2026-12-31 · ⚖️ Eigene Lizenz (vor kommerzieller Nutzung Bedingungen lesen)</sub><br>
+<sub>🔥 Empfohlen von 7 Personen in 5 Communitys · ⭐ 827 · 🕒 Letzter Push 2026-12-31 · ⚖️ Eigene Lizenz (vor kommerzieller Nutzung Bedingungen lesen)</sub><br>
 Lokaler KI-Server, der niedrigbittig quantisierte STQ- und EXL3-Affine-Modelle mit einer Metal-Engine auf Apple Silicon ausführt.<br>
 <sub><b>Für</b>: Mac-Nutzende, die große quantisierte LLMs lokal betreiben</sub><br>
 <sub><b>Läuft auf</b>: macOS</sub><br>
@@ -430,7 +430,7 @@ Lokaler KI-Server, der niedrigbittig quantisierte STQ- und EXL3-Affine-Modelle m
 <tr>
 <td width="240" valign="top"><a href="https://github.com/0xShug0/audio.cpp"><img src="assets/previews/1278235302.png" width="220" alt="Vorschau von 0xShug0/audio.cpp"></a></td>
 <td valign="top"><a name="t-1278235302"></a><a href="https://github.com/0xShug0/audio.cpp"><b>0xShug0/audio.cpp</b></a><br>
-<sub>🔥 Empfohlen von 7 Personen in 4 Communitys · ⭐ 5.244 · 🕒 Letzter Push 2026-12-30 · ⚖️ Eigene Lizenz (vor kommerzieller Nutzung Bedingungen lesen)</sub><br>
+<sub>🔥 Empfohlen von 7 Personen in 4 Communitys · ⭐ 5.262 · 🕒 Letzter Push 2026-12-31 · ⚖️ Eigene Lizenz (vor kommerzieller Nutzung Bedingungen lesen)</sub><br>
 Auf ggml aufbauendes C++-Inferenz-Framework, das Audiomodelle lokal ausführt, darunter Sprachsynthese, Spracherkennung und Musikgenerierung.<br>
 <sub><b>Für</b>: Alle, die Audiomodelle lokal ohne Python-Umgebungen ausführen</sub><br>
 <sub><b>Läuft auf</b>: Windows, Linux, macOS, Web</sub><br>
@@ -440,7 +440,7 @@ Auf ggml aufbauendes C++-Inferenz-Framework, das Audiomodelle lokal ausführt, d
 <tr>
 <td width="240" valign="top"><a href="https://github.com/jpezzulli/pennyroyal"><img src="assets/previews/1345516815.png" width="220" alt="Vorschau von jpezzulli/pennyroyal"></a></td>
 <td valign="top"><a name="t-1345516815"></a><a href="https://github.com/jpezzulli/pennyroyal"><b>jpezzulli/pennyroyal</b></a><br>
-<sub>🔥 Empfohlen von 7 Personen in 3 Communitys · ⭐ 242 · 🕒 Letzter Push 2026-12-30 · ⚖️ Apache-2.0 (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+<sub>🔥 Empfohlen von 7 Personen in 3 Communitys · ⭐ 241 · 🕒 Letzter Push 2027-01-01 · ⚖️ Apache-2.0 (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
 Führt Qwen3.8 Flash-Next NVFP4 mit SGLang auf einer RTX PRO 6000 Blackwell aus, mit persistentem Caching von Konversationen.<br>
 <sub><b>Für</b>: Besitzende einer RTX PRO 6000, die Coding-Agents mit langem Kontext lokal betreiben</sub><br>
 <sub><b>Hardware</b>: NVIDIA RTX PRO 6000 Blackwell 96 GB (SM120)</sub><br>
@@ -461,7 +461,7 @@ Ein llama.cpp-Fork mit KV-Cache-Streaming zwischen Host-RAM und GPU-VRAM sowie R
 <tr>
 <td width="240" valign="top"><a href="https://github.com/peonist-ai/halogen-flash-server"><img src="assets/previews/1347320778.png" width="220" alt="Vorschau von peonist-ai/halogen-flash-server"></a></td>
 <td valign="top"><a name="t-1347320778"></a><a href="https://github.com/peonist-ai/halogen-flash-server"><b>peonist-ai/halogen-flash-server</b></a><br>
-<sub>🔥 Empfohlen von 6 Personen in 4 Communitys · ⭐ 1.712 · 🕒 Letzter Push 2026-12-31 · ⚖️ Eigene Lizenz (vor kommerzieller Nutzung Bedingungen lesen)</sub><br>
+<sub>🔥 Empfohlen von 6 Personen in 4 Communitys · ⭐ 1.717 · 🕒 Letzter Push 2026-12-31 · ⚖️ Eigene Lizenz (vor kommerzieller Nutzung Bedingungen lesen)</sub><br>
 Inferenzserver, der Qwen-Modelle auf AMD Strix Halo ausführt und OpenAI- und Anthropic-kompatible APIs bereitstellt.<br>
 <sub><b>Für</b>: Besitzende von AMD Strix Halo, die lokale Modelle für Coding-Agents betreiben</sub><br>
 <sub><b>Hardware</b>: AMD Strix Halo; gemessen auf Ryzen AI Max+ 395, 128 GB</sub><br>
@@ -471,7 +471,7 @@ Inferenzserver, der Qwen-Modelle auf AMD Strix Halo ausführt und OpenAI- und An
 <tr>
 <td width="240" valign="top"><a href="https://github.com/paperniuk/splash"><img src="assets/previews/1381062208.png" width="220" alt="Vorschau von paperniuk/splash"></a></td>
 <td valign="top"><a name="t-1381062208"></a><a href="https://github.com/paperniuk/splash"><b>paperniuk/splash</b></a><br>
-<sub>🔥 Empfohlen von 6 Personen in 3 Communitys · ⭐ 635 · 🕒 Letzter Push 2026-12-29 · ⚖️ Apache-2.0 (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+<sub>🔥 Empfohlen von 6 Personen in 3 Communitys · ⭐ 652 · 🕒 Letzter Push 2026-12-31 · ⚖️ Apache-2.0 (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
 Inoffizielle Portierung von Incos Inferenz-Engine Splash, die auf M1/M2-Macs lokale Modelle für Agents und API-Clients bereitstellt.<br>
 <sub><b>Für</b>: Besitzer von M1- oder M2-Macs, die lokale Modelle für Coding-Agents betreiben</sub><br>
 <sub><b>Läuft auf</b>: macOS</sub><br>
@@ -482,7 +482,7 @@ Inoffizielle Portierung von Incos Inferenz-Engine Splash, die auf M1/M2-Macs lok
 <tr>
 <td width="240" valign="top"><a href="https://github.com/nace-ai/kapitsa"><img src="assets/previews/1421473890.png" width="220" alt="Vorschau von nace-ai/kapitsa"></a></td>
 <td valign="top"><a name="t-1421473890"></a><a href="https://github.com/nace-ai/kapitsa"><b>nace-ai/kapitsa</b></a><br>
-<sub>🔥 Empfohlen von 6 Personen in 4 Communitys · ⭐ 1.097 · 🕒 Letzter Push 2026-12-22 · ⚖️ Apache-2.0 (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+<sub>🔥 Empfohlen von 6 Personen in 4 Communitys · ⭐ 1.098 · 🕒 Letzter Push 2026-12-22 · ⚖️ Apache-2.0 (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
 Eine Inferenz-Engine für Apple silicon, die lokale Modelle für Coding-Agents ausführt und OpenAI- und Anthropic-APIs bereitstellt.<br>
 <sub><b>Für</b>: Mac-Nutzende, die lokale Modelle für Coding-Agents betreiben</sub><br>
 <sub><b>Läuft auf</b>: macOS</sub><br>
@@ -493,7 +493,7 @@ Eine Inferenz-Engine für Apple silicon, die lokale Modelle für Coding-Agents a
 <tr>
 <td width="240" valign="top"><a href="https://github.com/JakeATX/llamAmpere"><img src="assets/previews/1360317755.png" width="220" alt="Vorschau von JakeATX/llamAmpere"></a></td>
 <td valign="top"><a name="t-1360317755"></a><a href="https://github.com/JakeATX/llamAmpere"><b>JakeATX/llamAmpere</b></a><br>
-<sub>🔥 Empfohlen von 5 Personen in 2 Communitys · ⭐ 719 · 🕒 Letzter Push 2026-12-31 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+<sub>🔥 Empfohlen von 5 Personen in 2 Communitys · ⭐ 729 · 🕒 Letzter Push 2026-12-31 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
 Ein für NVIDIA-GPUs der RTX-30-Serie optimierter llama.cpp-Fork mit eigenen CUDA-Kernels und 4-Bit-KV-Cache.<br>
 <sub><b>Für</b>: Alle, die lokale LLMs auf NVIDIA-GPUs der RTX-30-Serie betreiben</sub><br>
 <sub><b>Läuft auf</b>: Linux, Windows</sub><br>
@@ -504,7 +504,7 @@ Ein für NVIDIA-GPUs der RTX-30-Serie optimierter llama.cpp-Fork mit eigenen CUD
 <tr>
 <td width="240" valign="top"><a href="https://github.com/MiaAI-Lab/DeepSeek-V4.1-Flash-1214-2x-DGX-Sparks"><img src="assets/previews/1424672984.png" width="220" alt="Vorschau von MiaAI-Lab/DeepSeek-V4.1-Flash-1214-2x-DGX-Sparks"></a></td>
 <td valign="top"><a name="t-1424672984"></a><a href="https://github.com/MiaAI-Lab/DeepSeek-V4.1-Flash-1214-2x-DGX-Sparks"><b>MiaAI-Lab/DeepSeek-V4.1-Flash-1214-2x-DGX-Sparks</b></a><br>
-<sub>🔥 Empfohlen von 5 Personen in 2 Communitys · ⭐ 831 · 🕒 Letzter Push 2026-12-29 · ⚖️ Apache-2.0 (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+<sub>🔥 Empfohlen von 5 Personen in 2 Communitys · ⭐ 835 · 🕒 Letzter Push 2026-12-31 · ⚖️ Apache-2.0 (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
 Stellt DeepSeek-V4.1-Flash auf zwei DGX Sparks über OpenAI-kompatible und Anthropic-Messages-APIs mit gepatchtem TensorFold bereit.<br>
 <sub><b>Für</b>: Besitzer zweier DGX Sparks, die DeepSeek-V4.1-Flash lokal betreiben wollen</sub><br>
 <sub><b>Hardware</b>: Zwei NVIDIA DGX Sparks mit je 128 GB</sub><br>
@@ -514,7 +514,7 @@ Stellt DeepSeek-V4.1-Flash auf zwei DGX Sparks über OpenAI-kompatible und Anthr
 <tr>
 <td width="240" valign="top"><a href="https://github.com/karpathy/nanochat"><img src="assets/previews/1075431749.png" width="220" alt="Vorschau von karpathy/nanochat"></a></td>
 <td valign="top"><a name="t-1075431749"></a><a href="https://github.com/karpathy/nanochat"><b>karpathy/nanochat</b></a><br>
-<sub>🔥 Empfohlen von 5 Personen in 3 Communitys · ⭐ 61.691 · 🕒 Letzter Push 2026-09-07 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+<sub>🔥 Empfohlen von 5 Personen in 3 Communitys · ⭐ 61.714 · 🕒 Letzter Push 2026-09-07 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
 Trainiert kleine LLMs von Grund auf, einschließlich Tokenisierung, Pretraining, Finetuning, Evaluation und Inferenz mit einer Chat-CLI.<br>
 <sub><b>Für</b>: Forschende und Lernende, die eigene kleine LLMs trainieren</sub><br>
 <sub><b>Läuft auf</b>: macOS</sub><br>
@@ -525,7 +525,7 @@ Trainiert kleine LLMs von Grund auf, einschließlich Tokenisierung, Pretraining,
 <tr>
 <td width="240" valign="top"><a href="https://github.com/RustingStudio/RustingStrata"><img src="assets/previews/1413067901.png" width="220" alt="Vorschau von RustingStudio/RustingStrata"></a></td>
 <td valign="top"><a name="t-1413067901"></a><a href="https://github.com/RustingStudio/RustingStrata"><b>RustingStudio/RustingStrata</b></a><br>
-<sub>🔥 Empfohlen von 5 Personen in 3 Communitys · ⭐ 1.365 · 🕒 Letzter Push 2026-12-30 · ⚖️ Eigene Lizenz (vor kommerzieller Nutzung Bedingungen lesen)</sub><br>
+<sub>🔥 Empfohlen von 5 Personen in 3 Communitys · ⭐ 1.370 · 🕒 Letzter Push 2026-12-31 · ⚖️ Eigene Lizenz (vor kommerzieller Nutzung Bedingungen lesen)</sub><br>
 Eine reine Rust-Inferenz-Engine für GGUF-Modelle, die MoE-Experten, die nicht in den VRAM passen, parallel zur GPU auf der CPU ausführt.<br>
 <sub><b>Für</b>: Alle, die MoE-Modelle betreiben, die größer als der VRAM ihrer GPU sind</sub><br>
 <sub><b>Läuft auf</b>: Windows, Linux</sub><br>
@@ -536,7 +536,7 @@ Eine reine Rust-Inferenz-Engine für GGUF-Modelle, die MoE-Experten, die nicht i
 <tr>
 <td width="240" valign="top"><a href="https://github.com/aikitoria/open-gpu-kernel-modules"><img src="assets/previews/872549946.png" width="220" alt="Vorschau von aikitoria/open-gpu-kernel-modules"></a></td>
 <td valign="top"><a name="t-872549946"></a><a href="https://github.com/aikitoria/open-gpu-kernel-modules"><b>aikitoria/open-gpu-kernel-modules</b></a><br>
-<sub>🔥 Empfohlen von 5 Personen in 3 Communitys · ⭐ 812 · 🕒 Letzter Push 2026-12-05 · ⚖️ Eigene Lizenz (vor kommerzieller Nutzung Bedingungen lesen)</sub><br>
+<sub>🔥 Empfohlen von 5 Personen in 3 Communitys · ⭐ 814 · 🕒 Letzter Push 2026-12-05 · ⚖️ Eigene Lizenz (vor kommerzieller Nutzung Bedingungen lesen)</sub><br>
 Gepatchte NVIDIA-Kernelmodule für Linux, die auf RTX 30, 40 und 50 GPU-zu-GPU-Transfers über PCIe BAR1 oder NVLink ermöglichen.<br>
 <sub><b>Für</b>: Alle, die mehrere NVIDIA-Consumer-GPUs unter Linux betreiben</sub><br>
 <sub><b>Läuft auf</b>: Linux</sub><br>
@@ -547,7 +547,7 @@ Gepatchte NVIDIA-Kernelmodule für Linux, die auf RTX 30, 40 und 50 GPU-zu-GPU-T
 <tr>
 <td width="240" valign="top"><a href="https://github.com/bpx03/QEngine"><img src="assets/previews/1429373527.png" width="220" alt="Vorschau von bpx03/QEngine"></a></td>
 <td valign="top"><a name="t-1429373527"></a><a href="https://github.com/bpx03/QEngine"><b>bpx03/QEngine</b></a><br>
-<sub>🔥 Empfohlen von 5 Personen in 3 Communitys · ⭐ 520 · 🕒 Letzter Push 2026-12-29 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+<sub>🔥 Empfohlen von 5 Personen in 3 Communitys · ⭐ 545 · 🕒 Letzter Push 2026-12-29 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
 Inferenzserver, der bestimmte große Sprachmodelle auf NVIDIA-RTX-GPUs ausführt, mit OpenAI- und Anthropic-kompatiblen APIs.<br>
 <sub><b>Für</b>: Alle, die lokale LLMs auf NVIDIA-RTX-Consumer-Karten betreiben</sub><br>
 <sub><b>Läuft auf</b>: Linux, Windows</sub><br>
@@ -558,7 +558,7 @@ Inferenzserver, der bestimmte große Sprachmodelle auf NVIDIA-RTX-GPUs ausführt
 <tr>
 <td width="240" valign="top"><a href="https://github.com/local-inference-lab/rtx6kpro"><img src="assets/previews/1176907145.png" width="220" alt="Vorschau von local-inference-lab/rtx6kpro"></a></td>
 <td valign="top"><a name="t-1176907145"></a><a href="https://github.com/local-inference-lab/rtx6kpro"><b>local-inference-lab/rtx6kpro</b></a><br>
-<sub>🔥 Empfohlen von 5 Personen in 2 Communitys · ⭐ 1.268 · 🕒 Letzter Push 2026-12-30 · ⚖️ Keine Lizenz angegeben (vor der Nutzung beim Autor nachfragen)</sub><br>
+<sub>🔥 Empfohlen von 5 Personen in 2 Communitys · ⭐ 1.268 · 🕒 Letzter Push 2026-12-31 · ⚖️ Keine Lizenz angegeben (vor der Nutzung beim Autor nachfragen)</sub><br>
 Ein Wiki mit Docker-Builds, Runbooks für vLLM und SGLang sowie Benchmark-Tabellen zum Betrieb großer LLMs auf RTX PRO 6000 GPUs.<br>
 <sub><b>Für</b>: Alle, die große LLMs auf RTX PRO 6000 Blackwell GPUs bereitstellen</sub><br>
 <sub><b>Hardware</b>: RTX PRO 6000 Blackwell (96 GB), PCIe-Multi-GPU</sub><br>
@@ -568,7 +568,7 @@ Ein Wiki mit Docker-Builds, Runbooks für vLLM und SGLang sowie Benchmark-Tabell
 <tr>
 <td width="240" valign="top"><a href="https://github.com/shootthesound/Fizgig"><img src="assets/previews/1216463076.png" width="220" alt="Vorschau von shootthesound/Fizgig"></a></td>
 <td valign="top"><a name="t-1216463076"></a><a href="https://github.com/shootthesound/Fizgig"><b>shootthesound/Fizgig</b></a><br>
-<sub>🔥 Empfohlen von 5 Personen in 1 Community · ⭐ 931 · 🕒 Letzter Push 2026-12-31 · ⚖️ Apache-2.0 (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+<sub>🔥 Empfohlen von 5 Personen in 1 Community · ⭐ 935 · 🕒 Letzter Push 2027-01-01 · ⚖️ Apache-2.0 (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
 Trainiert, finetunt, repariert und extrahiert LoRAs für Modelle zur Bild-, Video- und Musikgenerierung.<br>
 <sub><b>Für</b>: Alle, die LoRAs für Bild- und Videomodelle auf Consumer-GPUs trainieren</sub><br>
 <sub><b>Läuft auf</b>: Windows, Linux</sub><br>
@@ -579,7 +579,7 @@ Trainiert, finetunt, repariert und extrahiert LoRAs für Modelle zur Bild-, Vide
 <tr>
 <td width="240" valign="top"><a href="https://github.com/cjpais/Handy"><img src="assets/previews/931888694.png" width="220" alt="Vorschau von cjpais/Handy"></a></td>
 <td valign="top"><a name="t-931888694"></a><a href="https://github.com/cjpais/Handy"><b>cjpais/Handy</b></a><br>
-<sub>🔥 Empfohlen von 5 Personen in 5 Communitys · ⭐ 44.405 · 🕒 Letzter Push 2026-12-22 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+<sub>🔥 Empfohlen von 5 Personen in 5 Communitys · ⭐ 44.478 · 🕒 Letzter Push 2026-12-22 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
 Desktop-App, die Sprache lokal mit Whisper- oder Parakeet-Modellen transkribiert und den Text in beliebige Textfelder einfügt.<br>
 <sub><b>Für</b>: Alle, die am Desktop-Rechner offline und privat diktieren möchten</sub><br>
 <sub><b>Läuft auf</b>: macOS, Windows, Linux</sub><br>
@@ -589,7 +589,7 @@ Desktop-App, die Sprache lokal mit Whisper- oder Parakeet-Modellen transkribiert
 <tr>
 <td width="240" valign="top"><a href="https://github.com/christopherowen/spark-ds41f"><img src="assets/previews/1378140600.png" width="220" alt="Vorschau von christopherowen/spark-ds41f"></a></td>
 <td valign="top"><a name="t-1378140600"></a><a href="https://github.com/christopherowen/spark-ds41f"><b>christopherowen/spark-ds41f</b></a><br>
-<sub>🔥 Empfohlen von 5 Personen in 5 Communitys · ⭐ 508 · 🕒 Letzter Push 2026-12-30 · ⚖️ Apache-2.0 (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+<sub>🔥 Empfohlen von 5 Personen in 5 Communitys · ⭐ 511 · 🕒 Letzter Push 2027-01-01 · ⚖️ Apache-2.0 (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
 Deployt, optimiert und benchmarkt DeepSeek V4.1 Flash mit Docker und vLLM auf einem bis acht DGX Sparks.<br>
 <sub><b>Für</b>: Besitzer von DGX Sparks, die DeepSeek V4.1 Flash auf einem oder mehreren Knoten betreiben</sub><br>
 <sub><b>Läuft auf</b>: Linux</sub><br>
@@ -600,7 +600,7 @@ Deployt, optimiert und benchmarkt DeepSeek V4.1 Flash mit Docker und vLLM auf ei
 <tr>
 <td width="240" valign="top"><a href="https://github.com/alesha-pro/maya-inkling-mini"><img src="assets/previews/1466453544.png" width="220" alt="Vorschau von alesha-pro/maya-inkling-mini"></a></td>
 <td valign="top"><a name="t-1466453544"></a><a href="https://github.com/alesha-pro/maya-inkling-mini"><b>alesha-pro/maya-inkling-mini</b></a><br>
-<sub>🔥 Empfohlen von 5 Personen in 2 Communitys · ⭐ 237 · 🕒 Letzter Push 2026-11-29 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+<sub>🔥 Empfohlen von 5 Personen in 2 Communitys · ⭐ 239 · 🕒 Letzter Push 2026-11-29 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
 Eine Inferenz-Engine, die das Modell Inkling 2 Mini auf lokalen GPUs ausführt und OpenAI- und Anthropic-kompatible APIs bereitstellt.<br>
 <sub><b>Für</b>: Personen, die Inkling 2 Mini lokal auf einer einzelnen Consumer-GPU betreiben</sub><br>
 <sub><b>Läuft auf</b>: Linux, Windows</sub><br>
@@ -611,7 +611,7 @@ Eine Inferenz-Engine, die das Modell Inkling 2 Mini auf lokalen GPUs ausführt u
 <tr>
 <td width="240" valign="top"><a href="https://github.com/Neroued/ninfer"><img src="assets/previews/1281510950.png" width="220" alt="Vorschau von Neroued/ninfer"></a></td>
 <td valign="top"><a name="t-1281510950"></a><a href="https://github.com/Neroued/ninfer"><b>Neroued/ninfer</b></a><br>
-<sub>🔥 Empfohlen von 5 Personen in 4 Communitys · ⭐ 3.727 · 🕒 Letzter Push 2026-12-30 · ⚖️ Apache-2.0 (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+<sub>🔥 Empfohlen von 5 Personen in 4 Communitys · ⭐ 3.732 · 🕒 Letzter Push 2026-12-30 · ⚖️ Apache-2.0 (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
 Native C++/CUDA-Inferenz-Engine für ausgewählte Modelle auf RTX 5090 und DGX Spark, mit CLI und OpenAI/Anthropic-kompatiblen APIs.<br>
 <sub><b>Für</b>: Alle, die unterstützte Modelle lokal auf RTX 5090 oder DGX Spark ausführen</sub><br>
 <sub><b>Läuft auf</b>: Linux</sub><br>
@@ -622,7 +622,7 @@ Native C++/CUDA-Inferenz-Engine für ausgewählte Modelle auf RTX 5090 und DGX S
 <tr>
 <td width="240" valign="top"><a href="https://github.com/ValerioDolci/capy-flash"><img src="assets/previews/1385039515.png" width="220" alt="Vorschau von ValerioDolci/capy-flash"></a></td>
 <td valign="top"><a name="t-1385039515"></a><a href="https://github.com/ValerioDolci/capy-flash"><b>ValerioDolci/capy-flash</b></a><br>
-<sub>🔥 Empfohlen von 4 Personen in 3 Communitys · ⭐ 221 · 🕒 Letzter Push 2026-12-29 · ⚖️ Apache-2.0 (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+<sub>🔥 Empfohlen von 4 Personen in 3 Communitys · ⭐ 223 · 🕒 Letzter Push 2026-12-31 · ⚖️ Apache-2.0 (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
 Inferenzserver, der sechs Modelle auf einer oder zwei 16-GB-GPUs ausführt, mit OpenAI- und Anthropic-kompatiblen HTTP-APIs.<br>
 <sub><b>Für</b>: Agent-Nutzende mit einer oder zwei RTX-50-GPUs mit 16 GB</sub><br>
 <sub><b>Läuft auf</b>: Linux, Windows</sub><br>
@@ -633,7 +633,7 @@ Inferenzserver, der sechs Modelle auf einer oder zwei 16-GB-GPUs ausführt, mit 
 <tr>
 <td width="240" valign="top"><a href="https://github.com/dunkman/Basalt-Ampere"><img src="assets/previews/1490575347.png" width="220" alt="Vorschau von dunkman/Basalt-Ampere"></a></td>
 <td valign="top"><a name="t-1490575347"></a><a href="https://github.com/dunkman/Basalt-Ampere"><b>dunkman/Basalt-Ampere</b></a><br>
-<sub>🔥 Empfohlen von 4 Personen in 2 Communitys · ⭐ 473 · 🕒 Letzter Push 2026-12-31 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+<sub>🔥 Empfohlen von 4 Personen in 2 Communitys · ⭐ 511 · 🕒 Letzter Push 2026-12-31 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
 Lokale LLM-Inferenz-Engine für NVIDIA-GPUs mit Ampere und Ada, die überzählige MoE-Experten in den System-RAM auslagert.<br>
 <sub><b>Für</b>: Alle, die lokale LLMs auf GPUs der RTX 30-series oder auf A100/A30 betreiben</sub><br>
 <sub><b>Läuft auf</b>: Linux, Windows</sub><br>
@@ -644,7 +644,7 @@ Lokale LLM-Inferenz-Engine für NVIDIA-GPUs mit Ampere und Ada, die überzählig
 <tr>
 <td width="240" valign="top"><a href="https://github.com/antirez/ds4"><img src="assets/previews/1231148626.png" width="220" alt="Vorschau von antirez/ds4"></a></td>
 <td valign="top"><a name="t-1231148626"></a><a href="https://github.com/antirez/ds4"><b>antirez/ds4</b></a><br>
-<sub>🔥 Empfohlen von 4 Personen in 4 Communitys · ⭐ 25.385 · 🕒 Letzter Push 2026-12-30 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+<sub>🔥 Empfohlen von 4 Personen in 4 Communitys · ⭐ 25.397 · 🕒 Letzter Push 2026-12-30 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
 Native Inferenz-Engine, die ausgewählte große Sprachmodelle auf Metal, CUDA und ROCm ausführt, mit HTTP-Server und Coding-Agent.<br>
 <sub><b>Für</b>: Alle, die große Open-Weight-Modelle auf Macs, DGX Spark oder Strix Halo betreiben</sub><br>
 <sub><b>Läuft auf</b>: macOS</sub><br>
@@ -655,7 +655,7 @@ Native Inferenz-Engine, die ausgewählte große Sprachmodelle auf Metal, CUDA un
 <tr>
 <td width="240" valign="top"><a href="https://github.com/datalab-to/marker"><img src="assets/previews/712111618.png" width="220" alt="Vorschau von datalab-to/marker"></a></td>
 <td valign="top"><a name="t-712111618"></a><a href="https://github.com/datalab-to/marker"><b>datalab-to/marker</b></a><br>
-<sub>🔥 Empfohlen von 4 Personen in 4 Communitys · ⭐ 41.380 · 🕒 Letzter Push 2026-12-28 · ⚖️ Apache-2.0 (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+<sub>🔥 Empfohlen von 4 Personen in 4 Communitys · ⭐ 41.385 · 🕒 Letzter Push 2026-12-28 · ⚖️ Apache-2.0 (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
 Konvertiert PDFs, Bilder und Office-Dokumente mit lokalen Layout- und OCR-Modellen in Markdown, JSON, Chunks oder HTML.<br>
 <sub><b>Für</b>: Alle, die Dokumente auf eigener Hardware in Markdown oder JSON umwandeln</sub><br>
 <sub><b>Läuft auf</b>: macOS</sub><br>
@@ -666,7 +666,7 @@ Konvertiert PDFs, Bilder und Office-Dokumente mit lokalen Layout- und OCR-Modell
 <tr>
 <td width="240" valign="top"><a href="https://github.com/LostRuins/koboldcpp"><img src="assets/previews/614637892.png" width="220" alt="Vorschau von LostRuins/koboldcpp"></a></td>
 <td valign="top"><a name="t-614637892"></a><a href="https://github.com/LostRuins/koboldcpp"><b>LostRuins/koboldcpp</b></a><br>
-<sub>🔥 Empfohlen von 4 Personen in 4 Communitys · ⭐ 12.670 · 🕒 Letzter Push 2026-12-30 · ⚖️ AGPL-3.0 (kommerzielle Nutzung erlaubt, Pflicht zur Quellcode-Offenlegung beachten)</sub><br>
+<sub>🔥 Empfohlen von 4 Personen in 4 Communitys · ⭐ 12.679 · 🕒 Letzter Push 2026-12-31 · ⚖️ AGPL-3.0 (kommerzielle Nutzung erlaubt, Pflicht zur Quellcode-Offenlegung beachten)</sub><br>
 Führt GGUF-Sprachmodelle lokal mit integrierter Web-UI aus und bietet zusätzlich Bild-, Video-, Sprach- und Musikgenerierung.<br>
 <sub><b>Für</b>: Alle, die KI-Modelle auf dem eigenen Computer betreiben</sub><br>
 <sub><b>Läuft auf</b>: Windows, Linux, macOS, Android</sub><br>
@@ -677,7 +677,7 @@ Führt GGUF-Sprachmodelle lokal mit integrierter Web-UI aus und bietet zusätzli
 <tr>
 <td width="240" valign="top"><a href="https://github.com/ikawrakow/ik_llama.cpp"><img src="assets/previews/820758892.png" width="220" alt="Vorschau von ikawrakow/ik_llama.cpp"></a></td>
 <td valign="top"><a name="t-820758892"></a><a href="https://github.com/ikawrakow/ik_llama.cpp"><b>ikawrakow/ik_llama.cpp</b></a><br>
-<sub>🔥 Empfohlen von 4 Personen in 2 Communitys · ⭐ 3.680 · 🕒 Letzter Push 2026-12-30 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+<sub>🔥 Empfohlen von 4 Personen in 2 Communitys · ⭐ 3.687 · 🕒 Letzter Push 2026-12-31 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
 Ein llama.cpp-Fork zum Ausführen von GGUF-Modellen auf CPUs und CUDA-GPUs, mit zusätzlichen Quantisierungstypen.<br>
 <sub><b>Für</b>: Alle, die lokale LLMs auf der CPU oder in hybriden CPU/NVIDIA-GPU-Setups betreiben</sub><br>
 <sub><b>Läuft auf</b>: Linux, Windows</sub><br>
@@ -708,7 +708,7 @@ Führt Open-Weight-LLMs auf NVIDIA-Gaming-GPUs oder Macs mit Apple Silicon aus u
 <tr>
 <td width="240" valign="top"><a href="https://github.com/enwove/flyx"><img src="assets/previews/1468507631.png" width="220" alt="Vorschau von enwove/flyx"></a></td>
 <td valign="top"><a name="t-1468507631"></a><a href="https://github.com/enwove/flyx"><b>enwove/flyx</b></a><br>
-<sub>🔥 Empfohlen von 3 Personen in 2 Communitys · ⭐ 478 · 🕒 Letzter Push 2026-12-31 · ⚖️ Apache-2.0 (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+<sub>🔥 Empfohlen von 3 Personen in 2 Communitys · ⭐ 486 · 🕒 Letzter Push 2027-01-01 · ⚖️ Apache-2.0 (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
 Lokale LLM-Engine, die GGUF-Modelle auf NVIDIA-GPUs ausführt und über OpenAI- und Anthropic-kompatible APIs bereitstellt.<br>
 <sub><b>Für</b>: Personen, die lokale LLMs auf einer einzelnen NVIDIA-GPU betreiben</sub><br>
 <sub><b>Läuft auf</b>: Windows, Linux</sub><br>
@@ -719,7 +719,7 @@ Lokale LLM-Engine, die GGUF-Modelle auf NVIDIA-GPUs ausführt und über OpenAI- 
 <tr>
 <td width="240" valign="top"><a href="https://github.com/baidu/Unlimited-OCR"><img src="assets/previews/1273138090.png" width="220" alt="Vorschau von baidu/Unlimited-OCR"></a></td>
 <td valign="top"><a name="t-1273138090"></a><a href="https://github.com/baidu/Unlimited-OCR"><b>baidu/Unlimited-OCR</b></a><br>
-<sub>🔥 Empfohlen von 3 Personen in 3 Communitys · ⭐ 33.947 · 🕒 Letzter Push 2026-12-24 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+<sub>🔥 Empfohlen von 3 Personen in 3 Communitys · ⭐ 33.955 · 🕒 Letzter Push 2026-12-24 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
 OCR-Modell, das mehrseitige Dokumente in einer einzigen Anfrage parst, mit Inferenz über Transformers oder SGLang.<br>
 <sub><b>Für</b>: Alle, die lange gescannte Dokumente und PDFs auf NVIDIA-GPUs parsen</sub><br>
 <sub><b>Hardware</b>: NVIDIA-GPU; getestet auf A800-80GB</sub><br>
@@ -729,7 +729,7 @@ OCR-Modell, das mehrseitige Dokumente in einer einzigen Anfrage parst, mit Infer
 <tr>
 <td width="240" valign="top"><a href="https://github.com/thewh1teagle/vibe"><img src="assets/previews/740293013.png" width="220" alt="Vorschau von thewh1teagle/vibe"></a></td>
 <td valign="top"><a name="t-740293013"></a><a href="https://github.com/thewh1teagle/vibe"><b>thewh1teagle/vibe</b></a><br>
-<sub>🔥 Empfohlen von 3 Personen in 3 Communitys · ⭐ 8.576 · 🕒 Letzter Push 2026-12-01 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+<sub>🔥 Empfohlen von 3 Personen in 3 Communitys · ⭐ 8.582 · 🕒 Letzter Push 2026-12-01 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
 Desktop-App, die Audio und Video mit Whisper-, Nemotron- oder Parakeet-Modellen auf dem eigenen Gerät transkribiert.<br>
 <sub><b>Für</b>: Alle, die Interviews, Audio oder Video privat auf dem eigenen Rechner transkribieren</sub><br>
 <sub><b>Läuft auf</b>: macOS, Windows, Linux</sub><br>
@@ -738,7 +738,7 @@ Desktop-App, die Audio und Video mit Whisper-, Nemotron- oder Parakeet-Modellen 
 <tr>
 <td width="240" valign="top"><a href="https://github.com/PrismML-Eng/llama.cpp"><img src="assets/previews/1166965963.png" width="220" alt="Vorschau von PrismML-Eng/llama.cpp"></a></td>
 <td valign="top"><a name="t-1166965963"></a><a href="https://github.com/PrismML-Eng/llama.cpp"><b>PrismML-Eng/llama.cpp</b></a><br>
-<sub>🔥 Empfohlen von 3 Personen in 3 Communitys · ⭐ 1.165 · 🕒 Letzter Push 2026-12-30 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+<sub>🔥 Empfohlen von 3 Personen in 3 Communitys · ⭐ 1.164 · 🕒 Letzter Push 2026-12-30 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
 Ein llama.cpp-Fork, der Low-Bit-Modellformate und Laufzeitfunktionen zum Ausführen der Bonsai-Modelle von PrismML ergänzt.<br>
 <sub><b>Für</b>: Alle, die Bonsai-Low-Bit-Modelle auf eigener Hardware ausführen</sub><br>
 <sub><b>Einschränkungen</b>: Veraltete Q2_0-Legacy-Dateien werden nicht geladen; nicht aus prism-v6 bauen und dessen ggml-Bibliotheken nicht mit dem Standard-llama.cpp mischen.</sub><br>
@@ -747,7 +747,7 @@ Ein llama.cpp-Fork, der Low-Bit-Modellformate und Laufzeitfunktionen zum Ausfüh
 <tr>
 <td width="240" valign="top"><a href="https://github.com/davide-troiani/moeshift"><img src="assets/previews/1428563923.png" width="220" alt="Vorschau von davide-troiani/moeshift"></a></td>
 <td valign="top"><a name="t-1428563923"></a><a href="https://github.com/davide-troiani/moeshift"><b>davide-troiani/moeshift</b></a><br>
-<sub>🔥 Empfohlen von 3 Personen in 3 Communitys · ⭐ 235 · 🕒 Letzter Push 2026-12-29 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+<sub>🔥 Empfohlen von 3 Personen in 3 Communitys · ⭐ 237 · 🕒 Letzter Push 2026-12-29 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
 Führt Mixture-of-Experts-Sprachmodelle auf Apple Silicon aus, indem es die Experten bei Bedarf von der SSD streamt.<br>
 <sub><b>Für</b>: Alle, die auf Apple-Silicon-Macs MoE-Modelle mit begrenztem RAM betreiben</sub><br>
 <sub><b>Läuft auf</b>: macOS</sub><br>
@@ -769,7 +769,7 @@ Führt lokale Modelle mit eigener Engine oder llama.cpp auf der GPU aus und stel
 <tr>
 <td width="240" valign="top"><a href="https://github.com/lyogavin/airllm"><img src="assets/previews/652712035.png" width="220" alt="Vorschau von lyogavin/airllm"></a></td>
 <td valign="top"><a name="t-652712035"></a><a href="https://github.com/lyogavin/airllm"><b>lyogavin/airllm</b></a><br>
-<sub>🔥 Empfohlen von 3 Personen in 2 Communitys · ⭐ 44.731 · 🕒 Letzter Push 2026-12-30 · ⚖️ Apache-2.0 (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+<sub>🔥 Empfohlen von 3 Personen in 2 Communitys · ⭐ 44.748 · 🕒 Letzter Push 2026-12-31 · ⚖️ Apache-2.0 (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
 Führt große Sprachmodelle auf GPUs mit wenig VRAM aus und trainiert sie, indem die Modellschichten von der Festplatte gestreamt werden.<br>
 <sub><b>Für</b>: Alle, die große Sprachmodelle bei begrenztem GPU-Speicher betreiben</sub><br>
 <sub><b>Läuft auf</b>: macOS, Linux</sub><br>
@@ -780,7 +780,7 @@ Führt große Sprachmodelle auf GPUs mit wenig VRAM aus und trainiert sie, indem
 <tr>
 <td width="240" valign="top"><a href="https://github.com/NVIDIA/hyperflare-inference"><img src="assets/previews/1427329124.png" width="220" alt="Vorschau von NVIDIA/hyperflare-inference"></a></td>
 <td valign="top"><a name="t-1427329124"></a><a href="https://github.com/NVIDIA/hyperflare-inference"><b>NVIDIA/hyperflare-inference</b></a><br>
-<sub>🔥 Empfohlen von 3 Personen in 2 Communitys · ⭐ 1.137 · 🕒 Letzter Push 2026-12-31 · ⚖️ Apache-2.0 (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+<sub>🔥 Empfohlen von 3 Personen in 2 Communitys · ⭐ 1.155 · 🕒 Letzter Push 2027-01-01 · ⚖️ Apache-2.0 (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
 Ein lokaler Inferenzserver für ausgewählte Modelle auf NVIDIA-GPUs mit SM103/SM120/SM121, mit einer Serving-Runtime in Rust.<br>
 <sub><b>Für</b>: Alle, die ausgewählte Modelle lokal auf NVIDIA-Workstations oder DGX Spark bereitstellen</sub><br>
 <sub><b>Läuft auf</b>: Windows</sub><br>
@@ -802,7 +802,7 @@ Single-GPU-Inferenz-Engine, die Text- und Bildmodelle von Qwen auf NVIDIA-RTX-Ka
 <tr>
 <td width="240" valign="top"><a href="https://github.com/turboderp-org/exllamav3"><img src="assets/previews/961394714.png" width="220" alt="Vorschau von turboderp-org/exllamav3"></a></td>
 <td valign="top"><a name="t-961394714"></a><a href="https://github.com/turboderp-org/exllamav3"><b>turboderp-org/exllamav3</b></a><br>
-<sub>🔥 Empfohlen von 3 Personen in 1 Community · ⭐ 2.074 · 🕒 Letzter Push 2026-12-31 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+<sub>🔥 Empfohlen von 3 Personen in 1 Community · ⭐ 2.079 · 🕒 Letzter Push 2027-01-01 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
 Inferenzbibliothek, die LLMs lokal auf Consumer-GPUs von NVIDIA und AMD ausführt und quantisiert, mit paralleler Inferenz.<br>
 <sub><b>Für</b>: Personen, die lokale LLMs auf Consumer-GPUs von NVIDIA oder AMD betreiben</sub><br>
 <sub><b>Läuft auf</b>: Linux, Windows</sub><br>
@@ -835,7 +835,7 @@ Ein Fork von Strata, der Qwen3.8-Flash-Next lokal ausführt und die Unterstützu
 <tr>
 <td width="240" valign="top"><a href="https://github.com/unslothai/unsloth"><img src="assets/previews/725205304.png" width="220" alt="Vorschau von unslothai/unsloth"></a></td>
 <td valign="top"><a name="t-725205304"></a><a href="https://github.com/unslothai/unsloth"><b>unslothai/unsloth</b></a><br>
-<sub>🔥 Empfohlen von 2 Personen in 1 Community · ⭐ 86.049 · 🕒 Letzter Push 2026-12-31 · ⚖️ Apache-2.0 (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+<sub>🔥 Empfohlen von 2 Personen in 1 Community · ⭐ 86.276 · 🕒 Letzter Push 2027-01-01 · ⚖️ Apache-2.0 (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
 Desktop-App, Web-UI und Code-Bibliothek zum lokalen Ausführen und Fine-Tuning von LLMs, Diffusions- und Audiomodellen.<br>
 <sub><b>Für</b>: Alle, die KI-Modelle auf eigener Hardware ausführen oder feinabstimmen</sub><br>
 <sub><b>Läuft auf</b>: Windows, macOS, Linux, Web</sub><br>
@@ -864,7 +864,7 @@ Agents, die Code schreiben, sowie Skills, Plugins und Speicherlösungen, die sie
 <tr>
 <td width="240" valign="top"><a href="https://github.com/mattpocock/skills"><img src="assets/previews/1148788086.png" width="220" alt="Vorschau von mattpocock/skills"></a></td>
 <td valign="top"><a name="t-1148788086"></a><a href="https://github.com/mattpocock/skills"><b>mattpocock/skills</b></a><br>
-<sub>🔥 Empfohlen von 39 Personen in 20 Communitys · ⭐ 362.568 · 🕒 Letzter Push 2026-12-28 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+<sub>🔥 Empfohlen von 39 Personen in 20 Communitys · ⭐ 363.680 · 🕒 Letzter Push 2026-12-28 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
 Eine Sammlung kombinierbarer Skills für Coding-Agents: Anforderungsinterviews, Spezifikationen, Tickets, testgetriebene Entwicklung, Debugging und Architektur-Reviews.<br>
 <sub><b>Für</b>: Entwickelnde, die Software mit Coding-Agents wie Claude Code oder Codex bauen</sub><br>
 <sub><b>Einschränkungen</b>: Pro Agent entweder das Plugin oder die skills.sh-Kopien installieren, nicht beides; den Setup-Skill einmal pro Repo ausführen.</sub><br>
@@ -873,7 +873,7 @@ Eine Sammlung kombinierbarer Skills für Coding-Agents: Anforderungsinterviews, 
 <tr>
 <td width="240" valign="top"><a href="https://github.com/DietrichGebert/ponytail"><img src="assets/previews/1266797999.png" width="220" alt="Vorschau von DietrichGebert/ponytail"></a></td>
 <td valign="top"><a name="t-1266797999"></a><a href="https://github.com/DietrichGebert/ponytail"><b>DietrichGebert/ponytail</b></a><br>
-<sub>🔥 Empfohlen von 19 Personen in 10 Communitys · ⭐ 222.750 · 🕒 Letzter Push 2026-12-14 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+<sub>🔥 Empfohlen von 19 Personen in 10 Communitys · ⭐ 223.284 · 🕒 Letzter Push 2026-12-14 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
 Prompt-Skill und Plugin, das KI-Coding-Agents anweist, vorhandenen Code wiederzuverwenden und nur das zu schreiben, was die Aufgabe braucht.<br>
 <sub><b>Für</b>: Entwickelnde, die KI-Coding-Agents nutzen und kleinere Code-Änderungen wollen</sub><br>
 <sub><b>Einschränkungen</b>: Das Statusband erfordert Claude Code 2.1.290 oder neuer; es wird nicht im VS-Code-Chat, in Cloud-Sitzungen oder bei `claude -p` angezeigt.</sub><br>
@@ -882,7 +882,7 @@ Prompt-Skill und Plugin, das KI-Coding-Agents anweist, vorhandenen Code wiederzu
 <tr>
 <td width="240" valign="top"><a href="https://github.com/obra/superpowers"><img src="assets/previews/1073224795.png" width="220" alt="Vorschau von obra/superpowers"></a></td>
 <td valign="top"><a name="t-1073224795"></a><a href="https://github.com/obra/superpowers"><b>obra/superpowers</b></a><br>
-<sub>🔥 Empfohlen von 17 Personen in 10 Communitys · ⭐ 346.199 · 🕒 Letzter Push 2026-12-31 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+<sub>🔥 Empfohlen von 17 Personen in 10 Communitys · ⭐ 346.604 · 🕒 Letzter Push 2027-01-01 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
 Sammlung kombinierbarer Skills und Anweisungen, die Coding-Agents durch Design, Planung, testgetriebene Entwicklung und Code-Review führen.<br>
 <sub><b>Für</b>: Entwickelnde, die Coding-Agents wie Claude Code, Codex oder Cursor nutzen</sub><br>
 <sub><b>Einschränkungen</b>: Für jeden Harness separat installieren. Unter Hermes kann in sehr langen, komprimierten Sessions der Bootstrap verloren gehen.</sub><br>
@@ -891,7 +891,7 @@ Sammlung kombinierbarer Skills und Anweisungen, die Coding-Agents durch Design, 
 <tr>
 <td width="240" valign="top"><a href="https://github.com/ayghri/i-have-adhd"><img src="assets/previews/1238120057.png" width="220" alt="Vorschau von ayghri/i-have-adhd"></a></td>
 <td valign="top"><a name="t-1238120057"></a><a href="https://github.com/ayghri/i-have-adhd"><b>ayghri/i-have-adhd</b></a><br>
-<sub>🔥 Empfohlen von 16 Personen in 8 Communitys · ⭐ 68.264 · 🕒 Letzter Push 2026-12-10 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+<sub>🔥 Empfohlen von 16 Personen in 8 Communitys · ⭐ 68.343 · 🕒 Letzter Push 2026-12-10 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
 Skill für Coding-Assistenten, der Antworten so formt, dass sie mit der nächsten Aktion beginnen, Schritte nummerieren und Füllsätze am Ende weglassen.<br>
 <sub><b>Für</b>: Nutzende von Coding-Assistenten, denen lange Antworten schwerfallen</sub><br>
 <sub><b>Installation</b>: <code>claude plugin install i-have-adhd@i-have-adhd</code></sub></td>
@@ -899,7 +899,7 @@ Skill für Coding-Assistenten, der Antworten so formt, dass sie mit der nächste
 <tr>
 <td width="240" valign="top"><a href="https://github.com/cursor/plugins"><img src="assets/previews/1140229822.png" width="220" alt="Vorschau von cursor/plugins"></a></td>
 <td valign="top"><a name="t-1140229822"></a><a href="https://github.com/cursor/plugins"><b>cursor/plugins</b></a><br>
-<sub>🔥 Empfohlen von 12 Personen in 10 Communitys · ⭐ 32.953 · 🕒 Letzter Push 2026-12-31 · ⚖️ Keine Lizenz angegeben (vor der Nutzung beim Autor nachfragen)</sub><br>
+<sub>🔥 Empfohlen von 12 Personen in 10 Communitys · ⭐ 33.975 · 🕒 Letzter Push 2026-12-31 · ⚖️ Keine Lizenz angegeben (vor der Nutzung beim Autor nachfragen)</sub><br>
 Offizielle Cursor-Plugins mit Agent-Skills, Workflows und Integrationen für Entwicklertools, Frameworks und SaaS-Produkte.<br>
 <sub><b>Für</b>: Cursor-Nutzende, die fertige Agent-Skills und Service-Integrationen suchen</sub><br>
 <sub><b>Code holen</b>: <code>git clone https://github.com/cursor/plugins</code></sub></td>
@@ -907,7 +907,7 @@ Offizielle Cursor-Plugins mit Agent-Skills, Workflows und Integrationen für Ent
 <tr>
 <td width="240" valign="top"><a href="https://github.com/cloudflare/security-audit-skill"><img src="assets/previews/1273427276.png" width="220" alt="Vorschau von cloudflare/security-audit-skill"></a></td>
 <td valign="top"><a name="t-1273427276"></a><a href="https://github.com/cloudflare/security-audit-skill"><b>cloudflare/security-audit-skill</b></a><br>
-<sub>🔥 Empfohlen von 11 Personen in 10 Communitys · ⭐ 91.417 · 🕒 Letzter Push 2026-12-17 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+<sub>🔥 Empfohlen von 11 Personen in 10 Communitys · ⭐ 91.548 · 🕒 Letzter Push 2026-12-17 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
 Coding-Agent-Skill, der Codebasen auf Sicherheitslücken prüft, Änderungen in der CI reviewt und Befunde in einer Sandbox reproduzieren kann.<br>
 <sub><b>Für</b>: Entwickelnde, die die Sicherheit ihres eigenen Codes mit Coding-Agents prüfen</sub><br>
 <sub><b>Einschränkungen</b>: Benötigt einen Coding-Agent mit Sub-Agents, Node.js 18+ und git; das Standard-Audit führt keinen Code aus, daher Befunde bestätigen.</sub><br>
@@ -916,7 +916,7 @@ Coding-Agent-Skill, der Codebasen auf Sicherheitslücken prüft, Änderungen in 
 <tr>
 <td width="240" valign="top"><a href="https://github.com/gastownhall/beads"><img src="assets/previews/1074561042.png" width="220" alt="Vorschau von gastownhall/beads"></a></td>
 <td valign="top"><a name="t-1074561042"></a><a href="https://github.com/gastownhall/beads"><b>gastownhall/beads</b></a><br>
-<sub>🔥 Empfohlen von 11 Personen in 5 Communitys · ⭐ 29.973 · 🕒 Letzter Push 2026-12-31 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+<sub>🔥 Empfohlen von 11 Personen in 5 Communitys · ⭐ 29.986 · 🕒 Letzter Push 2026-12-31 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
 Dolt-basierter CLI-Issue-Tracker, der Coding-Agents ein persistentes Aufgabengedächtnis als Abhängigkeitsgraph gibt.<br>
 <sub><b>Für</b>: Entwickelnde, die Coding-Agents für lange, mehrstufige Aufgaben einsetzen</sub><br>
 <sub><b>Läuft auf</b>: macOS, Linux, Windows</sub><br>
@@ -926,7 +926,7 @@ Dolt-basierter CLI-Issue-Tracker, der Coding-Agents ein persistentes Aufgabenged
 <tr>
 <td width="240" valign="top"><a href="https://github.com/JuliusBrussee/caveman"><img src="assets/previews/1201173969.png" width="220" alt="Vorschau von JuliusBrussee/caveman"></a></td>
 <td valign="top"><a name="t-1201173969"></a><a href="https://github.com/JuliusBrussee/caveman"><b>JuliusBrussee/caveman</b></a><br>
-<sub>🔥 Empfohlen von 11 Personen in 7 Communitys · ⭐ 129.638 · 🕒 Letzter Push 2026-12-29 · ⚖️ Apache-2.0 (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+<sub>🔥 Empfohlen von 11 Personen in 7 Communitys · ⭐ 129.774 · 🕒 Letzter Push 2026-12-29 · ⚖️ Apache-2.0 (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
 Ein Skill und ein lokaler Proxy, die Coding-Agents knapper antworten lassen und Tool-Ausgaben komprimieren, bevor das Modell sie liest.<br>
 <sub><b>Für</b>: Nutzende von Coding-Agents, die weniger Token verbrauchen möchten</sub><br>
 <sub><b>Läuft auf</b>: macOS, Linux, Windows</sub><br>
@@ -936,7 +936,7 @@ Ein Skill und ein lokaler Proxy, die Coding-Agents knapper antworten lassen und 
 <tr>
 <td width="240" valign="top"><a href="https://github.com/janestreet/agent_skills"><img src="assets/previews/1444573070.png" width="220" alt="Vorschau von janestreet/agent_skills"></a></td>
 <td valign="top"><a name="t-1444573070"></a><a href="https://github.com/janestreet/agent_skills"><b>janestreet/agent_skills</b></a><br>
-<sub>🔥 Empfohlen von 10 Personen in 4 Communitys · ⭐ 22.513 · 🕒 Letzter Push 2026-11-30 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+<sub>🔥 Empfohlen von 10 Personen in 4 Communitys · ⭐ 23.441 · 🕒 Letzter Push 2026-11-30 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
 Stellt Agent-Skills bereit, darunter einen sokratischen Tutor, mit dem ein LLM ein gewähltes Thema durch Fragen vermittelt.<br>
 <sub><b>Für</b>: Personen, die Themen mit einem Coding-Agent oder Chatbot lernen möchten</sub><br>
 <sub><b>Einschränkungen</b>: Die Maintainer nehmen weder neue Skills noch textändernde Pull Requests an und bearbeiten möglicherweise nicht alle Issues.</sub><br>
@@ -945,7 +945,7 @@ Stellt Agent-Skills bereit, darunter einen sokratischen Tutor, mit dem ein LLM e
 <tr>
 <td width="240" valign="top"><a href="https://github.com/pbakaus/impeccable"><img src="assets/previews/1097346685.png" width="220" alt="Vorschau von pbakaus/impeccable"></a></td>
 <td valign="top"><a name="t-1097346685"></a><a href="https://github.com/pbakaus/impeccable"><b>pbakaus/impeccable</b></a><br>
-<sub>🔥 Empfohlen von 9 Personen in 8 Communitys · ⭐ 134.125 · 🕒 Letzter Push 2026-12-29 · ⚖️ Apache-2.0 (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+<sub>🔥 Empfohlen von 9 Personen in 8 Communitys · ⭐ 134.717 · 🕒 Letzter Push 2027-01-01 · ⚖️ Apache-2.0 (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
 Ergänzt KI-Coding-Agents um Design-Befehle, Review-Tools und einen regelbasierten Detektor für UI-Mängel.<br>
 <sub><b>Für</b>: Entwickelnde, die Benutzeroberflächen mit KI-Coding-Agents bauen</sub><br>
 <sub><b>Einschränkungen</b>: Der Live-Modus bearbeitet nur einen lokalen Checkout; für JSX- und TSX-Quelldateien gelten nur Muster-Regeln.</sub><br>
@@ -954,7 +954,7 @@ Ergänzt KI-Coding-Agents um Design-Befehle, Review-Tools und einen regelbasiert
 <tr>
 <td width="240" valign="top"><a href="https://github.com/pingdotgg/t3code"><img src="assets/previews/1153130349.png" width="220" alt="Vorschau von pingdotgg/t3code"></a></td>
 <td valign="top"><a name="t-1153130349"></a><a href="https://github.com/pingdotgg/t3code"><b>pingdotgg/t3code</b></a><br>
-<sub>🔥 Empfohlen von 9 Personen in 6 Communitys · ⭐ 118.587 · 🕒 Letzter Push 2026-12-31 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+<sub>🔥 Empfohlen von 9 Personen in 6 Communitys · ⭐ 119.629 · 🕒 Letzter Push 2027-01-01 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
 Führt Coding-Agents wie Claude Code und Codex auf dem eigenen Rechner aus, gesteuert per Desktop, Web oder Smartphone.<br>
 <sub><b>Für</b>: Entwickelnde, die mehrere Coding-Agents betreiben, auch aus der Ferne per Smartphone</sub><br>
 <sub><b>Läuft auf</b>: macOS, Windows, Linux, Android, iOS, Web</sub><br>
@@ -964,7 +964,7 @@ Führt Coding-Agents wie Claude Code und Codex auf dem eigenen Rechner aus, gest
 <tr>
 <td width="240" valign="top"><a href="https://github.com/openai/codex-plugin-cc"><img src="assets/previews/1196321162.png" width="220" alt="Vorschau von openai/codex-plugin-cc"></a></td>
 <td valign="top"><a name="t-1196321162"></a><a href="https://github.com/openai/codex-plugin-cc"><b>openai/codex-plugin-cc</b></a><br>
-<sub>🔥 Empfohlen von 9 Personen in 3 Communitys · ⭐ 36.322 · 🕒 Letzter Push 2026-07-08 · ⚖️ Apache-2.0 (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+<sub>🔥 Empfohlen von 9 Personen in 3 Communitys · ⭐ 36.339 · 🕒 Letzter Push 2026-07-08 · ⚖️ Apache-2.0 (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
 Ein Claude Code Plugin, das Codex für Code-Reviews, delegierte Aufgaben und Sitzungsübergaben ausführt.<br>
 <sub><b>Für</b>: Claude Code Nutzende, die zusätzlich Codex verwenden möchten</sub><br>
 <sub><b>Einschränkungen</b>: Erfordert ein ChatGPT-Abonnement oder einen OpenAI API key sowie Node.js 18.18+; die Nutzung zählt auf die Codex-Limits.</sub><br>
@@ -973,7 +973,7 @@ Ein Claude Code Plugin, das Codex für Code-Reviews, delegierte Aufgaben und Sit
 <tr>
 <td width="240" valign="top"><a href="https://github.com/AminBlg/SimpleEnglish"><img src="assets/previews/1307568662.png" width="220" alt="Vorschau von AminBlg/SimpleEnglish"></a></td>
 <td valign="top"><a name="t-1307568662"></a><a href="https://github.com/AminBlg/SimpleEnglish"><b>AminBlg/SimpleEnglish</b></a><br>
-<sub>🔥 Empfohlen von 9 Personen in 5 Communitys · ⭐ 4.963 · 🕒 Letzter Push 2026-12-25 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+<sub>🔥 Empfohlen von 9 Personen in 5 Communitys · ⭐ 4.964 · 🕒 Letzter Push 2026-12-25 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
 Ein Agent-Skill, der KI-Agenten einfaches Englisch schreiben lässt, basierend auf ASD-STE100 Simplified Technical English, mit optionalem Strict-Modus.<br>
 <sub><b>Für</b>: Nutzende von Coding-Agents, die lesbare Dokumentation und technische Texte wollen</sub><br>
 <sub><b>Einschränkungen</b>: Hooks benötigen Node.js; die Stufe full benötigt Python 3; die Ausgabe ist nicht STE-zertifiziert; der Agent bewahrt möglicherweise nicht jeden Fakt.</sub><br>
@@ -982,7 +982,7 @@ Ein Agent-Skill, der KI-Agenten einfaches Englisch schreiben lässt, basierend a
 <tr>
 <td width="240" valign="top"><a href="https://github.com/danyuchn/asd-ste100-skill"><img src="assets/previews/1306733753.png" width="220" alt="Vorschau von danyuchn/asd-ste100-skill"></a></td>
 <td valign="top"><a name="t-1306733753"></a><a href="https://github.com/danyuchn/asd-ste100-skill"><b>danyuchn/asd-ste100-skill</b></a><br>
-<sub>🔥 Empfohlen von 8 Personen in 5 Communitys · ⭐ 7.774 · 🕒 Letzter Push 2026-12-31 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+<sub>🔥 Empfohlen von 8 Personen in 5 Communitys · ⭐ 7.786 · 🕒 Letzter Push 2027-01-01 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
 Ein Claude Code Skill, der dichtes oder mehrdeutiges Englisch in ASD-STE100 Simplified Technical English umschreibt.<br>
 <sub><b>Für</b>: Claude Code Nutzende, die klarere Agent-Ausgaben und technische Texte wollen</sub><br>
 <sub><b>Einschränkungen</b>: Ohne das offizielle zugelassene Wörterbuch der ASD; der Linter prüft nur die Struktur, nicht den Erhalt der Bedeutung; nicht für kreatives Schreiben oder Marketingtexte.</sub><br>
@@ -991,7 +991,7 @@ Ein Claude Code Skill, der dichtes oder mehrdeutiges Englisch in ASD-STE100 Simp
 <tr>
 <td width="240" valign="top"><a href="https://github.com/blader/humanizer"><img src="assets/previews/1136666433.png" width="220" alt="Vorschau von blader/humanizer"></a></td>
 <td valign="top"><a name="t-1136666433"></a><a href="https://github.com/blader/humanizer"><b>blader/humanizer</b></a><br>
-<sub>🔥 Empfohlen von 8 Personen in 4 Communitys · ⭐ 86.113 · 🕒 Letzter Push 2026-12-30 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+<sub>🔥 Empfohlen von 8 Personen in 4 Communitys · ⭐ 86.331 · 🕒 Letzter Push 2026-12-30 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
 Ein Agent-Skill, der nach KI klingende englische Prosa umschreibt, 26 Schreibmuster prüft und sich optional an einer Schreibprobe orientiert.<br>
 <sub><b>Für</b>: Alle, die KI-Entwürfe auf Englisch mit Coding-Agents oder Chatbots überarbeiten</sub><br>
 <sub><b>Einschränkungen</b>: Nur englische Prosa; nicht zum Umgehen von KI-Detektoren gebaut; kann Fakten hinzufügen, daher neue Details prüfen.</sub><br>
@@ -1000,7 +1000,7 @@ Ein Agent-Skill, der nach KI klingende englische Prosa umschreibt, 26 Schreibmus
 <tr>
 <td width="240" valign="top"><a href="https://github.com/addyosmani/agent-skills"><img src="assets/previews/1158722119.png" width="220" alt="Vorschau von addyosmani/agent-skills"></a></td>
 <td valign="top"><a name="t-1158722119"></a><a href="https://github.com/addyosmani/agent-skills"><b>addyosmani/agent-skills</b></a><br>
-<sub>🔥 Empfohlen von 7 Personen in 7 Communitys · ⭐ 127.608 · 🕒 Letzter Push 2026-12-30 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+<sub>🔥 Empfohlen von 7 Personen in 7 Communitys · ⭐ 127.731 · 🕒 Letzter Push 2026-12-30 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
 Ein Paket aus Engineering-Workflow-Skills und Slash-Befehlen, das KI-Coding-Agents durch Definieren, Bauen, Testen, Reviewen und Ausliefern führt.<br>
 <sub><b>Für</b>: Entwickler, die KI-Coding-Agents wie Claude Code, Cursor oder Codex nutzen</sub><br>
 <sub><b>Einschränkungen</b>: Das native Codex-Plugin erfordert Codex CLI v0.122+; die Lifecycle-Slash-Befehle erscheinen nicht in Copilot.</sub><br>
@@ -1009,7 +1009,7 @@ Ein Paket aus Engineering-Workflow-Skills und Slash-Befehlen, das KI-Coding-Agen
 <tr>
 <td width="240" valign="top"><a href="https://github.com/earendil-works/pi"><img src="assets/previews/1035029907.png" width="220" alt="Vorschau von earendil-works/pi"></a></td>
 <td valign="top"><a name="t-1035029907"></a><a href="https://github.com/earendil-works/pi"><b>earendil-works/pi</b></a><br>
-<sub>🔥 Empfohlen von 7 Personen in 5 Communitys · ⭐ 130.759 · 🕒 Letzter Push 2026-12-31 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+<sub>🔥 Empfohlen von 7 Personen in 5 Communitys · ⭐ 130.932 · 🕒 Letzter Push 2026-12-31 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
 Erweiterbarer Coding-Agent-Harness für das Terminal mit Bibliotheken für LLM-Zugriff über mehrere Anbieter, Agent-Runtime und Terminal-UI.<br>
 <sub><b>Für</b>: Entwickelnde, die einen anpassbaren Coding-Agent wollen</sub><br>
 <sub><b>Läuft auf</b>: macOS, Linux, Windows</sub><br>
@@ -1019,7 +1019,7 @@ Erweiterbarer Coding-Agent-Harness für das Terminal mit Bibliotheken für LLM-Z
 <tr>
 <td width="240" valign="top"><a href="https://github.com/can1357/oh-my-pi"><img src="assets/previews/1125856365.png" width="220" alt="Vorschau von can1357/oh-my-pi"></a></td>
 <td valign="top"><a name="t-1125856365"></a><a href="https://github.com/can1357/oh-my-pi"><b>can1357/oh-my-pi</b></a><br>
-<sub>🔥 Empfohlen von 7 Personen in 5 Communitys · ⭐ 42.269 · 🕒 Letzter Push 2026-12-31 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+<sub>🔥 Empfohlen von 7 Personen in 5 Communitys · ⭐ 42.327 · 🕒 Letzter Push 2026-12-31 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
 Ein von Pi geforkter Coding-Agent fürs Terminal mit Tools für LSP, Debugger, Codeausführung und Subagents.<br>
 <sub><b>Für</b>: Entwickelnde, die einen Terminal-Coding-Agent mit vielen Modellanbietern suchen</sub><br>
 <sub><b>Läuft auf</b>: macOS, Linux, Windows</sub><br>
@@ -1029,7 +1029,7 @@ Ein von Pi geforkter Coding-Agent fürs Terminal mit Tools für LSP, Debugger, C
 <tr>
 <td width="240" valign="top"><a href="https://github.com/kunchenguid/firstmate"><img src="assets/previews/1266884317.png" width="220" alt="Vorschau von kunchenguid/firstmate"></a></td>
 <td valign="top"><a name="t-1266884317"></a><a href="https://github.com/kunchenguid/firstmate"><b>kunchenguid/firstmate</b></a><br>
-<sub>🔥 Empfohlen von 6 Personen in 4 Communitys · ⭐ 9.861 · 🕒 Letzter Push 2026-12-30 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+<sub>🔥 Empfohlen von 6 Personen in 4 Communitys · ⭐ 9.877 · 🕒 Letzter Push 2027-01-01 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
 Lässt einen Agent eine Crew von Coding-Agents steuern, jeder in einem eigenen git worktree, die Pull Requests zum Review zurückliefern.<br>
 <sub><b>Für</b>: Entwickelnde, die mehrere Coding-Agent-Aufgaben parallel ausführen</sub><br>
 <sub><b>Läuft auf</b>: macOS, Linux</sub><br>
@@ -1039,7 +1039,7 @@ Lässt einen Agent eine Crew von Coding-Agents steuern, jeder in einem eigenen g
 <tr>
 <td width="240" valign="top"><a href="https://github.com/anthropics/skills"><img src="assets/previews/1061953414.png" width="220" alt="Vorschau von anthropics/skills"></a></td>
 <td valign="top"><a name="t-1061953414"></a><a href="https://github.com/anthropics/skills"><b>anthropics/skills</b></a><br>
-<sub>🔥 Empfohlen von 6 Personen in 5 Communitys · ⭐ 213.818 · 🕒 Letzter Push 2026-12-22 · ⚖️ Keine Lizenz angegeben (vor der Nutzung beim Autor nachfragen)</sub><br>
+<sub>🔥 Empfohlen von 6 Personen in 5 Communitys · ⭐ 214.075 · 🕒 Letzter Push 2026-12-22 · ⚖️ Keine Lizenz angegeben (vor der Nutzung beim Autor nachfragen)</sub><br>
 Bietet Beispiel-Agent-Skills für Claude, darunter Skills für Dokumente, Design und Entwicklung, sowie eine Spezifikation und eine Vorlage.<br>
 <sub><b>Für</b>: Claude-Nutzende, die fertige Skills oder Beispiele zum Schreiben eigener Skills suchen</sub><br>
 <sub><b>Läuft auf</b>: Web</sub><br>
@@ -1049,7 +1049,7 @@ Bietet Beispiel-Agent-Skills für Claude, darunter Skills für Dokumente, Design
 <tr>
 <td width="240" valign="top"><a href="https://github.com/rtk-ai/rtk"><img src="assets/previews/1139971460.png" width="220" alt="Vorschau von rtk-ai/rtk"></a></td>
 <td valign="top"><a name="t-1139971460"></a><a href="https://github.com/rtk-ai/rtk"><b>rtk-ai/rtk</b></a><br>
-<sub>🔥 Empfohlen von 6 Personen in 5 Communitys · ⭐ 91.908 · 🕒 Letzter Push 2026-12-31 · ⚖️ Apache-2.0 (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+<sub>🔥 Empfohlen von 6 Personen in 5 Communitys · ⭐ 92.015 · 🕒 Letzter Push 2026-12-31 · ⚖️ Apache-2.0 (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
 Ein Kommandozeilen-Proxy, der die Ausgabe von Shell-Befehlen wie Tests, Diffs und Logs komprimiert, bevor KI-Coding-Agents sie lesen.<br>
 <sub><b>Für</b>: Entwickelnde, die KI-Coding-Agents nutzen und den Token-Verbrauch senken wollen</sub><br>
 <sub><b>Läuft auf</b>: macOS, Linux, Windows</sub><br>
@@ -1059,7 +1059,7 @@ Ein Kommandozeilen-Proxy, der die Ausgabe von Shell-Befehlen wie Tests, Diffs un
 <tr>
 <td width="240" valign="top"><a href="https://github.com/Graphify-Labs/graphify"><img src="assets/previews/1200597263.png" width="220" alt="Vorschau von Graphify-Labs/graphify"></a></td>
 <td valign="top"><a name="t-1200597263"></a><a href="https://github.com/Graphify-Labs/graphify"><b>Graphify-Labs/graphify</b></a><br>
-<sub>🔥 Empfohlen von 5 Personen in 4 Communitys · ⭐ 167.219 · 🕒 Letzter Push 2026-12-30 · ⚖️ Apache-2.0 (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+<sub>🔥 Empfohlen von 5 Personen in 4 Communitys · ⭐ 167.606 · 🕒 Letzter Push 2026-12-30 · ⚖️ Apache-2.0 (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
 Wandelt eine Codebasis und ihre Dokumente in einen abfragbaren Wissensgraphen um, den KI-Coding-Assistenten nutzen können.<br>
 <sub><b>Für</b>: Entwickler, die Codebasen mithilfe von Coding-Agents verstehen wollen</sub><br>
 <sub><b>Läuft auf</b>: macOS, Linux, Windows</sub><br>
@@ -1069,7 +1069,7 @@ Wandelt eine Codebasis und ihre Dokumente in einen abfragbaren Wissensgraphen um
 <tr>
 <td width="240" valign="top"><a href="https://github.com/heydamir/unslop"><img src="assets/previews/1438623288.png" width="220" alt="Vorschau von heydamir/unslop"></a></td>
 <td valign="top"><a name="t-1438623288"></a><a href="https://github.com/heydamir/unslop"><b>heydamir/unslop</b></a><br>
-<sub>🔥 Empfohlen von 5 Personen in 5 Communitys · ⭐ 35.657 · 🕒 Letzter Push 2026-12-26 · ⚖️ CC-BY-4.0 (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+<sub>🔥 Empfohlen von 5 Personen in 5 Communitys · ⭐ 36.012 · 🕒 Letzter Push 2026-12-26 · ⚖️ CC-BY-4.0 (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
 Ein Skill für Claude Code, Codex und Google Antigravity, der nach KI aussehende Oberflächen prüft und sie in mehreren Durchgängen neu gestaltet.<br>
 <sub><b>Für</b>: Entwickelnde, die nach KI aussehende UIs in Dashboards, Apps und Landingpages überarbeiten</sub><br>
 <sub><b>Einschränkungen</b>: Website-Snapshots und Story-Videos erfordern Playwright mit Chromium; Story-Videos erfordern zusätzlich ffmpeg.</sub><br>
@@ -1078,7 +1078,7 @@ Ein Skill für Claude Code, Codex und Google Antigravity, der nach KI aussehende
 <tr>
 <td width="240" valign="top"><a href="https://github.com/NousResearch/hermes-agent"><img src="assets/previews/1024554267.png" width="220" alt="Vorschau von NousResearch/hermes-agent"></a></td>
 <td valign="top"><a name="t-1024554267"></a><a href="https://github.com/NousResearch/hermes-agent"><b>NousResearch/hermes-agent</b></a><br>
-<sub>🔥 Empfohlen von 5 Personen in 4 Communitys · ⭐ 278.299 · 🕒 Letzter Push 2026-12-31 · ⚖️ Eigene Lizenz (vor kommerzieller Nutzung Bedingungen lesen)</sub><br>
+<sub>🔥 Empfohlen von 5 Personen in 4 Communitys · ⭐ 278.593 · 🕒 Letzter Push 2027-01-01 · ⚖️ Eigene Lizenz (vor kommerzieller Nutzung Bedingungen lesen)</sub><br>
 Ein KI-Agent, der sich Vorlieben merkt, frühere Unterhaltungen durchsucht und komplexe Aufgaben in wiederverwendbare Skills umwandelt.<br>
 <sub><b>Für</b>: Alle, die einen dauerhaften KI-Agent auf ihrem Rechner oder Server wollen</sub><br>
 <sub><b>Läuft auf</b>: macOS, Windows, Linux, Android, iOS</sub><br>
@@ -1087,7 +1087,7 @@ Ein KI-Agent, der sich Vorlieben merkt, frühere Unterhaltungen durchsucht und k
 <tr>
 <td width="240" valign="top"><a href="https://github.com/stablyai/orca"><img src="assets/previews/1183888342.png" width="220" alt="Vorschau von stablyai/orca"></a></td>
 <td valign="top"><a name="t-1183888342"></a><a href="https://github.com/stablyai/orca"><b>stablyai/orca</b></a><br>
-<sub>🔥 Empfohlen von 5 Personen in 4 Communitys · ⭐ 226.368 · 🕒 Letzter Push 2026-12-31 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+<sub>🔥 Empfohlen von 5 Personen in 4 Communitys · ⭐ 228.446 · 🕒 Letzter Push 2027-01-01 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
 Eine Agent-IDE, die CLI-Coding-Agents in parallelen Worktrees ausführt, mit Orchestrierung, Diff-Review, Remote-Hosts und mobiler App.<br>
 <sub><b>Für</b>: Entwickler, die mehrere Coding-Agents mit eigenen Abonnements betreiben</sub><br>
 <sub><b>Läuft auf</b>: macOS, Windows, Linux, iOS, Android</sub><br>
@@ -1097,7 +1097,7 @@ Eine Agent-IDE, die CLI-Coding-Agents in parallelen Worktrees ausführt, mit Orc
 <tr>
 <td width="240" valign="top"><a href="https://github.com/elie222/rakazo"><img src="assets/previews/1332781509.png" width="220" alt="Vorschau von elie222/rakazo"></a></td>
 <td valign="top"><a name="t-1332781509"></a><a href="https://github.com/elie222/rakazo"><b>elie222/rakazo</b></a><br>
-<sub>🔥 Empfohlen von 5 Personen in 4 Communitys · ⭐ 12.885 · 🕒 Letzter Push 2026-12-31 · ⚖️ Apache-2.0 (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+<sub>🔥 Empfohlen von 5 Personen in 4 Communitys · ⭐ 12.931 · 🕒 Letzter Push 2027-01-01 · ⚖️ Apache-2.0 (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
 Selbst gehostete Plattform für KI-Bots mit jeweils eigenem Gedächtnis, eigenen Routinen, Apps und Computer, die ein gewähltes Modell nutzen.<br>
 <sub><b>Für</b>: Alle, die selbst gehostete KI-Agenten als Teammitglieder und Alternative zu Grok Bot wollen</sub><br>
 <sub><b>Läuft auf</b>: Web, macOS, iOS, Android, Linux</sub><br>
@@ -1108,7 +1108,7 @@ Selbst gehostete Plattform für KI-Bots mit jeweils eigenem Gedächtnis, eigenen
 <tr>
 <td width="240" valign="top"><a href="https://github.com/nolabs-ai/nono"><img src="assets/previews/1146550474.png" width="220" alt="Vorschau von nolabs-ai/nono"></a></td>
 <td valign="top"><a name="t-1146550474"></a><a href="https://github.com/nolabs-ai/nono"><b>nolabs-ai/nono</b></a><br>
-<sub>🔥 Empfohlen von 5 Personen in 4 Communitys · ⭐ 5.664 · 🕒 Letzter Push 2026-12-28 · ⚖️ Apache-2.0 (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+<sub>🔥 Empfohlen von 5 Personen in 4 Communitys · ⭐ 5.676 · 🕒 Letzter Push 2026-12-31 · ⚖️ Apache-2.0 (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
 Sandboxt KI-Agents mit vom Kernel erzwungenen Beschränkungen für Dateien, Netzwerk und Zugangsdaten, inklusive Auditing und Datei-Rollback.<br>
 <sub><b>Für</b>: Entwickelnde, die Coding-Agents ausführen und deren Zugriff einschränken wollen</sub><br>
 <sub><b>Läuft auf</b>: macOS, Linux, Windows</sub><br>
@@ -1118,7 +1118,7 @@ Sandboxt KI-Agents mit vom Kernel erzwungenen Beschränkungen für Dateien, Netz
 <tr>
 <td width="240" valign="top"><a href="https://github.com/microsoft/FreeHand"><img src="assets/previews/1461163610.png" width="220" alt="Vorschau von microsoft/FreeHand"></a></td>
 <td valign="top"><a name="t-1461163610"></a><a href="https://github.com/microsoft/FreeHand"><b>microsoft/FreeHand</b></a><br>
-<sub>🔥 Empfohlen von 5 Personen in 2 Communitys · ⭐ 15.439 · 🕒 Letzter Push 2026-12-31 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+<sub>🔥 Empfohlen von 5 Personen in 2 Communitys · ⭐ 15.546 · 🕒 Letzter Push 2027-01-01 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
 Agent-Harness, der einem Modell ein einziges Bash-Tool, eine kurze Beschreibung der Laufzeitumgebung und die Kontrolle über seinen eigenen Kontext gibt.<br>
 <sub><b>Für</b>: Entwickelnde, die Coding-Agents mit Frontier-Modellen betreiben</sub><br>
 <sub><b>Läuft auf</b>: macOS, Linux, Windows</sub><br>
@@ -1128,7 +1128,7 @@ Agent-Harness, der einem Modell ein einziges Bash-Tool, eine kurze Beschreibung 
 <tr>
 <td width="240" valign="top"><a href="https://github.com/agegr/pi-web"><img src="assets/previews/1188718672.png" width="220" alt="Vorschau von agegr/pi-web"></a></td>
 <td valign="top"><a name="t-1188718672"></a><a href="https://github.com/agegr/pi-web"><b>agegr/pi-web</b></a><br>
-<sub>🔥 Empfohlen von 5 Personen in 2 Communitys · ⭐ 9.895 · 🕒 Letzter Push 2026-12-30 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+<sub>🔥 Empfohlen von 5 Personen in 2 Communitys · ⭐ 9.943 · 🕒 Letzter Push 2026-12-31 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
 Lokale Browser-Oberfläche für den Coding-Agent pi, um Sitzungen auszuführen, Modelle zu konfigurieren und Projektdateien einzusehen.<br>
 <sub><b>Für</b>: Nutzende des Coding-Agents pi, die eine Browser-Oberfläche bevorzugen</sub><br>
 <sub><b>Läuft auf</b>: macOS, Windows, Linux, Web</sub><br>
@@ -1138,7 +1138,7 @@ Lokale Browser-Oberfläche für den Coding-Agent pi, um Sitzungen auszuführen, 
 <tr>
 <td width="240" valign="top"><a href="https://github.com/homeassistant-ai/ha-mcp"><img src="assets/previews/1056618941.png" width="220" alt="Vorschau von homeassistant-ai/ha-mcp"></a></td>
 <td valign="top"><a name="t-1056618941"></a><a href="https://github.com/homeassistant-ai/ha-mcp"><b>homeassistant-ai/ha-mcp</b></a><br>
-<sub>🔥 Empfohlen von 5 Personen in 1 Community · ⭐ 8.674 · 🕒 Letzter Push 2026-12-31 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+<sub>🔥 Empfohlen von 5 Personen in 1 Community · ⭐ 8.684 · 🕒 Letzter Push 2027-01-01 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
 Ein MCP-Server, mit dem KI-Assistenten Home Assistant konfigurieren, verwalten und automatisieren.<br>
 <sub><b>Für</b>: Home-Assistant-Nutzende, die ihr Setup mit KI-Assistenten verwalten</sub><br>
 <sub><b>Einschränkungen</b>: Die Integration erfordert Home Assistant Core 2026.12.1 oder neuer; pro Home-Assistant-Instanz nur einen Server betreiben.</sub><br>
@@ -1168,7 +1168,7 @@ Ein Proxy zwischen Coding-Agent und Modellserver, der alte Tool-Ausgaben in ein 
 <tr>
 <td width="240" valign="top"><a href="https://github.com/ranxianglei/billion-context"><img src="assets/previews/1324949198.png" width="220" alt="Vorschau von ranxianglei/billion-context"></a></td>
 <td valign="top"><a name="t-1324949198"></a><a href="https://github.com/ranxianglei/billion-context"><b>ranxianglei/billion-context</b></a><br>
-<sub>🔥 Empfohlen von 4 Personen in 2 Communitys · ⭐ 9.857 · 🕒 Letzter Push 2026-12-31 · ⚖️ Eigene Lizenz (vor kommerzieller Nutzung Bedingungen lesen)</sub><br>
+<sub>🔥 Empfohlen von 4 Personen in 2 Communitys · ⭐ 9.885 · 🕒 Letzter Push 2027-01-01 · ⚖️ Eigene Lizenz (vor kommerzieller Nutzung Bedingungen lesen)</sub><br>
 Ein Proxy und Plugin zwischen Coding-Agents und Modell-APIs, mit dem das Modell den Gesprächsverlauf in umkehrbare Zusammenfassungen komprimieren kann.<br>
 <sub><b>Für</b>: Nutzende von Coding-Agents mit langen Sitzungen oder kleinen Kontextfenstern</sub><br>
 <sub><b>Installation</b>: <code>npm install -g billion-context --prefix=~/.local</code></sub></td>
@@ -1176,7 +1176,7 @@ Ein Proxy und Plugin zwischen Coding-Agents und Modell-APIs, mit dem das Modell 
 <tr>
 <td width="240" valign="top"><a href="https://github.com/Fission-AI/OpenSpec"><img src="assets/previews/1032459340.png" width="220" alt="Vorschau von Fission-AI/OpenSpec"></a></td>
 <td valign="top"><a name="t-1032459340"></a><a href="https://github.com/Fission-AI/OpenSpec"><b>Fission-AI/OpenSpec</b></a><br>
-<sub>🔥 Empfohlen von 4 Personen in 3 Communitys · ⭐ 78.119 · 🕒 Letzter Push 2026-12-31 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+<sub>🔥 Empfohlen von 4 Personen in 3 Communitys · ⭐ 78.147 · 🕒 Letzter Push 2026-12-31 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
 Ergänzt KI-Coding-Assistenten um eine Spezifikationsebene, damit Vorschläge, Anforderungen, Design und Aufgaben vor dem Programmieren abgestimmt sind.<br>
 <sub><b>Für</b>: Entwickelnde und Teams, die ihre Arbeit mit KI-Coding-Assistenten planen</sub><br>
 <sub><b>Läuft auf</b>: macOS, Linux, Windows</sub><br>
@@ -1186,7 +1186,7 @@ Ergänzt KI-Coding-Assistenten um eine Spezifikationsebene, damit Vorschläge, A
 <tr>
 <td width="240" valign="top"><a href="https://github.com/turnstonelabs/turnstone"><img src="assets/previews/1170417816.png" width="220" alt="Vorschau von turnstonelabs/turnstone"></a></td>
 <td valign="top"><a name="t-1170417816"></a><a href="https://github.com/turnstonelabs/turnstone"><b>turnstonelabs/turnstone</b></a><br>
-<sub>🔥 Empfohlen von 4 Personen in 3 Communitys · ⭐ 2.176 · 🕒 Letzter Push 2026-12-31 · ⚖️ Apache-2.0 (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+<sub>🔥 Empfohlen von 4 Personen in 3 Communitys · ⭐ 2.184 · 🕒 Letzter Push 2026-12-31 · ⚖️ Apache-2.0 (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
 Selbst gehosteter Orchestrator, der LLM-Agents Shell-, Datei-, Such- und Web-Tools bereitstellt und sie über einen Cluster hinweg ausführt.<br>
 <sub><b>Für</b>: Alle, die Tool-nutzende KI-Agents auf eigener Hardware betreiben</sub><br>
 <sub><b>Läuft auf</b>: Linux, Web</sub><br>
@@ -1196,7 +1196,7 @@ Selbst gehosteter Orchestrator, der LLM-Agents Shell-, Datei-, Such- und Web-Too
 <tr>
 <td width="240" valign="top"><a href="https://github.com/openai/codex"><img src="assets/previews/965415649.png" width="220" alt="Vorschau von openai/codex"></a></td>
 <td valign="top"><a name="t-965415649"></a><a href="https://github.com/openai/codex"><b>openai/codex</b></a><br>
-<sub>🔥 Empfohlen von 4 Personen in 4 Communitys · ⭐ 140.753 · 🕒 Letzter Push 2026-12-28 · ⚖️ Apache-2.0 (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+<sub>🔥 Empfohlen von 4 Personen in 4 Communitys · ⭐ 140.880 · 🕒 Letzter Push 2026-12-28 · ⚖️ Apache-2.0 (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
 Ein Coding-Agent von OpenAI, der im Terminal auf dem eigenen Rechner läuft.<br>
 <sub><b>Für</b>: Entwickelnde, die einen Coding-Agent im Terminal mit ChatGPT-Abo oder API-Keys nutzen wollen</sub><br>
 <sub><b>Läuft auf</b>: macOS, Windows, Linux</sub><br>
@@ -1206,7 +1206,7 @@ Ein Coding-Agent von OpenAI, der im Terminal auf dem eigenen Rechner läuft.<br>
 <tr>
 <td width="240" valign="top"><a href="https://github.com/trycua/cua"><img src="assets/previews/925270205.png" width="220" alt="Vorschau von trycua/cua"></a></td>
 <td valign="top"><a name="t-925270205"></a><a href="https://github.com/trycua/cua"><b>trycua/cua</b></a><br>
-<sub>🔥 Empfohlen von 4 Personen in 4 Communitys · ⭐ 37.469 · 🕒 Letzter Push 2026-12-31 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+<sub>🔥 Empfohlen von 4 Personen in 4 Communitys · ⭐ 37.571 · 🕒 Letzter Push 2027-01-01 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
 Lässt KI-Agenten Desktop-Apps und Browser über CLI und MCP bedienen, mit Tools für lokale VMs und Sandboxes.<br>
 <sub><b>Für</b>: Entwicklungsteams, die KI-Agenten die Steuerung von Desktops und Browsern übertragen</sub><br>
 <sub><b>Läuft auf</b>: macOS, Windows, Linux</sub><br>
@@ -1217,7 +1217,7 @@ Lässt KI-Agenten Desktop-Apps und Browser über CLI und MCP bedienen, mit Tools
 <tr>
 <td width="240" valign="top"><a href="https://github.com/google/elephant-goldfish-model"><img src="assets/previews/1368596582.png" width="220" alt="Vorschau von google/elephant-goldfish-model"></a></td>
 <td valign="top"><a name="t-1368596582"></a><a href="https://github.com/google/elephant-goldfish-model"><b>google/elephant-goldfish-model</b></a><br>
-<sub>🔥 Empfohlen von 4 Personen in 4 Communitys · ⭐ 28.748 · 🕒 Letzter Push 2026-12-30 · ⚖️ Apache-2.0 (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+<sub>🔥 Empfohlen von 4 Personen in 4 Communitys · ⭐ 28.800 · 🕒 Letzter Push 2026-12-30 · ⚖️ Apache-2.0 (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
 Plugin für KI-Assistenten, das Design-Spezifikationen mit Projektkontext entwirft und sie mit frischen Subagents prüft.<br>
 <sub><b>Für</b>: Entwicklungsteams, die Software mit Coding-Agents entwerfen und reviewen</sub><br>
 <sub><b>Läuft auf</b>: Web</sub><br>
@@ -1227,7 +1227,7 @@ Plugin für KI-Assistenten, das Design-Spezifikationen mit Projektkontext entwir
 <tr>
 <td width="240" valign="top"><a href="https://github.com/akitaonrails/ai-memory"><img src="assets/previews/1246148135.png" width="220" alt="Vorschau von akitaonrails/ai-memory"></a></td>
 <td valign="top"><a name="t-1246148135"></a><a href="https://github.com/akitaonrails/ai-memory"><b>akitaonrails/ai-memory</b></a><br>
-<sub>🔥 Empfohlen von 4 Personen in 4 Communitys · ⭐ 17.462 · 🕒 Letzter Push 2026-12-31 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+<sub>🔥 Empfohlen von 4 Personen in 4 Communitys · ⭐ 17.485 · 🕒 Letzter Push 2026-12-31 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
 Selbst gehosteter Server, der KI-Coding-Agents ein gemeinsames Langzeitgedächtnis gibt, als git-gestütztes Markdown gespeichert, mit Übergaben zwischen Agents.<br>
 <sub><b>Für</b>: Entwickelnde, die zwischen Coding-Agents, Rechnern oder Teammitgliedern wechseln</sub><br>
 <sub><b>Läuft auf</b>: Linux, macOS, Windows, Android</sub><br>
@@ -1237,7 +1237,7 @@ Selbst gehosteter Server, der KI-Coding-Agents ein gemeinsames Langzeitgedächtn
 <tr>
 <td width="240" valign="top"><a href="https://github.com/tontinton/maki"><img src="assets/previews/1157304112.png" width="220" alt="Vorschau von tontinton/maki"></a></td>
 <td valign="top"><a name="t-1157304112"></a><a href="https://github.com/tontinton/maki"><b>tontinton/maki</b></a><br>
-<sub>🔥 Empfohlen von 4 Personen in 2 Communitys · ⭐ 1.716 · 🕒 Letzter Push 2026-12-30 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+<sub>🔥 Empfohlen von 4 Personen in 2 Communitys · ⭐ 1.722 · 🕒 Letzter Push 2027-01-01 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
 Ein in Rust geschriebener KI-Coding-Agent für das Terminal, der den Verbrauch von Kontext-Token begrenzt und sich mit Lua-Plugins erweitern lässt.<br>
 <sub><b>Für</b>: Entwickler, die einen Token-sparenden, skriptfähigen Coding-Agent für das Terminal suchen</sub><br>
 <sub><b>Läuft auf</b>: Linux, macOS, Windows</sub><br>
@@ -1247,7 +1247,7 @@ Ein in Rust geschriebener KI-Coding-Agent für das Terminal, der den Verbrauch v
 <tr>
 <td width="240" valign="top"><a href="https://github.com/Dodaios/ste80-humanizer"><img src="assets/previews/1451662178.png" width="220" alt="Vorschau von Dodaios/ste80-humanizer"></a></td>
 <td valign="top"><a name="t-1451662178"></a><a href="https://github.com/Dodaios/ste80-humanizer"><b>Dodaios/ste80-humanizer</b></a><br>
-<sub>🔥 Empfohlen von 4 Personen in 2 Communitys · ⭐ 1.480 · 🕒 Letzter Push 2026-12-21 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+<sub>🔥 Empfohlen von 4 Personen in 2 Communitys · ⭐ 1.483 · 🕒 Letzter Push 2026-12-21 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
 Ein Agent-Skill, der typische Merkmale von KI-Texten entfernt und Texte in Richtung ASD-STE100 Simplified Technical English umschreibt.<br>
 <sub><b>Für</b>: Alle, die möchten, dass KI-geschriebene Dokumentation und Erklärungen klar lesbar sind</sub><br>
 <sub><b>Einschränkungen</b>: Das Umgehen von KI-Detektoren ist kein Ziel.</sub><br>
@@ -1265,7 +1265,7 @@ Claude Code Skill, der Fließtext in ASD-STE100 Simplified Technical English ums
 <tr>
 <td width="240" valign="top"><a href="https://github.com/anomalyco/opencode"><img src="assets/previews/975734319.png" width="220" alt="Vorschau von anomalyco/opencode"></a></td>
 <td valign="top"><a name="t-975734319"></a><a href="https://github.com/anomalyco/opencode"><b>anomalyco/opencode</b></a><br>
-<sub>🔥 Empfohlen von 4 Personen in 3 Communitys · ⭐ 238.062 · 🕒 Letzter Push 2026-12-31 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+<sub>🔥 Empfohlen von 4 Personen in 3 Communitys · ⭐ 238.380 · 🕒 Letzter Push 2027-01-01 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
 Ein Open-Source-KI-Coding-Agent mit Terminal-Oberfläche und einer Desktop-App in der Beta-Phase.<br>
 <sub><b>Für</b>: Entwickler und Entwicklerinnen, die für Programmieraufgaben einen KI-Agenten nutzen möchten</sub><br>
 <sub><b>Läuft auf</b>: macOS, Windows, Linux</sub><br>
@@ -1284,7 +1284,7 @@ Spezifiziert ein Markdown-Format mit YAML-Frontmatter für agentenlesbares Wisse
 <tr>
 <td width="240" valign="top"><a href="https://github.com/samuelgursky/davinci-resolve-mcp"><img src="assets/previews/950355259.png" width="220" alt="Vorschau von samuelgursky/davinci-resolve-mcp"></a></td>
 <td valign="top"><a name="t-950355259"></a><a href="https://github.com/samuelgursky/davinci-resolve-mcp"><b>samuelgursky/davinci-resolve-mcp</b></a><br>
-<sub>🔥 Empfohlen von 3 Personen in 4 Communitys · ⭐ 5.051 · 🕒 Letzter Push 2026-12-30 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+<sub>🔥 Empfohlen von 3 Personen in 4 Communitys · ⭐ 5.057 · 🕒 Letzter Push 2026-12-31 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
 MCP-Server, mit dem KI-Assistenten DaVinci Resolve Studio über dessen offizielle Scripting API steuern.<br>
 <sub><b>Für</b>: Cutterinnen und Cutter, die DaVinci Resolve von KI-Assistenten bedienen lassen wollen</sub><br>
 <sub><b>Läuft auf</b>: macOS, Windows, Linux</sub><br>
@@ -1294,7 +1294,7 @@ MCP-Server, mit dem KI-Assistenten DaVinci Resolve Studio über dessen offiziell
 <tr>
 <td width="240" valign="top"><a href="https://github.com/milind-soni/OpenMausBot"><img src="assets/previews/1331261687.png" width="220" alt="Vorschau von milind-soni/OpenMausBot"></a></td>
 <td valign="top"><a name="t-1331261687"></a><a href="https://github.com/milind-soni/OpenMausBot"><b>milind-soni/OpenMausBot</b></a><br>
-<sub>🔥 Empfohlen von 3 Personen in 3 Communitys · ⭐ 33.706 · 🕒 Letzter Push 2026-12-31 · ⚖️ Apache-2.0 (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+<sub>🔥 Empfohlen von 3 Personen in 3 Communitys · ⭐ 33.798 · 🕒 Letzter Push 2026-12-31 · ⚖️ Apache-2.0 (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
 Eine App im Chat-Stil, die mehrere KI-Agenten über Claude, Codex oder Grok Build ausführt, jeweils mit eigenem Modell, Computer und eigenen Apps.<br>
 <sub><b>Für</b>: Alle, die eine selbst gehostete Alternative zu Agent-Apps im Stil von Grok Bot suchen</sub><br>
 <sub><b>Läuft auf</b>: macOS, Windows, Linux</sub><br>
@@ -1304,7 +1304,7 @@ Eine App im Chat-Stil, die mehrere KI-Agenten über Claude, Codex oder Grok Buil
 <tr>
 <td width="240" valign="top"><a href="https://github.com/bmad-code-org/BMAD-METHOD"><img src="assets/previews/965615190.png" width="220" alt="Vorschau von bmad-code-org/BMAD-METHOD"></a></td>
 <td valign="top"><a name="t-965615190"></a><a href="https://github.com/bmad-code-org/BMAD-METHOD"><b>bmad-code-org/BMAD-METHOD</b></a><br>
-<sub>🔥 Empfohlen von 3 Personen in 2 Communitys · ⭐ 57.563 · 🕒 Letzter Push 2026-12-31 · ⚖️ Eigene Lizenz (vor kommerzieller Nutzung Bedingungen lesen)</sub><br>
+<sub>🔥 Empfohlen von 3 Personen in 2 Communitys · ⭐ 57.588 · 🕒 Letzter Push 2027-01-01 · ⚖️ Eigene Lizenz (vor kommerzieller Nutzung Bedingungen lesen)</sub><br>
 Stellt Agent-Skills und Workflows bereit, die KI-Coding-Tools durch Planung, Entwurf, Umsetzung und Verifikation von Softwareänderungen führen.<br>
 <sub><b>Für</b>: Einzelentwickelnde und Teams, die Software mit KI-Coding-Tools entwickeln</sub><br>
 <sub><b>Einschränkungen</b>: Benötigt ein Skills-fähiges KI-Coding-Tool, uv, Node.js 22+ mit npm und Git.</sub><br>
@@ -1313,7 +1313,7 @@ Stellt Agent-Skills und Workflows bereit, die KI-Coding-Tools durch Planung, Ent
 <tr>
 <td width="240" valign="top"><a href="https://github.com/affaan-m/ECC"><img src="assets/previews/1136590548.png" width="220" alt="Vorschau von affaan-m/ECC"></a></td>
 <td valign="top"><a name="t-1136590548"></a><a href="https://github.com/affaan-m/ECC"><b>affaan-m/ECC</b></a><br>
-<sub>🔥 Empfohlen von 3 Personen in 3 Communitys · ⭐ 332.308 · 🕒 Letzter Push 2026-12-30 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+<sub>🔥 Empfohlen von 3 Personen in 3 Communitys · ⭐ 332.749 · 🕒 Letzter Push 2026-12-31 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
 Ergänzt Claude Code, Codex und andere Coding-Agent-Harnesses um Agents, Skills, Befehle, Hooks, Regeln und Memory.<br>
 <sub><b>Für</b>: Entwickelnde, die Claude Code, Codex oder andere Coding-Agents nutzen</sub><br>
 <sub><b>Läuft auf</b>: Windows</sub><br>
@@ -1323,7 +1323,7 @@ Ergänzt Claude Code, Codex und andere Coding-Agent-Harnesses um Agents, Skills,
 <tr>
 <td width="240" valign="top"><a href="https://github.com/Alishahryar1/free-claude-code"><img src="assets/previews/1144520675.png" width="220" alt="Vorschau von Alishahryar1/free-claude-code"></a></td>
 <td valign="top"><a name="t-1144520675"></a><a href="https://github.com/Alishahryar1/free-claude-code"><b>Alishahryar1/free-claude-code</b></a><br>
-<sub>🔥 Empfohlen von 3 Personen in 3 Communitys · ⭐ 82.988 · 🕒 Letzter Push 2026-12-29 · ⚖️ Eigene Lizenz (vor kommerzieller Nutzung Bedingungen lesen)</sub><br>
+<sub>🔥 Empfohlen von 3 Personen in 3 Communitys · ⭐ 83.126 · 🕒 Letzter Push 2026-12-29 · ⚖️ Eigene Lizenz (vor kommerzieller Nutzung Bedingungen lesen)</sub><br>
 Leitet Coding-Agents wie Claude Code und Codex an Modelle von kostenlosen, kostenpflichtigen, Abo- oder lokalen Anbietern weiter.<br>
 <sub><b>Für</b>: Nutzende von Coding-Agents, die kostenlose oder alternative Modellanbieter suchen</sub><br>
 <sub><b>Läuft auf</b>: macOS, Windows, Linux</sub><br>
@@ -1333,7 +1333,7 @@ Leitet Coding-Agents wie Claude Code und Codex an Modelle von kostenlosen, koste
 <tr>
 <td width="240" valign="top"><a href="https://github.com/vercel-labs/agent-browser"><img src="assets/previews/1132001614.png" width="220" alt="Vorschau von vercel-labs/agent-browser"></a></td>
 <td valign="top"><a name="t-1132001614"></a><a href="https://github.com/vercel-labs/agent-browser"><b>vercel-labs/agent-browser</b></a><br>
-<sub>🔥 Empfohlen von 3 Personen in 3 Communitys · ⭐ 57.111 · 🕒 Letzter Push 2026-12-30 · ⚖️ Apache-2.0 (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+<sub>🔥 Empfohlen von 3 Personen in 3 Communitys · ⭐ 57.167 · 🕒 Letzter Push 2026-12-30 · ⚖️ Apache-2.0 (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
 Kommandozeilen-Tool, mit dem KI-Agenten Webseiten öffnen, sie als Accessibility-Trees lesen und mit Elementen interagieren können.<br>
 <sub><b>Für</b>: Entwickelnde, deren KI-Agenten einen Webbrowser steuern müssen</sub><br>
 <sub><b>Läuft auf</b>: macOS, Linux, Windows</sub><br>
@@ -1343,7 +1343,7 @@ Kommandozeilen-Tool, mit dem KI-Agenten Webseiten öffnen, sie als Accessibility
 <tr>
 <td width="240" valign="top"><a href="https://github.com/walidboulanouar/freefall"><img src="assets/previews/1497050842.png" width="220" alt="Vorschau von walidboulanouar/freefall"></a></td>
 <td valign="top"><a name="t-1497050842"></a><a href="https://github.com/walidboulanouar/freefall"><b>walidboulanouar/freefall</b></a><br>
-<sub>🔥 Empfohlen von 3 Personen in 3 Communitys · ⭐ 47.819 · 🕒 Letzter Push 2026-12-30 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+<sub>🔥 Empfohlen von 3 Personen in 3 Communitys · ⭐ 48.336 · 🕒 Letzter Push 2026-12-30 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
 Sprach- und Bildschirm-Agent, der den Desktop nach gesprochenen Anweisungen steuert und gehostete oder lokale Modelle nutzt.<br>
 <sub><b>Für</b>: Alle, die ihren Computer per Sprache mit einem KI-Modell ihrer Wahl steuern möchten</sub><br>
 <sub><b>Läuft auf</b>: macOS, Windows, Linux</sub><br>
@@ -1354,7 +1354,7 @@ Sprach- und Bildschirm-Agent, der den Desktop nach gesprochenen Anweisungen steu
 <tr>
 <td width="240" valign="top"><a href="https://github.com/tobi/qmd"><img src="assets/previews/1112365301.png" width="220" alt="Vorschau von tobi/qmd"></a></td>
 <td valign="top"><a name="t-1112365301"></a><a href="https://github.com/tobi/qmd"><b>tobi/qmd</b></a><br>
-<sub>🔥 Empfohlen von 3 Personen in 3 Communitys · ⭐ 32.439 · 🕒 Letzter Push 2026-12-19 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+<sub>🔥 Empfohlen von 3 Personen in 3 Communitys · ⭐ 32.459 · 🕒 Letzter Push 2026-12-19 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
 On-Device-Suchmaschine für Markdown-Notizen und Dokumente, die Stichwortsuche, Vektorsuche und LLM-Re-Ranking kombiniert.<br>
 <sub><b>Für</b>: Alle, die KI-Agenten eine lokale Suche über Notizen und Dokumente bereitstellen</sub><br>
 <sub><b>Einschränkungen</b>: Die Endpunkte des HTTP-Servers sind nicht authentifiziert; bei Erreichbarkeit von außerhalb des Hosts eine eigene Authentifizierung ergänzen.</sub><br>
@@ -1363,7 +1363,7 @@ On-Device-Suchmaschine für Markdown-Notizen und Dokumente, die Stichwortsuche, 
 <tr>
 <td width="240" valign="top"><a href="https://github.com/alvinunreal/oh-my-opencode-slim"><img src="assets/previews/1135179558.png" width="220" alt="Vorschau von alvinunreal/oh-my-opencode-slim"></a></td>
 <td valign="top"><a name="t-1135179558"></a><a href="https://github.com/alvinunreal/oh-my-opencode-slim"><b>alvinunreal/oh-my-opencode-slim</b></a><br>
-<sub>🔥 Empfohlen von 3 Personen in 3 Communitys · ⭐ 10.679 · 🕒 Letzter Push 2026-12-30 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+<sub>🔥 Empfohlen von 3 Personen in 3 Communitys · ⭐ 10.690 · 🕒 Letzter Push 2026-12-31 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
 Ein OpenCode-Plugin, dessen Orchestrator Coding-Aufgaben an spezialisierte Agents delegiert, die sich jeweils mit einem anderen Modell konfigurieren lassen.<br>
 <sub><b>Für</b>: OpenCode-Nutzende, die Modelle über spezialisierte Agents hinweg mischen wollen</sub><br>
 <sub><b>Einschränkungen</b>: Erfordert OpenCode 2.6.0 oder neuer.</sub><br>
@@ -1372,7 +1372,7 @@ Ein OpenCode-Plugin, dessen Orchestrator Coding-Aufgaben an spezialisierte Agent
 <tr>
 <td width="240" valign="top"><a href="https://github.com/wrr/drop"><img src="assets/previews/1026136236.png" width="220" alt="Vorschau von wrr/drop"></a></td>
 <td valign="top"><a name="t-1026136236"></a><a href="https://github.com/wrr/drop"><b>wrr/drop</b></a><br>
-<sub>🔥 Empfohlen von 3 Personen in 3 Communitys · ⭐ 413 · 🕒 Letzter Push 2026-12-23 · ⚖️ Apache-2.0 (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+<sub>🔥 Empfohlen von 3 Personen in 3 Communitys · ⭐ 414 · 🕒 Letzter Push 2026-12-23 · ⚖️ Apache-2.0 (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
 Erstellt Linux-Sandboxes, die Programme und Coding-Agents isolieren und dabei installierte Programme sowie ausgewählte Konfigurationsdateien verfügbar halten.<br>
 <sub><b>Für</b>: Linux-Entwickelnde, die Coding-Agents lokal in einer Sandbox ausführen wollen</sub><br>
 <sub><b>Läuft auf</b>: Linux</sub><br>
@@ -1382,7 +1382,7 @@ Erstellt Linux-Sandboxes, die Programme und Coding-Agents isolieren und dabei in
 <tr>
 <td width="240" valign="top"><a href="https://github.com/hindsightai/hindsight"><img src="assets/previews/1086419061.png" width="220" alt="Vorschau von hindsightai/hindsight"></a></td>
 <td valign="top"><a name="t-1086419061"></a><a href="https://github.com/hindsightai/hindsight"><b>hindsightai/hindsight</b></a><br>
-<sub>🔥 Empfohlen von 3 Personen in 2 Communitys · ⭐ 77.291 · 🕒 Letzter Push 2026-12-30 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+<sub>🔥 Empfohlen von 3 Personen in 2 Communitys · ⭐ 77.429 · 🕒 Letzter Push 2026-12-31 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
 Ein Gedächtnissystem für KI-Agents, das Informationen speichert, abruft und reflektiert, selbst gehostet oder als Cloud-Dienst.<br>
 <sub><b>Für</b>: Entwickelnde, die KI-Agents und Coding-Assistenten um ein Langzeitgedächtnis erweitern</sub><br>
 <sub><b>Läuft auf</b>: Linux, macOS, Windows</sub><br>
@@ -1392,7 +1392,7 @@ Ein Gedächtnissystem für KI-Agents, das Informationen speichert, abruft und re
 <tr>
 <td width="240" valign="top"><a href="https://github.com/aaif-goose/goose"><img src="assets/previews/846698999.png" width="220" alt="Vorschau von aaif-goose/goose"></a></td>
 <td valign="top"><a name="t-846698999"></a><a href="https://github.com/aaif-goose/goose"><b>aaif-goose/goose</b></a><br>
-<sub>🔥 Empfohlen von 3 Personen in 2 Communitys · ⭐ 58.412 · 🕒 Letzter Push 2026-12-29 · ⚖️ Apache-2.0 (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+<sub>🔥 Empfohlen von 3 Personen in 2 Communitys · ⭐ 58.435 · 🕒 Letzter Push 2026-12-31 · ⚖️ Apache-2.0 (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
 Universeller KI-Agent mit Desktop-App, CLI und ACP-Server sowie wiederverwendbaren Rust-Komponenten zum Bauen von Agenten.<br>
 <sub><b>Für</b>: Entwickelnde, die einen Open-Source-Agent für Coding oder App-Backends suchen</sub><br>
 <sub><b>Läuft auf</b>: macOS, Linux, Windows</sub><br>
@@ -1402,7 +1402,7 @@ Universeller KI-Agent mit Desktop-App, CLI und ACP-Server sowie wiederverwendbar
 <tr>
 <td width="240" valign="top"><a href="https://github.com/getpaseo/paseo"><img src="assets/previews/1075381375.png" width="220" alt="Vorschau von getpaseo/paseo"></a></td>
 <td valign="top"><a name="t-1075381375"></a><a href="https://github.com/getpaseo/paseo"><b>getpaseo/paseo</b></a><br>
-<sub>🔥 Empfohlen von 3 Personen in 2 Communitys · ⭐ 29.448 · 🕒 Letzter Push 2026-12-31 · ⚖️ Eigene Lizenz (vor kommerzieller Nutzung Bedingungen lesen)</sub><br>
+<sub>🔥 Empfohlen von 3 Personen in 2 Communitys · ⭐ 29.512 · 🕒 Letzter Push 2027-01-01 · ⚖️ Eigene Lizenz (vor kommerzieller Nutzung Bedingungen lesen)</sub><br>
 Führt mehrere Coding-Agents auf eigenen Rechnern aus und orchestriert sie, steuerbar per Desktop, Mobilgerät, Web oder CLI.<br>
 <sub><b>Für</b>: Entwickelnde, die mehrere Coding-Agents betreiben, auch vom Smartphone aus</sub><br>
 <sub><b>Läuft auf</b>: macOS, Windows, Linux, Android, iOS, Web</sub><br>
@@ -1412,7 +1412,7 @@ Führt mehrere Coding-Agents auf eigenen Rechnern aus und orchestriert sie, steu
 <tr>
 <td width="240" valign="top"><a href="https://github.com/EveryInc/compound-engineering-plugin"><img src="assets/previews/1073224021.png" width="220" alt="Vorschau von EveryInc/compound-engineering-plugin"></a></td>
 <td valign="top"><a name="t-1073224021"></a><a href="https://github.com/EveryInc/compound-engineering-plugin"><b>EveryInc/compound-engineering-plugin</b></a><br>
-<sub>🔥 Empfohlen von 3 Personen in 2 Communitys · ⭐ 26.594 · 🕒 Letzter Push 2026-12-30 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+<sub>🔥 Empfohlen von 3 Personen in 2 Communitys · ⭐ 26.600 · 🕒 Letzter Push 2027-01-01 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
 Plugin mit Skills für KI-Coding-Agents für Brainstorming, Planung, Umsetzung, Code-Review und das Festhalten von Erkenntnissen für spätere Änderungen.<br>
 <sub><b>Für</b>: Entwickelnde, die KI-Coding-Agents wie Claude Code, Cursor oder Codex nutzen</sub><br>
 <sub><b>Einschränkungen</b>: Noch nicht im integrierten Plugin-Marketplace von Codex gelistet; muss als eigener Marketplace hinzugefügt werden.</sub><br>
@@ -1421,7 +1421,7 @@ Plugin mit Skills für KI-Coding-Agents für Brainstorming, Planung, Umsetzung, 
 <tr>
 <td width="240" valign="top"><a href="https://github.com/anthropics/sandbox-runtime"><img src="assets/previews/1079560616.png" width="220" alt="Vorschau von anthropics/sandbox-runtime"></a></td>
 <td valign="top"><a name="t-1079560616"></a><a href="https://github.com/anthropics/sandbox-runtime"><b>anthropics/sandbox-runtime</b></a><br>
-<sub>🔥 Empfohlen von 3 Personen in 2 Communitys · ⭐ 8.814 · 🕒 Letzter Push 2026-12-23 · ⚖️ Apache-2.0 (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+<sub>🔥 Empfohlen von 3 Personen in 2 Communitys · ⭐ 8.832 · 🕒 Letzter Push 2026-12-23 · ⚖️ Apache-2.0 (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
 Erzwingt Dateisystem- und Netzwerkbeschränkungen für Agents, MCP-Server und andere Prozesse auf Betriebssystemebene, ganz ohne Container.<br>
 <sub><b>Für</b>: Entwickelnde, die KI-Agents, MCP-Server und Shell-Befehle in einer Sandbox ausführen</sub><br>
 <sub><b>Läuft auf</b>: macOS, Linux, Windows</sub><br>
@@ -1431,7 +1431,7 @@ Erzwingt Dateisystem- und Netzwerkbeschränkungen für Agents, MCP-Server und an
 <tr>
 <td width="240" valign="top"><a href="https://github.com/DeusData/codebase-memory-mcp"><img src="assets/previews/1166102148.png" width="220" alt="Vorschau von DeusData/codebase-memory-mcp"></a></td>
 <td valign="top"><a name="t-1166102148"></a><a href="https://github.com/DeusData/codebase-memory-mcp"><b>DeusData/codebase-memory-mcp</b></a><br>
-<sub>🔥 Empfohlen von 3 Personen in 1 Community · ⭐ 50.510 · 🕒 Letzter Push 2026-12-27 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+<sub>🔥 Empfohlen von 3 Personen in 1 Community · ⭐ 50.529 · 🕒 Letzter Push 2027-01-01 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
 MCP-Server, der Code, Dokumentation, Konfiguration und Infrastruktur in einem persistenten lokalen Wissensgraphen für Coding-Agents indexiert.<br>
 <sub><b>Für</b>: Entwickler, die Coding-Agents in größeren Repositories einsetzen</sub><br>
 <sub><b>Läuft auf</b>: macOS, Linux, Windows</sub><br>
@@ -1441,7 +1441,7 @@ MCP-Server, der Code, Dokumentation, Konfiguration und Infrastruktur in einem pe
 <tr>
 <td width="240" valign="top"><a href="https://github.com/smol-machines/smolvm"><img src="assets/previews/1119210021.png" width="220" alt="Vorschau von smol-machines/smolvm"></a></td>
 <td valign="top"><a name="t-1119210021"></a><a href="https://github.com/smol-machines/smolvm"><b>smol-machines/smolvm</b></a><br>
-<sub>🔥 Empfohlen von 3 Personen in 1 Community · ⭐ 7.530 · 🕒 Letzter Push 2026-12-31 · ⚖️ Apache-2.0 (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+<sub>🔥 Empfohlen von 3 Personen in 1 Community · ⭐ 7.535 · 🕒 Letzter Push 2027-01-01 · ⚖️ Apache-2.0 (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
 Führt KI-Agents und andere Workloads in leichtgewichtigen, hardwareisolierten Linux-microVMs aus, die sich per Checkpoint sichern, verzweigen und paketieren lassen.<br>
 <sub><b>Für</b>: Entwickelnde, die KI-Agents in Sandboxes isolieren oder VMs in ihre Software einbetten</sub><br>
 <sub><b>Läuft auf</b>: macOS, Linux, Windows</sub><br>
@@ -1452,7 +1452,7 @@ Führt KI-Agents und andere Workloads in leichtgewichtigen, hardwareisolierten L
 <tr>
 <td width="240" valign="top"><a href="https://github.com/vadympetryshyn/effort-pilot"><img src="assets/previews/1443262471.png" width="220" alt="Vorschau von vadympetryshyn/effort-pilot"></a></td>
 <td valign="top"><a name="t-1443262471"></a><a href="https://github.com/vadympetryshyn/effort-pilot"><b>vadympetryshyn/effort-pilot</b></a><br>
-<sub>🔥 Empfohlen von 3 Personen in 1 Community · ⭐ 11 · 🕒 Letzter Push 2026-12-30 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+<sub>🔥 Empfohlen von 3 Personen in 1 Community · ⭐ 11 · 🕒 Letzter Push 2027-01-01 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
 Ein Claude-Code-Plugin, das den Reasoning-Effort für jeden Turn automatisch danach festlegt, was die Nachricht verlangt.<br>
 <sub><b>Für</b>: Claude-Code-Nutzende mit Opus- oder Fable-Modellen</sub><br>
 <sub><b>Einschränkungen</b>: Funktioniert mit Opus und Fable; benötigt ein aktuelles Claude Code; hält sich zurück, wenn ein Effort-Wechsel den Prompt-Cache neu schreiben würde.</sub><br>
@@ -1461,7 +1461,7 @@ Ein Claude-Code-Plugin, das den Reasoning-Effort für jeden Turn automatisch dan
 <tr>
 <td width="240" valign="top"><a href="https://github.com/superradcompany/microsandbox"><img src="assets/previews/867192625.png" width="220" alt="Vorschau von superradcompany/microsandbox"></a></td>
 <td valign="top"><a name="t-867192625"></a><a href="https://github.com/superradcompany/microsandbox"><b>superradcompany/microsandbox</b></a><br>
-<sub>🔥 Empfohlen von 2 Personen in 2 Communitys · ⭐ 9.665 · 🕒 Letzter Push 2026-12-30 · ⚖️ Apache-2.0 (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+<sub>🔥 Empfohlen von 2 Personen in 2 Communitys · ⭐ 9.685 · 🕒 Letzter Push 2026-12-31 · ⚖️ Apache-2.0 (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
 Führt nicht vertrauenswürdige Workloads wie KI-Agenten und Code von Nutzenden in lokalen microVMs aus, mit CLI und SDKs.<br>
 <sub><b>Für</b>: Entwickelnde, die Coding-Agents oder nicht vertrauenswürdigen Code lokal in einer Sandbox ausführen</sub><br>
 <sub><b>Läuft auf</b>: macOS, Linux, Windows</sub><br>
@@ -1490,7 +1490,7 @@ ComfyUI-Nodes, Workflows und Apps, um Medien lokal zu erzeugen.
 <tr>
 <td width="240" valign="top"><a href="https://github.com/chanon/comfyui-obvpm-timeline"><img src="assets/previews/1355650613.png" width="220" alt="Vorschau von chanon/comfyui-obvpm-timeline"></a></td>
 <td valign="top"><a name="t-1355650613"></a><a href="https://github.com/chanon/comfyui-obvpm-timeline"><b>chanon/comfyui-obvpm-timeline</b></a><br>
-<sub>🔥 Empfohlen von 14 Personen in 3 Communitys · ⭐ 357 · 🕒 Letzter Push 2026-10-23 · ⚖️ GPL-3.0 (kommerzielle Nutzung erlaubt, Pflicht zur Quellcode-Offenlegung beachten)</sub><br>
+<sub>🔥 Empfohlen von 14 Personen in 3 Communitys · ⭐ 358 · 🕒 Letzter Push 2026-10-23 · ⚖️ GPL-3.0 (kommerzielle Nutzung erlaubt, Pflicht zur Quellcode-Offenlegung beachten)</sub><br>
 ComfyUI-Workflow und Timeline-Nodes zum Generieren, Verlängern, Voranstellen, Überbrücken, Bearbeiten und Loopen von MiniMax-H3-Videos.<br>
 <sub><b>Für</b>: ComfyUI-Nutzende, die längere oder loopende MiniMax-H3-Videos erstellen</sub><br>
 <sub><b>Einschränkungen</b>: Der neueste Workflow erfordert comfyui-obvpm 0.2.16 oder neuer und comfyui-obvpm-timeline 0.1.4 oder neuer.</sub><br>
@@ -1507,7 +1507,7 @@ Hostet die offiziellen ComfyUI-Workflow-Vorlagen und Subgraph-Blueprints.<br>
 <tr>
 <td width="240" valign="top"><a href="https://github.com/Haoming02/sd-webui-forge-classic"><img src="assets/previews/841062016.png" width="220" alt="Vorschau von Haoming02/sd-webui-forge-classic"></a></td>
 <td valign="top"><a name="t-841062016"></a><a href="https://github.com/Haoming02/sd-webui-forge-classic"><b>Haoming02/sd-webui-forge-classic</b></a><br>
-<sub>🔥 Empfohlen von 7 Personen in 1 Community · ⭐ 2.015 · 🕒 Letzter Push 2026-12-30 · ⚖️ AGPL-3.0 (kommerzielle Nutzung erlaubt, Pflicht zur Quellcode-Offenlegung beachten)</sub><br>
+<sub>🔥 Empfohlen von 7 Personen in 1 Community · ⭐ 2.016 · 🕒 Letzter Push 2026-12-31 · ⚖️ AGPL-3.0 (kommerzielle Nutzung erlaubt, Pflicht zur Quellcode-Offenlegung beachten)</sub><br>
 Gradio-Weboberfläche, die Stable Diffusion WebUI Forge fortführt und aktuelle Modelle zur Bild- und Videogenerierung ausführt.<br>
 <sub><b>Für</b>: Alle, die Bilder oder Videos lokal über eine GUI im A1111-Stil generieren</sub><br>
 <sub><b>Einschränkungen</b>: SD2, SD3, Hypernetworks und das Textual-Inversion-Training wurden entfernt; der Videoexport erfordert FFmpeg.</sub><br>
@@ -1527,7 +1527,7 @@ Installiert unter Windows ein portables ComfyUI mit eigenem Python, vorinstallie
 <tr>
 <td width="240" valign="top"><a href="https://github.com/deepbeepmeep/WanGP"><img src="assets/previews/940296815.png" width="220" alt="Vorschau von deepbeepmeep/WanGP"></a></td>
 <td valign="top"><a name="t-940296815"></a><a href="https://github.com/deepbeepmeep/WanGP"><b>deepbeepmeep/WanGP</b></a><br>
-<sub>🔥 Empfohlen von 6 Personen in 2 Communitys · ⭐ 13.823 · 🕒 Letzter Push 2026-12-29 · ⚖️ Eigene Lizenz (vor kommerzieller Nutzung Bedingungen lesen)</sub><br>
+<sub>🔥 Empfohlen von 6 Personen in 2 Communitys · ⭐ 13.855 · 🕒 Letzter Push 2027-01-01 · ⚖️ Eigene Lizenz (vor kommerzieller Nutzung Bedingungen lesen)</sub><br>
 Web-App, die Open-Source-Modelle lokal ausführt, um Video, Bilder, Musik, Sprache und 3D-Assets zu erzeugen.<br>
 <sub><b>Für</b>: Alle, die Medien lokal auf GPUs mit begrenztem VRAM generieren</sub><br>
 <sub><b>Läuft auf</b>: Web</sub><br>
@@ -1538,7 +1538,7 @@ Web-App, die Open-Source-Modelle lokal ausführt, um Video, Bilder, Musik, Sprac
 <tr>
 <td width="240" valign="top"><a href="https://github.com/MiniMax-AI/MiniMax-H3"><img src="assets/previews/1317041031.png" width="220" alt="Vorschau von MiniMax-AI/MiniMax-H3"></a></td>
 <td valign="top"><a name="t-1317041031"></a><a href="https://github.com/MiniMax-AI/MiniMax-H3"><b>MiniMax-AI/MiniMax-H3</b></a><br>
-<sub>🔥 Empfohlen von 6 Personen in 3 Communitys · ⭐ 13.087 · 🕒 Letzter Push 2026-10-28 · ⚖️ Keine Lizenz angegeben (vor der Nutzung beim Autor nachfragen)</sub><br>
+<sub>🔥 Empfohlen von 6 Personen in 3 Communitys · ⭐ 13.103 · 🕒 Letzter Push 2026-10-28 · ⚖️ Keine Lizenz angegeben (vor der Nutzung beim Autor nachfragen)</sub><br>
 Multimodales Modell, das aus Text, Bildern, Video und Audio Videos mit Stereoton erzeugt, mitsamt Skills zum Schreiben von Prompts.<br>
 <sub><b>Für</b>: Alle, die mit MiniMax H3 Videos erzeugen oder Prompts dafür schreiben</sub><br>
 <sub><b>Läuft auf</b>: Web</sub><br>
@@ -1548,7 +1548,7 @@ Multimodales Modell, das aus Text, Bildern, Video und Audio Videos mit Stereoton
 <tr>
 <td width="240" valign="top"><a href="https://github.com/Comfy-Org/ComfyUI"><img src="assets/previews/589831718.png" width="220" alt="Vorschau von Comfy-Org/ComfyUI"></a></td>
 <td valign="top"><a name="t-589831718"></a><a href="https://github.com/Comfy-Org/ComfyUI"><b>Comfy-Org/ComfyUI</b></a><br>
-<sub>🔥 Empfohlen von 5 Personen in 4 Communitys · ⭐ 154.011 · 🕒 Letzter Push 2026-12-31 · ⚖️ GPL-3.0 (kommerzielle Nutzung erlaubt, Pflicht zur Quellcode-Offenlegung beachten)</sub><br>
+<sub>🔥 Empfohlen von 5 Personen in 4 Communitys · ⭐ 154.147 · 🕒 Letzter Push 2026-12-31 · ⚖️ GPL-3.0 (kommerzielle Nutzung erlaubt, Pflicht zur Quellcode-Offenlegung beachten)</sub><br>
 Node-Graph-Oberfläche und Engine zum Ausführen von KI-Modellen, die Bilder, Videos, 3D, Audio und Text erzeugen.<br>
 <sub><b>Für</b>: Visual Artists, die lokale KI-Generierungs-Workflows detailliert steuern möchten</sub><br>
 <sub><b>Läuft auf</b>: Windows, Linux, macOS</sub><br>
@@ -1577,7 +1577,7 @@ ComfyUI-Nodes für lange MiniMax-H3-Videos, die den Qualitätsdrift über verket
 <tr>
 <td width="240" valign="top"><a href="https://github.com/roadmaus/ComfyUI-Continuity"><img src="assets/previews/1327615345.png" width="220" alt="Vorschau von roadmaus/ComfyUI-Continuity"></a></td>
 <td valign="top"><a name="t-1327615345"></a><a href="https://github.com/roadmaus/ComfyUI-Continuity"><b>roadmaus/ComfyUI-Continuity</b></a><br>
-<sub>🔥 Empfohlen von 5 Personen in 2 Communitys · ⭐ 174 · 🕒 Letzter Push 2026-12-30 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+<sub>🔥 Empfohlen von 5 Personen in 2 Communitys · ⭐ 175 · 🕒 Letzter Push 2026-12-31 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
 Ein ComfyUI-Node, der aus Prompts und angehängten Medien KI-Videos und Standbilder erzeugt, mit Multi-Shot-Timelines und lokalen Open-Weight-Modellen.<br>
 <sub><b>Für</b>: ComfyUI-Nutzende, die Multi-Shot-KI-Videos und Standbilder lokal erstellen</sub><br>
 <sub><b>Einschränkungen</b>: Erfordert ComfyUI und heruntergeladene Modellgewichte; fortgesetzte Shots driften über die Übergänge hinweg ins Hellere und Härtere.</sub><br>
@@ -1586,7 +1586,7 @@ Ein ComfyUI-Node, der aus Prompts und angehängten Medien KI-Videos und Standbil
 <tr>
 <td width="240" valign="top"><a href="https://github.com/D3voz/openjutsu"><img src="assets/previews/1434445560.png" width="220" alt="Vorschau von D3voz/openjutsu"></a></td>
 <td valign="top"><a name="t-1434445560"></a><a href="https://github.com/D3voz/openjutsu"><b>D3voz/openjutsu</b></a><br>
-<sub>🔥 Empfohlen von 5 Personen in 3 Communitys · ⭐ 3.026 · 🕒 Letzter Push 2026-10-30 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+<sub>🔥 Empfohlen von 5 Personen in 3 Communitys · ⭐ 3.034 · 🕒 Letzter Push 2026-10-30 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
 Tauscht Figuren oder Objekte in Videos lokal aus, mit einem Next.js-Frontend über ComfyUI-Workflows mit MiniMax H3.<br>
 <sub><b>Für</b>: ComfyUI-Nutzende mit NVIDIA-GPUs, die Figuren in Videos austauschen möchten</sub><br>
 <sub><b>Läuft auf</b>: Windows</sub><br>
@@ -1597,7 +1597,7 @@ Tauscht Figuren oder Objekte in Videos lokal aus, mit einem Next.js-Frontend üb
 <tr>
 <td width="240" valign="top"><a href="https://github.com/patch-gg/anymove"><img src="assets/previews/1435425970.png" width="220" alt="Vorschau von patch-gg/anymove"></a></td>
 <td valign="top"><a name="t-1435425970"></a><a href="https://github.com/patch-gg/anymove"><b>patch-gg/anymove</b></a><br>
-<sub>🔥 Empfohlen von 5 Personen in 3 Communitys · ⭐ 835 · 🕒 Letzter Push 2026-11-13 · ⚖️ Apache-2.0 (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+<sub>🔥 Empfohlen von 5 Personen in 3 Communitys · ⭐ 837 · 🕒 Letzter Push 2026-11-13 · ⚖️ Apache-2.0 (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
 Macht aus einem KI-generierten Video mit zwei Ansichten eine GLB-Animation für eine geriggte Kreatur, indem deren Gelenke in 3D getrackt werden.<br>
 <sub><b>Für</b>: Fachleute für Spieleentwicklung, die Animationen für eigene geriggte Kreaturen benötigen</sub><br>
 <sub><b>Läuft auf</b>: Windows</sub><br>
@@ -1608,7 +1608,7 @@ Macht aus einem KI-generierten Video mit zwei Ansichten eine GLB-Animation für 
 <tr>
 <td width="240" valign="top"><a href="https://github.com/toyxyz/toyxyz_RGBMocap"><img src="assets/previews/1434992606.png" width="220" alt="Vorschau von toyxyz/toyxyz_RGBMocap"></a></td>
 <td valign="top"><a name="t-1434992606"></a><a href="https://github.com/toyxyz/toyxyz_RGBMocap"><b>toyxyz/toyxyz_RGBMocap</b></a><br>
-<sub>🔥 Empfohlen von 5 Personen in 2 Communitys · ⭐ 6.264 · 🕒 Letzter Push 2026-12-30 · ⚖️ Eigene Lizenz (vor kommerzieller Nutzung Bedingungen lesen)</sub><br>
+<sub>🔥 Empfohlen von 5 Personen in 2 Communitys · ⭐ 6.308 · 🕒 Letzter Push 2026-12-30 · ⚖️ Eigene Lizenz (vor kommerzieller Nutzung Bedingungen lesen)</sub><br>
 Windows-App, die mit lokalen KI-Modellen aus Videos editierbare Animationen menschlicher Figuren erzeugt, mit Retargeting und FBX/VMD-Export.<br>
 <sub><b>Für</b>: Fachleute für Animation und Spieleentwicklung, die Figurenbewegungen aus Videos erfassen</sub><br>
 <sub><b>Läuft auf</b>: Windows, Linux, macOS</sub><br>
@@ -1618,7 +1618,7 @@ Windows-App, die mit lokalen KI-Modellen aus Videos editierbare Animationen mens
 <tr>
 <td width="240" valign="top"><a href="https://github.com/willmiao/ComfyUI-Lora-Manager"><img src="assets/previews/922873328.png" width="220" alt="Vorschau von willmiao/ComfyUI-Lora-Manager"></a></td>
 <td valign="top"><a name="t-922873328"></a><a href="https://github.com/willmiao/ComfyUI-Lora-Manager"><b>willmiao/ComfyUI-Lora-Manager</b></a><br>
-<sub>🔥 Empfohlen von 5 Personen in 2 Communitys · ⭐ 1.724 · 🕒 Letzter Push 2026-12-31 · ⚖️ GPL-3.0 (kommerzielle Nutzung erlaubt, Pflicht zur Quellcode-Offenlegung beachten)</sub><br>
+<sub>🔥 Empfohlen von 5 Personen in 2 Communitys · ⭐ 1.725 · 🕒 Letzter Push 2027-01-01 · ⚖️ GPL-3.0 (kommerzielle Nutzung erlaubt, Pflicht zur Quellcode-Offenlegung beachten)</sub><br>
 Organisiert und lädt LoRAs, Checkpoints, Rezepte und Workflows herunter und sendet sie an ComfyUI oder läuft eigenständig.<br>
 <sub><b>Für</b>: ComfyUI-Nutzende mit großen LoRA- und Modellbibliotheken</sub><br>
 <sub><b>Läuft auf</b>: Windows</sub><br>
@@ -1628,7 +1628,7 @@ Organisiert und lädt LoRAs, Checkpoints, Rezepte und Workflows herunter und sen
 <tr>
 <td width="240" valign="top"><a href="https://github.com/NikoDemon80/ComfyUI-H3-Motion-Context"><img src="assets/previews/1326063290.png" width="220" alt="Vorschau von NikoDemon80/ComfyUI-H3-Motion-Context"></a></td>
 <td valign="top"><a name="t-1326063290"></a><a href="https://github.com/NikoDemon80/ComfyUI-H3-Motion-Context"><b>NikoDemon80/ComfyUI-H3-Motion-Context</b></a><br>
-<sub>🔥 Empfohlen von 5 Personen in 2 Communitys · ⭐ 1.644 · 🕒 Letzter Push 2026-12-30 · ⚖️ GPL-3.0 (kommerzielle Nutzung erlaubt, Pflicht zur Quellcode-Offenlegung beachten)</sub><br>
+<sub>🔥 Empfohlen von 5 Personen in 2 Communitys · ⭐ 1.658 · 🕒 Letzter Push 2026-12-30 · ⚖️ GPL-3.0 (kommerzielle Nutzung erlaubt, Pflicht zur Quellcode-Offenlegung beachten)</sub><br>
 ComfyUI-Nodes, die MiniMax H3 Videoclips so verketten, dass Bewegung und Audio über den Übergang hinweg weiterlaufen.<br>
 <sub><b>Für</b>: ComfyUI-Nutzende, die lange Videos mit MiniMax H3 erstellen</sub><br>
 <sub><b>Einschränkungen</b>: Erfordert ComfyUI 0.34.0 oder neuer (Version 0.3.1 deckt ältere ab); verkettete Clips müssen dieselbe Auflösung haben.</sub><br>
@@ -1637,7 +1637,7 @@ ComfyUI-Nodes, die MiniMax H3 Videoclips so verketten, dass Bewegung und Audio �
 <tr>
 <td width="240" valign="top"><a href="https://github.com/duckyshell/ComfyUI-MiniMaxH3-Prompt-Writer"><img src="assets/previews/1329050462.png" width="220" alt="Vorschau von duckyshell/ComfyUI-MiniMaxH3-Prompt-Writer"></a></td>
 <td valign="top"><a name="t-1329050462"></a><a href="https://github.com/duckyshell/ComfyUI-MiniMaxH3-Prompt-Writer"><b>duckyshell/ComfyUI-MiniMaxH3-Prompt-Writer</b></a><br>
-<sub>🔥 Empfohlen von 4 Personen in 2 Communitys · ⭐ 358 · 🕒 Letzter Push 2026-12-30 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+<sub>🔥 Empfohlen von 4 Personen in 2 Communitys · ⭐ 357 · 🕒 Letzter Push 2026-12-30 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
 Macht aus einer kurzen Beschreibung und optionalen Referenzen einen editierbaren Prompt für Video- und Bild-Workflows mit MiniMax H3.<br>
 <sub><b>Für</b>: ComfyUI-Nutzende, die Prompts für Videos und Bilder mit MiniMax H3 schreiben</sub><br>
 <sub><b>Läuft auf</b>: Windows</sub><br>
@@ -1648,7 +1648,7 @@ Macht aus einer kurzen Beschreibung und optionalen Referenzen einen editierbaren
 <tr>
 <td width="240" valign="top"><a href="https://github.com/apekshik/anymachine"><img src="assets/previews/1445339232.png" width="220" alt="Vorschau von apekshik/anymachine"></a></td>
 <td valign="top"><a name="t-1445339232"></a><a href="https://github.com/apekshik/anymachine"><b>apekshik/anymachine</b></a><br>
-<sub>🔥 Empfohlen von 4 Personen in 4 Communitys · ⭐ 1.731 · 🕒 Letzter Push 2026-12-09 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+<sub>🔥 Empfohlen von 4 Personen in 4 Communitys · ⭐ 1.735 · 🕒 Letzter Push 2026-12-09 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
 Experimentelle Blender-Python-Skripte und eine Agent-Pipeline, um aus Referenzbildern oder generierten Meshes geriggte, animierte 3D-Maschinen zu bauen.<br>
 <sub><b>Für</b>: Game- und 3D-Kreative, die mit Coding-Agents geriggte Modelle bauen</sub><br>
 <sub><b>Einschränkungen</b>: Experimente noch ohne Endpunkt; benötigt Blender; zwischengespeicherte Quell-Meshes für die Experimente mit generierten Meshes sind nicht enthalten.</sub><br>
@@ -1657,7 +1657,7 @@ Experimentelle Blender-Python-Skripte und eine Agent-Pipeline, um aus Referenzbi
 <tr>
 <td width="240" valign="top"><a href="https://github.com/leejet/stable-diffusion.cpp"><img src="assets/previews/677953180.png" width="220" alt="Vorschau von leejet/stable-diffusion.cpp"></a></td>
 <td valign="top"><a name="t-677953180"></a><a href="https://github.com/leejet/stable-diffusion.cpp"><b>leejet/stable-diffusion.cpp</b></a><br>
-<sub>🔥 Empfohlen von 4 Personen in 3 Communitys · ⭐ 8.570 · 🕒 Letzter Push 2026-12-27 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+<sub>🔥 Empfohlen von 4 Personen in 3 Communitys · ⭐ 8.584 · 🕒 Letzter Push 2026-12-27 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
 Führt die Inferenz von Bild- und Video-Diffusionsmodellen in reinem C/C++ mit ggml aus, mit Kommandozeilen-Tool und Web-UI.<br>
 <sub><b>Für</b>: Alle, die Bilder oder Videos lokal auf eigener Hardware generieren</sub><br>
 <sub><b>Läuft auf</b>: Linux, macOS, Windows, Android</sub><br>
@@ -1667,7 +1667,7 @@ Führt die Inferenz von Bild- und Video-Diffusionsmodellen in reinem C/C++ mit g
 <tr>
 <td width="240" valign="top"><a href="https://github.com/OpenMOSS/MOSS-Image"><img src="assets/previews/1421497958.png" width="220" alt="Vorschau von OpenMOSS/MOSS-Image"></a></td>
 <td valign="top"><a name="t-1421497958"></a><a href="https://github.com/OpenMOSS/MOSS-Image"><b>OpenMOSS/MOSS-Image</b></a><br>
-<sub>🔥 Empfohlen von 4 Personen in 3 Communitys · ⭐ 3.433 · 🕒 Letzter Push 2026-12-01 · ⚖️ Apache-2.0 (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+<sub>🔥 Empfohlen von 4 Personen in 3 Communitys · ⭐ 3.438 · 🕒 Letzter Push 2026-12-01 · ⚖️ Apache-2.0 (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
 Offizieller Code für MOSS-Image, ein 5B-Text-zu-Bild-Diffusionsmodell mit Textrendering und Steuerung des räumlichen Layouts.<br>
 <sub><b>Für</b>: Alle, die Bilder mit lesbarem Text und gesteuertem Layout erzeugen</sub><br>
 <sub><b>Läuft auf</b>: macOS</sub><br>
@@ -1678,7 +1678,7 @@ Offizieller Code für MOSS-Image, ein 5B-Text-zu-Bild-Diffusionsmodell mit Textr
 <tr>
 <td width="240" valign="top"><a href="https://github.com/jamiepine/voicebox"><img src="assets/previews/1141782198.png" width="220" alt="Vorschau von jamiepine/voicebox"></a></td>
 <td valign="top"><a name="t-1141782198"></a><a href="https://github.com/jamiepine/voicebox"><b>jamiepine/voicebox</b></a><br>
-<sub>🔥 Empfohlen von 4 Personen in 4 Communitys · ⭐ 64.158 · 🕒 Letzter Push 2026-12-16 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+<sub>🔥 Empfohlen von 4 Personen in 4 Communitys · ⭐ 64.224 · 🕒 Letzter Push 2026-12-16 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
 Ein lokales Sprachstudio zum Klonen von Stimmen, Erzeugen von Sprache, Diktieren in Apps und für die Sprachausgabe von KI-Agents.<br>
 <sub><b>Für</b>: Alle, die lokales Voice-Cloning, Text-to-Speech und Diktieren wollen</sub><br>
 <sub><b>Läuft auf</b>: macOS, Windows, Linux</sub><br>
@@ -1688,7 +1688,7 @@ Ein lokales Sprachstudio zum Klonen von Stimmen, Erzeugen von Sprache, Diktieren
 <tr>
 <td width="240" valign="top"><a href="https://github.com/ahujasid/mcp-for-blender"><img src="assets/previews/944414751.png" width="220" alt="Vorschau von ahujasid/mcp-for-blender"></a></td>
 <td valign="top"><a name="t-944414751"></a><a href="https://github.com/ahujasid/mcp-for-blender"><b>ahujasid/mcp-for-blender</b></a><br>
-<sub>🔥 Empfohlen von 4 Personen in 3 Communitys · ⭐ 42.724 · 🕒 Letzter Push 2026-12-29 · ⚖️ GPL-3.0 (kommerzielle Nutzung erlaubt, Pflicht zur Quellcode-Offenlegung beachten)</sub><br>
+<sub>🔥 Empfohlen von 4 Personen in 3 Communitys · ⭐ 42.925 · 🕒 Letzter Push 2026-12-29 · ⚖️ GPL-3.0 (kommerzielle Nutzung erlaubt, Pflicht zur Quellcode-Offenlegung beachten)</sub><br>
 Verbindet Blender über MCP mit KI-Assistenten, sodass diese durch Ausführen von Blender Python 3D-Szenen erstellen und ändern können.<br>
 <sub><b>Für</b>: Blender-Nutzende, die 3D-Szenen von einem KI-Assistenten bauen lassen wollen</sub><br>
 <sub><b>Läuft auf</b>: macOS, Windows, Linux</sub><br>
@@ -1757,7 +1757,7 @@ ComfyUI-Custom-Node, der bearbeitete oder hochskalierte Bilder wieder am Quellbi
 <tr>
 <td width="240" valign="top"><a href="https://github.com/remotion-dev/remotion"><img src="assets/previews/274495425.png" width="220" alt="Vorschau von remotion-dev/remotion"></a></td>
 <td valign="top"><a name="t-274495425"></a><a href="https://github.com/remotion-dev/remotion"><b>remotion-dev/remotion</b></a><br>
-<sub>🔥 Empfohlen von 3 Personen in 3 Communitys · ⭐ 82.600 · 🕒 Letzter Push 2026-12-30 · ⚖️ Eigene Lizenz (vor kommerzieller Nutzung Bedingungen lesen)</sub><br>
+<sub>🔥 Empfohlen von 3 Personen in 3 Communitys · ⭐ 82.787 · 🕒 Letzter Push 2026-12-31 · ⚖️ Eigene Lizenz (vor kommerzieller Nutzung Bedingungen lesen)</sub><br>
 Erstellt Videos programmatisch mit React – von Hand geschrieben, interaktiv bearbeitet oder durch einen KI-Agenten generiert.<br>
 <sub><b>Für</b>: Entwickler und Agent-Nutzende, die Videos als Code erstellen</sub><br>
 <sub><b>Einschränkungen</b>: Hat eine spezielle Lizenz; in manchen Fällen ist eine Unternehmenslizenz erforderlich.</sub><br>
@@ -1766,7 +1766,7 @@ Erstellt Videos programmatisch mit React – von Hand geschrieben, interaktiv be
 <tr>
 <td width="240" valign="top"><a href="https://github.com/0x0funky/agent-sprite-forge"><img src="assets/previews/1219400421.png" width="220" alt="Vorschau von 0x0funky/agent-sprite-forge"></a></td>
 <td valign="top"><a name="t-1219400421"></a><a href="https://github.com/0x0funky/agent-sprite-forge"><b>0x0funky/agent-sprite-forge</b></a><br>
-<sub>🔥 Empfohlen von 3 Personen in 2 Communitys · ⭐ 14.957 · 🕒 Letzter Push 2026-12-29 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+<sub>🔥 Empfohlen von 3 Personen in 2 Communitys · ⭐ 16.037 · 🕒 Letzter Push 2026-12-31 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
 Agent-Skills, die aus einem freigegebenen Standbild 2D-Charakter-Sprite-Sets erzeugen und für Godot, Aseprite oder Webspiele exportieren.<br>
 <sub><b>Für</b>: Spieleentwickler, die 2D-Sprites mit Coding-Agents erstellen</sub><br>
 <sub><b>Einschränkungen</b>: Erfordert einen Coding-Agent (Claude Code, Codex oder Grok) und einen verfügbaren Weg zur Bildgenerierung.</sub><br>
@@ -1775,7 +1775,7 @@ Agent-Skills, die aus einem freigegebenen Standbild 2D-Charakter-Sprite-Sets erz
 <tr>
 <td width="240" valign="top"><a href="https://github.com/Acly/krita-ai-diffusion"><img src="assets/previews/686161611.png" width="220" alt="Vorschau von Acly/krita-ai-diffusion"></a></td>
 <td valign="top"><a name="t-686161611"></a><a href="https://github.com/Acly/krita-ai-diffusion"><b>Acly/krita-ai-diffusion</b></a><br>
-<sub>🔥 Empfohlen von 3 Personen in 2 Communitys · ⭐ 11.154 · 🕒 Letzter Push 2026-12-29 · ⚖️ GPL-3.0 (kommerzielle Nutzung erlaubt, Pflicht zur Quellcode-Offenlegung beachten)</sub><br>
+<sub>🔥 Empfohlen von 3 Personen in 2 Communitys · ⭐ 11.161 · 🕒 Letzter Push 2026-12-29 · ⚖️ GPL-3.0 (kommerzielle Nutzung erlaubt, Pflicht zur Quellcode-Offenlegung beachten)</sub><br>
 Krita-Plugin zum Generieren, Inpainting und Outpainting von Bildern mit KI-Modellen, mit ComfyUI als Backend.<br>
 <sub><b>Für</b>: Krita-Nutzende, die Bilder mit Diffusionsmodellen malen oder bearbeiten</sub><br>
 <sub><b>Läuft auf</b>: Windows, Linux, macOS</sub><br>
@@ -1786,7 +1786,7 @@ Krita-Plugin zum Generieren, Inpainting und Outpainting von Bildern mit KI-Model
 <tr>
 <td width="240" valign="top"><a href="https://github.com/numz/ComfyUI-SeedVR2_VideoUpscaler"><img src="assets/previews/1005668849.png" width="220" alt="Vorschau von numz/ComfyUI-SeedVR2_VideoUpscaler"></a></td>
 <td valign="top"><a name="t-1005668849"></a><a href="https://github.com/numz/ComfyUI-SeedVR2_VideoUpscaler"><b>numz/ComfyUI-SeedVR2_VideoUpscaler</b></a><br>
-<sub>🔥 Empfohlen von 3 Personen in 2 Communitys · ⭐ 3.059 · 🕒 Letzter Push 2026-11-26 · ⚖️ Apache-2.0 (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+<sub>🔥 Empfohlen von 3 Personen in 2 Communitys · ⭐ 3.056 · 🕒 Letzter Push 2026-11-26 · ⚖️ Apache-2.0 (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
 ComfyUI-Custom-Node und eigenständige CLI zum Hochskalieren von Videos und Bildern mit SeedVR2-Modellen.<br>
 <sub><b>Für</b>: ComfyUI-Nutzende mit bestehenden SeedVR2-Upscaling-Workflows</sub><br>
 <sub><b>Läuft auf</b>: macOS, Windows</sub><br>
@@ -1796,7 +1796,7 @@ ComfyUI-Custom-Node und eigenständige CLI zum Hochskalieren von Videos und Bild
 <tr>
 <td width="240" valign="top"><a href="https://github.com/Carasibana/ComfyUI-H3-FaceRefine"><img src="assets/previews/1331941733.png" width="220" alt="Vorschau von Carasibana/ComfyUI-H3-FaceRefine"></a></td>
 <td valign="top"><a name="t-1331941733"></a><a href="https://github.com/Carasibana/ComfyUI-H3-FaceRefine"><b>Carasibana/ComfyUI-H3-FaceRefine</b></a><br>
-<sub>🔥 Empfohlen von 3 Personen in 2 Communitys · ⭐ 717 · 🕒 Letzter Push 2026-12-18 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+<sub>🔥 Empfohlen von 3 Personen in 2 Communitys · ⭐ 719 · 🕒 Letzter Push 2026-12-18 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
 ComfyUI-Nodes, die kleine Gesichter in MiniMax H3 Videos verfolgen, die Gesichtsausschnitte mit H3 neu erzeugen und wieder ins Bild einfügen.<br>
 <sub><b>Für</b>: ComfyUI-Nutzende, die schlecht dargestellte entfernte Gesichter in MiniMax H3 Videos korrigieren</sub><br>
 <sub><b>Einschränkungen</b>: Erfordert ComfyUI mit MiniMax H3 Unterstützung und ein selbst bereitgestelltes Modell zur Gesichtserkennung.</sub><br>
@@ -1805,7 +1805,7 @@ ComfyUI-Nodes, die kleine Gesichter in MiniMax H3 Videos verfolgen, die Gesichts
 <tr>
 <td width="240" valign="top"><a href="https://github.com/facok/comfyui-krea2-controlnet"><img src="assets/previews/1288593753.png" width="220" alt="Vorschau von facok/comfyui-krea2-controlnet"></a></td>
 <td valign="top"><a name="t-1288593753"></a><a href="https://github.com/facok/comfyui-krea2-controlnet"><b>facok/comfyui-krea2-controlnet</b></a><br>
-<sub>🔥 Empfohlen von 3 Personen in 2 Communitys · ⭐ 277 · 🕒 Letzter Push 2026-07-04 · ⚖️ Keine Lizenz angegeben (vor der Nutzung beim Autor nachfragen)</sub><br>
+<sub>🔥 Empfohlen von 3 Personen in 2 Communitys · ⭐ 276 · 🕒 Letzter Push 2026-07-04 · ⚖️ Keine Lizenz angegeben (vor der Nutzung beim Autor nachfragen)</sub><br>
 ComfyUI-Nodes, die Krea2-Control-LoRA-Inferenz ausführen, indem sie beim Sampling den VAE-kodierten Latent eines Steuerbilds einspeisen.<br>
 <sub><b>Für</b>: ComfyUI-Nutzende, die mit Krea2 Tiefen-, Posen- oder Kantensteuerung wollen</sub><br>
 <sub><b>Einschränkungen</b>: Benötigt eine Control-LoRA und ein passendes Steuerbild; Präprozessoren nicht enthalten; ohne Control Apply schlägt das Sampling fehl.</sub><br>
@@ -1814,7 +1814,7 @@ ComfyUI-Nodes, die Krea2-Control-LoRA-Inferenz ausführen, indem sie beim Sampli
 <tr>
 <td width="240" valign="top"><a href="https://github.com/lumenastrum/clio-style-preview"><img src="assets/previews/1305990791.png" width="220" alt="Vorschau von lumenastrum/clio-style-preview"></a></td>
 <td valign="top"><a name="t-1305990791"></a><a href="https://github.com/lumenastrum/clio-style-preview"><b>lumenastrum/clio-style-preview</b></a><br>
-<sub>🔥 Empfohlen von 3 Personen in 1 Community · ⭐ 216 · 🕒 Letzter Push 2026-11-30 · ⚖️ Eigene Lizenz (vor kommerzieller Nutzung Bedingungen lesen)</sub><br>
+<sub>🔥 Empfohlen von 3 Personen in 1 Community · ⭐ 217 · 🕒 Letzter Push 2026-11-30 · ⚖️ Eigene Lizenz (vor kommerzieller Nutzung Bedingungen lesen)</sub><br>
 ComfyUI-Custom-Node, der den eigenen Prompt um einen von 414 Kunststil-Textprompts ergänzt, mit Thumbnail-Vorschau.<br>
 <sub><b>Für</b>: ComfyUI-Nutzende, die Kunststile für KREA 2 oder Qwen-Modelle auswählen</sub><br>
 <sub><b>Einschränkungen</b>: Für Text-Encoder mit langem Kontext ausgelegt; die Stile überschreiten das 77-Token-Fenster von CLIP. Prompt-Gewichtungen funktionieren bei KREA 2 in ComfyUI nicht.</sub><br>
@@ -1850,7 +1850,7 @@ Benchmarks, Prompt-Tools, Chat-Oberflächen und alles rundherum.
 <tr>
 <td width="240" valign="top"><a href="https://github.com/ninjahawk/livenerf"><img src="assets/previews/1382402344.png" width="220" alt="Vorschau von ninjahawk/livenerf"></a></td>
 <td valign="top"><a name="t-1382402344"></a><a href="https://github.com/ninjahawk/livenerf"><b>ninjahawk/livenerf</b></a><br>
-<sub>🔥 Empfohlen von 65 Personen in 10 Communitys · ⭐ 2.269 · 🕒 Letzter Push 2026-12-31 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+<sub>🔥 Empfohlen von 65 Personen in 10 Communitys · ⭐ 2.271 · 🕒 Letzter Push 2027-01-01 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
 Stellt Claude-Modellen täglich einen festen Fragenkatalog, um Leistungsdrift nach dem Launch zu erkennen.<br>
 <sub><b>Für</b>: Claude-Nutzende, die prüfen, ob ein Modell nach dem Launch schlechter geworden ist</sub><br>
 <sub><b>Einschränkungen</b>: Konnte in der Validierung Opus 5 nicht mit 99 % von Opus 5.5 unterscheiden.</sub><br>
@@ -1859,7 +1859,7 @@ Stellt Claude-Modellen täglich einen festen Fragenkatalog, um Leistungsdrift na
 <tr>
 <td width="240" valign="top"><a href="https://github.com/aaddrick/claude-desktop-debian"><img src="assets/previews/908658171.png" width="220" alt="Vorschau von aaddrick/claude-desktop-debian"></a></td>
 <td valign="top"><a name="t-908658171"></a><a href="https://github.com/aaddrick/claude-desktop-debian"><b>aaddrick/claude-desktop-debian</b></a><br>
-<sub>🔥 Empfohlen von 4 Personen in 3 Communitys · ⭐ 5.594 · 🕒 Letzter Push 2026-12-31 · ⚖️ Apache-2.0 (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+<sub>🔥 Empfohlen von 4 Personen in 3 Communitys · ⭐ 5.593 · 🕒 Letzter Push 2027-01-01 · ⚖️ Apache-2.0 (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
 Paketiert Anthropics offizielles Linux-.deb von Claude Desktop als RPM, AppImage und Nix neu und ergänzt Launcher und Diagnosefunktionen.<br>
 <sub><b>Für</b>: Linux-Nutzende, die Claude Desktop auf Distributionen ohne Anthropic-Paket verwenden möchten</sub><br>
 <sub><b>Läuft auf</b>: Linux</sub><br>
@@ -1870,7 +1870,7 @@ Paketiert Anthropics offizielles Linux-.deb von Claude Desktop als RPM, AppImage
 <tr>
 <td width="240" valign="top"><a href="https://github.com/microsoft/markitdown"><img src="assets/previews/888092115.png" width="220" alt="Vorschau von microsoft/markitdown"></a></td>
 <td valign="top"><a name="t-888092115"></a><a href="https://github.com/microsoft/markitdown"><b>microsoft/markitdown</b></a><br>
-<sub>🔥 Empfohlen von 3 Personen in 3 Communitys · ⭐ 205.646 · 🕒 Letzter Push 2026-12-14 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+<sub>🔥 Empfohlen von 3 Personen in 3 Communitys · ⭐ 205.848 · 🕒 Letzter Push 2026-12-14 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
 Python-Werkzeug, das PDFs, Office-Dateien, Bilder, Audio und andere Formate für LLM-Pipelines in Markdown konvertiert.<br>
 <sub><b>Für</b>: Alle, die Dokumente als Texteingabe für LLMs aufbereiten</sub><br>
 <sub><b>Einschränkungen</b>: Erfordert Python 3.10–3.14. Bildbeschreibung und Sprachtranskription nutzen Webdienste. Nicht für originalgetreue Konvertierung zum Lesen durch Menschen gedacht.</sub><br>
@@ -1879,7 +1879,7 @@ Python-Werkzeug, das PDFs, Office-Dateien, Bilder, Audio und andere Formate für
 <tr>
 <td width="240" valign="top"><a href="https://github.com/SillyTavern/SillyTavern"><img src="assets/previews/599524116.png" width="220" alt="Vorschau von SillyTavern/SillyTavern"></a></td>
 <td valign="top"><a name="t-599524116"></a><a href="https://github.com/SillyTavern/SillyTavern"><b>SillyTavern/SillyTavern</b></a><br>
-<sub>🔥 Empfohlen von 3 Personen in 3 Communitys · ⭐ 37.277 · 🕒 Letzter Push 2026-12-30 · ⚖️ AGPL-3.0 (kommerzielle Nutzung erlaubt, Pflicht zur Quellcode-Offenlegung beachten)</sub><br>
+<sub>🔥 Empfohlen von 3 Personen in 3 Communitys · ⭐ 37.297 · 🕒 Letzter Push 2026-12-30 · ⚖️ AGPL-3.0 (kommerzielle Nutzung erlaubt, Pflicht zur Quellcode-Offenlegung beachten)</sub><br>
 Frontend-Oberfläche für die Interaktion mit großen Sprachmodellen, ausgerichtet auf Power-User.<br>
 <sub><b>Für</b>: Power-User, die mit LLMs chatten oder Rollenspiele betreiben</sub><br>
 <sub><b>Code holen</b>: <code>git clone https://github.com/SillyTavern/SillyTavern</code></sub></td>
@@ -1887,7 +1887,7 @@ Frontend-Oberfläche für die Interaktion mit großen Sprachmodellen, ausgericht
 <tr>
 <td width="240" valign="top"><a href="https://github.com/OpenWhispr/openwhispr"><img src="assets/previews/1004647857.png" width="220" alt="Vorschau von OpenWhispr/openwhispr"></a></td>
 <td valign="top"><a name="t-1004647857"></a><a href="https://github.com/OpenWhispr/openwhispr"><b>OpenWhispr/openwhispr</b></a><br>
-<sub>🔥 Empfohlen von 3 Personen in 3 Communitys · ⭐ 14.464 · 🕒 Letzter Push 2026-12-30 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+<sub>🔥 Empfohlen von 3 Personen in 3 Communitys · ⭐ 14.518 · 🕒 Letzter Push 2026-12-31 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
 Desktop-App, die Sprache mit lokalen oder Cloud-Modellen als Text an der Cursorposition diktiert, inklusive Meeting-Transkription und Notizen.<br>
 <sub><b>Für</b>: Desktop-Nutzende, die Sprachdiktat mit lokalen oder Cloud-Modellen wollen</sub><br>
 <sub><b>Läuft auf</b>: macOS, Windows, Linux</sub><br>
@@ -1897,7 +1897,7 @@ Desktop-App, die Sprache mit lokalen oder Cloud-Modellen als Text an der Cursorp
 <tr>
 <td width="240" valign="top"><a href="https://github.com/saadkamal/opensky"><img src="assets/previews/1496974666.png" width="220" alt="Vorschau von saadkamal/opensky"></a></td>
 <td valign="top"><a name="t-1496974666"></a><a href="https://github.com/saadkamal/opensky"><b>saadkamal/opensky</b></a><br>
-<sub>🔥 Empfohlen von 3 Personen in 2 Communitys · ⭐ 9.979 · 🕒 Letzter Push 2026-12-31 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+<sub>🔥 Empfohlen von 3 Personen in 2 Communitys · ⭐ 10.161 · 🕒 Letzter Push 2026-12-31 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
 Desktop-KI-Agent, der Sprach- oder Textbefehle entgegennimmt, um fensterübergreifend Apps zu öffnen, zu klicken, zu scrollen und zu tippen.<br>
 <sub><b>Für</b>: Personen, die ihren Desktop per Sprache oder Text mit KI steuern möchten</sub><br>
 <sub><b>Läuft auf</b>: macOS, Windows, Linux</sub><br>

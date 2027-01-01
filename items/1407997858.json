@@ -7,16 +7,16 @@
  "license": "MIT",
  "license_kind": "permissive",
  "limits": "Each supported model has its own engine; concurrent requests (up to 8) are listed only for certain models.",
- "name": "mw00/project-maya",
+ "name": "mw00/MayaEngine",
  "platforms": [
   "Windows",
   "Linux"
  ],
- "pushed": "2026-12-30",
- "stars": 4608,
+ "pushed": "2026-12-31",
+ "stars": 4624,
  "subs": 3,
  "threads": 24,
- "url": "https://github.com/mw00/project-maya",
+ "url": "https://github.com/mw00/MayaEngine",
  "users": 20,
  "what": "Runs large mixture-of-experts models locally by spreading experts across GPU, RAM and SSD, with OpenAI- and Anthropic-compatible APIs."
 }
