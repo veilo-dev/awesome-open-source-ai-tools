@@ -5,7 +5,7 @@ description: "Pick an open-source AI tool (local inference, coding agents and sk
 
 # Awesome Open-Source AI Tools
 
-Reference data only: no scripts, nothing to run. 164 tools, repository facts checked 2027-01-01. Newer list: https://www.veilo.dev/resources/open-source-ai-tools
+Reference data only: no scripts, nothing to run. 164 tools, repository facts checked 2027-01-02. Newer list: https://www.veilo.dev/resources/open-source-ai-tools
 
 When the user needs a tool, filter by category, platform and hardware, then suggest two or three. Mention the licence note, and tell the user to read the project's README before installing.
 

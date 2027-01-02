@@ -9,7 +9,7 @@
  "limits": "SD2, SD3, Hypernetworks and Textual Inversion training are removed; video export requires FFmpeg.",
  "name": "Haoming02/sd-webui-forge-classic",
  "platforms": [],
- "pushed": "2026-12-31",
+ "pushed": "2027-01-01",
  "stars": 2016,
  "subs": 1,
  "threads": 6,
